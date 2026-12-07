@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr" class="no-js">
+<head>
+    <meta name="description" content="Adhésion GAMA : association GAMA (GrandAlpe Multi-Activités).">
+    <title>Adhésion GAMA - Association GAMA</title>
+    <link rel="canonical" href="https://www.assoc-gama.fr/gama/adhesion.shtml">
+    <meta name="theme-color" content="#ffffff">
+<!--#include virtual="/includes/head.html" -->
+<!--#include virtual="/includes/style.html" -->
+</head>
+<body class="activite-page">
+
+<!--#include virtual="/includes/menu.html" -->
+
+<section id="gama-site-body">
+<div id="gama-site-container">
+<div id="gama-site-content">
+<article class="activite cat-gama">
+<div class="activite-bandeau no-img"></div>
+<div class="gama-conteneur">
+<header class="activite-entete">
+<h1>Adhésion GAMA</h1>
+</header>
+<div class="helloasso-cta">
+<p><strong>Adhérer à GAMA</strong></p>
+<p>Pour participer aux activités de GAMA, il suffit d'être adhérent à l'association.</p>
+<p><a class="boutonContenu" href="https://www.helloasso.com/associations/ashpg-interce/adhesions/adhesion-2026-2027-1" target="_blank" rel="noopener noreferrer">Adhérer à GAMA sur HelloAsso</a></p>
+</div>
+<p>Une fois adhérent, choisissez votre activité parmi les <a href="/index.shtml#container-mes-activites">activités proposées</a> et inscrivez-vous avec le formulaire indiqué sur sa page (rubrique « S'inscrire »).</p>
+<p class="activite-retour"><a class="boutonContenu back" href="/index.shtml">&lt; Retour à l'accueil</a></p>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!--#include virtual="/includes/footer.html" -->
+</body>
+</html>

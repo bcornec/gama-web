@@ -1,0 +1,61 @@
+# Configuration des rubriques du plan du site et priorités SEO (sitemap.xml)
+# ordre     : ordre d'affichage dans l'accordéon de plan-du-site.shtml
+# ouvert    : true si la section est dépliée par défaut
+# priority  : priorité SEO dans sitemap.xml (0.0 à 1.0)
+# changefreq: fréquence indicative de mise à jour (daily, weekly, monthly, yearly)
+
+rubriques:
+  accueil:
+    titre: Accueil & pages générales
+    ordre: 1
+    ouvert: true
+    priority: "1.0"
+    changefreq: weekly
+  gama:
+    titre: L'association GAMA
+    ordre: 2
+    ouvert: true
+    priority: "0.8"
+    changefreq: monthly
+  activites-hubs:
+    titre: Catégories d'activités
+    ordre: 3
+    ouvert: true
+    priority: "0.8"
+    changefreq: weekly
+  sports:
+    titre: Activités — Sports
+    ordre: 4
+    ouvert: true
+    priority: "0.7"
+    changefreq: monthly
+  culture:
+    titre: Activités — Culture & Musique
+    ordre: 5
+    ouvert: true
+    priority: "0.7"
+    changefreq: monthly
+  loisirs:
+    titre: Activités — Loisirs
+    ordre: 6
+    ouvert: true
+    priority: "0.7"
+    changefreq: monthly
+  activites-autres:
+    titre: Autres activités
+    ordre: 7
+    ouvert: false
+    priority: "0.6"
+    changefreq: monthly
+  bons-plans:
+    titre: Bons plans & Partenaires
+    ordre: 8
+    ouvert: true
+    priority: "0.7"
+    changefreq: monthly
+  autres:
+    titre: Autres pages
+    ordre: 9
+    ouvert: false
+    priority: "0.5"
+    changefreq: monthly

@@ -1,0 +1,100 @@
+{
+  "organisation": "ashpg-interce",
+  "url_organisation": "https://www.helloasso.com/associations/ashpg-interce",
+  "contact": "contact_at_assoc-gama.fr",
+  "adhesion": {
+    "titre": "Adhésion à GAMA 2026-2027",
+    "url": "https://www.helloasso.com/associations/ashpg-interce/adhesions/adhesion-2026-2027-1"
+  },
+  "enfants_adherents_gratuits": [
+    "spectacles-coups-de-coeur",
+    "visites-de-musees",
+    "voile",
+    "ski-de-fond"
+  ],
+  "activites": {
+    "plongee": [
+      {
+        "titre": "Plongée Inscription 2026-2027",
+        "type": "evenement",
+        "url": null,
+        "prix": "à partir de 35 €",
+        "periode": "du 01/09/2026 au 31/08/2027",
+        "source": "annuaire public HelloAsso (Eybens)"
+      },
+      {
+        "titre": "Sortie fosse Meyzieu - 6 décembre 2026",
+        "type": "evenement",
+        "url": "https://www.helloasso.com/associations/ashpg-interce/evenements/plongee-sortie-fosse-meyzieu-6-decembre-2026-2"
+      }
+    ],
+    "ski-de-fond": [
+      {
+        "titre": "Cours 2026-2027",
+        "type": "evenement",
+        "url": "https://www.helloasso.com/associations/ashpg-interce/evenements/ski-de-fond-cours-2026-2027"
+      }
+    ],
+    "tennis": [
+      {
+        "titre": "Terrain et intervenant 2026-2027",
+        "type": "evenement",
+        "url": "https://www.helloasso.com/associations/ashpg-interce/evenements/tennis-terrain-et-intervenant-2026-2027"
+      }
+    ],
+    "guitare": [
+      {
+        "titre": "Guitare 2026-2027",
+        "type": "adhesion",
+        "url": "https://www.helloasso.com/associations/ashpg-interce/adhesions/guitare-2026-2027"
+      }
+    ],
+    "montagne-ski-rando": [
+      {
+        "titre": "Raid hivernal",
+        "type": "evenement",
+        "url": "https://www.helloasso.com/associations/ashpg-interce/evenements/montagne-raid-hivernal"
+      },
+      {
+        "titre": "Raid de printemps",
+        "type": "evenement",
+        "url": "https://www.helloasso.com/associations/ashpg-interce/evenements/montagne-raid-de-printemps"
+      },
+      {
+        "titre": "Cycle 1000 A",
+        "type": "evenement",
+        "url": "https://www.helloasso.com/associations/ashpg-interce/evenements/montagne-cycle-1000a"
+      },
+      {
+        "titre": "Cycle 1000 B",
+        "type": "evenement",
+        "url": "https://www.helloasso.com/associations/ashpg-interce/evenements/montagne-cycle-1000b"
+      },
+      {
+        "titre": "Cycle 1200 A",
+        "type": "evenement",
+        "url": "https://www.helloasso.com/associations/ashpg-interce/evenements/montagne-cycle-1200a"
+      },
+      {
+        "titre": "Cycle 1200 B",
+        "type": "evenement",
+        "url": "https://www.helloasso.com/associations/ashpg-interce/evenements/montagne-cycle-1200b"
+      },
+      {
+        "titre": "Cycle 1400",
+        "type": "evenement",
+        "url": "https://www.helloasso.com/associations/ashpg-interce/evenements/montagne-cycle-1400"
+      },
+      {
+        "titre": "Formation DVA",
+        "type": "evenement",
+        "url": "https://www.helloasso.com/associations/ashpg-interce/evenements/montagne-formation-dva"
+      },
+      {
+        "titre": "Formation nivologie",
+        "type": "evenement",
+        "url": "https://www.helloasso.com/associations/ashpg-interce/evenements/montagne-formation-nivologie"
+      }
+    ]
+  }
+}

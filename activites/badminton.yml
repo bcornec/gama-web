@@ -1,0 +1,109 @@
+titre: Badminton
+categorie: cat-sports-indoor
+menu: false
+retour_url: sports-indoor.html
+bandeau: /images/Badminton_2000x260.jpg
+brouillon: true
+accroche: pratiquer un sport de raquette amusant et dynamique
+
+descriptif: |
+  <p>Pratiquez<strong> ce sport avec vos collègues dans un environnement amical !</strong></p>
+  <p>Accessible à toutes et tous - tous niveaux</p>
+  <p><strong>En adhérant au club de badminton vous bénéficiez :<br/></strong></p>
+  <p>De créneaux pour jouer entre adhérents, sans réservation, du lundi au vendredi</p>
+  <p>De la possibilité d'un pratique en compétition FFBA</p>
+  <p>Prenez la licence FFBA pour participer aux compétitions interclubs et aux tournois, en simple ou en double</p>
+
+tarifs: |
+  <p>Adhésion à GAMA nécessaire (<a href="https://www.helloasso.com/associations/ashpg-interce/adhesions/adhesion-2026-2027-1" rel="noopener noreferrer" target="_blank">adhérer en ligne</a>).</p>
+  <div class="table-responsive"><table class="table table-striped">
+  <tbody>
+  <tr>
+  <td>
+  </td>
+  <td>
+  <strong>Tarifs<br/></strong>
+  </td>
+  </tr>
+  <tr>
+  <td>
+  <strong>Coût annuel de l'Adhésion<br/></strong>
+  </td>
+  <td>
+  <strong>10,00 €</strong>
+  </td>
+  </tr>
+  <tr>
+  <td>
+  <strong>Licences compétition FFBAD</strong>
+  </td>
+  <td>
+  <strong>63,32 €</strong>
+  </td>
+  </tr>
+  <tr>
+  <td>
+  <strong>Ventes de volants</strong>
+  </td>
+  <td>
+  <p><strong>21,00 € (Babolat 4 )</strong></p>
+  <p><strong>23,50 € (Forza 600) </strong></p>
+  </td>
+  </tr>
+  </tbody>
+  </table></div>
+
+infos_pratiques: |
+  <p><strong>Lieu: </strong>Gymnases des locaux de l’association - terrains Taraflex </p>
+  <p><strong>Compétitions interclubs</strong> le soir pendant les créneaux de l’activité ou 5 dimanches dans l'année</p>
+  <p><strong>Tournois</strong> les week-ends</p>
+  <p><strong>Comme pour toutes les activités sportives</strong> de GAMA vous devez fournir un certificat medical dès l'inscription</p>
+  <p><strong>Pour obtenir les licences competition FFBA</strong> il est nécessaire de fournir le formulaire de certificat medical FFBA </p>
+  <p><strong>Matériel prêté </strong>raquettes - volants</p>
+  <div class="table-responsive"><table class="table table-striped">
+  <tbody>
+  <tr>
+  <td>
+  <strong>Lundi</strong>
+  </td>
+  <td>
+  <strong>17h - 23h - 4 terrains taraflex</strong>
+  </td>
+  </tr>
+  <tr>
+  <td>
+  <strong>Mardi</strong>
+  </td>
+  <td>
+  <strong>11h30 - 14h - 2 terrains taraflex</strong>
+  </td>
+  </tr>
+  <tr>
+  <td>
+  <strong>Mercredi</strong>
+  </td>
+  <td>
+  <p><strong>11h30 - 14H00</strong></p>
+  <p><strong>17h - 23h</strong></p>
+  <p><strong>4 terrains taraflex</strong></p>
+  </td>
+  </tr>
+  <tr>
+  <td>
+  <strong>Jeudi</strong>
+  </td>
+  <td>
+  <strong>11h30 - 14h - 4 terrains taraflex</strong>
+  </td>
+  </tr>
+  <tr>
+  <td>
+  <strong>Vendredi</strong>
+  </td>
+  <td>
+  <p><strong>11h30 - 14h - 4 terrains taraflex</strong></p>
+  <p><strong>17h30 - 23h - 4 terrains taraflex</strong></p>
+  </td>
+  </tr>
+  </tbody>
+  </table></div>

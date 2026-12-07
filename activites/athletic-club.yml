@@ -1,0 +1,70 @@
+title: Athletic Club
+accroche: Renforcement et entretien musculaire
+categorie: sports-indoor
+libelle: Athletic Club
+ordre: 10
+bandeau: /images/Athletic_club_2000_X_260.jpg
+sections:
+  descriptif: |
+    GAMA vous propose un partenariat avec l'Athletic Club Eybens avec des tarifs préférentiels pour une salle de sport très bien équipée proche de nos locaux.
+
+    La salle de l’Athletic Club est situé au 2eme étage du [Gymnase Roger Journet,](https://www.openstreetmap.org/#map=19/45.15136/5.74252) rue des Ruires à Eybens.
+
+    **Les prestations proposées**
+
+    * **Renforcement et entretien musculaire**
+
+    L'Athletic Club Eybens propose des séances de remise en forme et de conditionnement physique personnalisées aux besoins spécifiques de chaque adhérent. Leur coach diplômé prépare un programme adapté à la personne, que ce soit pour de la perte de poids, une réathlétisation suite à une opération, une préparation spécifique en vue de reprendre la saison de ski, pour faire de la musculation, etc...
+
+    * **Cours collectifs**
+
+    Nouveauté rentrée de septembre 2024, l’ACE propose des créneaux de cours collectifs les mardis et vendredis de 9h30 à 13h30 dans une salle située juste à côté de la salle de musculation au gymnase Roger Journet. Cette activité complète les cours de musculation déjà proposés. Ces cours seront animés par Coach Damien, qui propose notamment en exclusivité grenobloise un cours de Stretching Postural® - Méthode Jean-Pierre Moreau.
+
+    | | **Mardi** | **Vendredi** |
+    | :--- | :--- | :--- |
+    | **9h30-10h30** | **Gym Douce** | **Gym Douce** |
+    | **10h30-11h30** | **Stretching Postural** | **Stretching Postural** |
+    | **11h30-12h30** | **Gym Douce** | **Cardio/Renfo** |
+    | **12h30-13h30** | **Cardio/Renfo** | **Stretching Postural** |
+
+    * **Gym douce**
+
+    La Gym Douce renforce les muscles en profondeur, notamment ceux du bas du dos, la ceinture abdominale, les fessiers ou les cuisses. Elle améliore les postures et travaille également la souplesse. La Gym Douce est accessible à tous et comprend l’utilisation de petits matériels (élastiques, ballons, bâtons…)
+
+    * **Stretching Postural® - Méthode Jean-Pierre Moreau**
+
+    C’est une technique corporelle globale statique assurée par des respirations spécifiques. Elle alterne des postures toniques agissant majoritairement sur la musculature posturale rachidienne, et des postures passives permettant un relâchement musculaire. Il permet d’améliorer l’attitude et la gestuelle. Ce travail postural s’applique à tous : c’est un travail du corps dans sa globalité, en plus d’améliorer le maintien, il soulage également diverses pathologies.
+
+    * **Cardio/Renfo**
+
+    Inspirée des entraînements à intervalles, cette technique se base sur des mouvements pour tout le corps réalisés à une haute intensité entrecoupée de courtes périodes de récupération. L’utilisation de techniques d’intensification permet de faire monter le cœur sans imposer de rythme au groupe. Chacun est libre d’appliquer son propre rythme. La fin de la séance est consacrée aux étirements.
+  tarifs: |
+    L'adhésion à GAMA vaut adhésion à l'Athletic Club Eybens.
+
+    Tarifs 2026/2027 à venir.
+
+    **Tarifs**
+
+    | | |
+    | :--- | :--- |
+    | 1 séance "renforcement et entretien musculaire" ou 1 cours collectif par semaine | - € / an |
+    | 2 séances "renforcement et entretien musculaire" ou 2 cours collectifs par semaine ou 1 séance "renforcement et entretien musculaire" et un cours collectif par semaine | - € / an |
+  infos_pratiques: |
+    Inscription sur place à l'[Athletic CLub Ebeyns](https://athletic-club-eybens.wixsite.com/athletic-club-eybens)
+
+    La salle de l’Athletic Club est situé au 2eme étage du [Gymnase Roger Journet,](https://www.openstreetmap.org/#map=19/45.15136/5.74252) rue des Ruires à Eybens.
+
+#    Le RA de cette activité est [Maxime Lotte](mailto:maxime.lotte@hpe.com) que vous pouvez contacter pour des détails sur les propositions en salle.
+  contact: |
+    Une question sur **Athletic Club** ? Écrivez-nous.
+
+    [Contacter GAMA par e-mail](mailto:contact_at_assoc-gama.fr?subject=Athletic%20Club%20-%20demande%20d%27information)
+inscription:
+  adhesion_helloasso: https://www.helloasso.com/associations/ashpg-interce/adhesions/adhesion-2026-2027-1
+  activite_helloasso:
+    label: Les inscriptions se font sur place en présentant sa carte d'adhérent GAMA
+    #url: https://www.helloasso.com/associations/ashpg-interce
+  fallback:
+    label: S'inscrire à l'activité (ou par e-mail)
+    url: mailto:contact_at_assoc-gama.fr?subject=Inscription%20-%20Athletic%20Club
+retour: sports-outdoor.html

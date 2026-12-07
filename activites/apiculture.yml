@@ -1,0 +1,49 @@
+title: Apiculture
+accroche: vENEZ DeCOUVRIR LE MONDE MERVEILLEUX DES ABEILLES
+categorie: loisirs-outdoor
+libelle: Apiculture
+ordre: 10
+bandeau: /images/Apiculture_2000x260.jpg
+sections:
+  descriptif: |
+    Au travers de l’activité : **Apiculture GAMA Grenoble**
+
+    * Faire découvrir aux adhérents le monde merveilleux des abeilles,
+    * Organiser des visites du rucher,
+    * Permettre aux adhérents de se familiariser avec la ruche et les abeilles,
+    * Accompagner les adhérents qui décident d'acquérir une ou plusieurs ruches,
+    * Inciter les adhérents à se former et à rejoindre un Syndicat Apicole (SAD Syndicat Apicole Dauphinois, Abeille Dauphinoise, …)
+
+    [Règlement Apiculture](../upload/client/2-DOCUMENTS_ICE/loisir/Reglement_Activite_Apiculture_Inter_CE_Grenoble.pdf)
+  tarifs: |
+    Adhésion à GAMA nécessaire pour accéder à cette activité.
+
+    Tarifs 2026/2027 à venir
+
+    | **Descriptif** | **Tarifs ** |
+    | :--- | :--- |
+    | **Inscription annuelle** | **- €** |
+  infos_pratiques: |
+    **L'activité s'adresse à tous, quelque soit le niveau**
+
+    Les combinaisons d'apiculteurs sont fournies aux participants qui n'en ont pas et sont conservées et nettoyées par lui-même. Le matériel commun est désinfecté à chaque séance.
+
+    Des prêts de matériel se font toute l'année : extracteur, ruchettes, hausses...
+
+    **Horaires / lieux et périodes**
+
+    Nous n'avons pas de jours fixes. La planification des interventions est assurée par les responsables. Celles-ci sont tributaires du temps et des saisons, ainsi les séances peuvent être annulées en cas de mauvais temps.
+
+    Les rendez-vous se font près des ruchers concernés par la pratique.
+
+    En période hivernale, des ateliers d’apiculture sont organisés pour préparer la saison.
+  contact: |
+    Une question sur **Apiculture** ? Écrivez-nous.
+
+    [Contacter GAMA par e-mail](mailto:contact_at_assoc-gama.fr?subject=Apiculture%20-%20demande%20d%27information)
+inscription:
+  adhesion_helloasso: https://www.helloasso.com/associations/ashpg-interce/adhesions/adhesion-2026-2027-1
+  fallback:
+    label: S'inscrire à l'activité (par e-mail)
+    url: mailto:contact_at_assoc-gama.fr?subject=Inscription%20-%20Apiculture
+retour: loisirs-outdoor.html

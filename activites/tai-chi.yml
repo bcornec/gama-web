@@ -1,0 +1,42 @@
+# Fichier YAML généré en mode Markdown depuis tai-chi.html
+titre: "Tai Chi"
+categorie: sports-indoor
+libelle: Tai Chi
+ordre: 30
+accroche: "HARMONIE DU corps et de l'esprit"
+bandeau: /images/Tai_chi_ICE_2000_x_260.jpg
+email_contact: contact_at_assoc-gama.fr
+brouillon: true
+adhesion_enfants_gratuite: false
+
+helloasso:
+  adhesion_url: https://www.helloasso.com/associations/ashpg-interce/adhesions/adhesion-2026-2027-1
+  activite_url: https://www.helloasso.com/associations/ashpg-interce
+
+descriptif: |
+  **TAI CHI**
+
+  Le Tai-Chi est une gymnastique énergétique globale qui consiste à réaliser un ensemble de mouvements continus et circulaires exécutés avec lenteur et précision dans un ordre préétabli.
+
+  Cette gymnastique énergétique globale se décline en plusieurs styles : certaines écoles visent surtout la prise de conscience de soi par une approche intérieure, tandis que d’autres favorisent les techniques de combat. La plupart des écoles ont toutefois abandonné leur intention martiale au profit du développement de la souplesse et de l'éveil du Qi.
+
+tarifs: |
+  Adhésion à GAMA nécessaire pour s'inscrire à l'activité.
+
+  | **Tarif** | **Prix (hors subventions partenaires)** |
+  | --- | --- |
+  | **Cours Tai Chi (annuel)** | **210 €** |
+
+infos-pratiques: |
+  **Prévoir** une tenue confortable et une serviette pour protéger le tapis.
+
+  Merci d'arriver 5 mn avant le début du cours !
+
+  | **Jour & Horaires** | **Locaux de l’association - Salle Calypso** |
+  | --- | --- |
+  | **Mardi de 18h-19h30** | **Tai Chi avec Pascaline** |
+
+contact: |
+  Une question sur **Tai Chi** ? Écrivez-nous.
+
+  <p><a class="boutonContenu" href="mailto:contact_at_assoc-gama.fr?subject=Tai%20Chi%20-%20demande%20d%27information">Contacter GAMA par e-mail</a></p>

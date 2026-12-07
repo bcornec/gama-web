@@ -1,0 +1,61 @@
+<footer id="gama-site-footer">
+    <div id="gama-footer-custom" class="gama-conteneur">
+        <div class="gama-bloc gama-bloc-large gama-bloc-grille-large" id="container-footer-perso"><div class="row">
+            <div class="" id="content-col-footer-logo"><div class="gama-contenu">
+                <a class="footer-logo" href="/index.shtml" title="Association GAMA : accueil"><img src="/images/Logo_GAMA_Reduit.jpg" alt="Association GAMA"></a>
+            </div></div>
+            <div class="" id="content-col-footer"><div class="gama-contenu">
+                <h4>Contact</h4>
+                <address>Zone GrandAlpe<br>14 Rue de Belledonne<br>38320 Eybens</address>
+                <p><a class="mel" href="#" data-mel-u="contact" data-mel-d="assoc-gama.fr">contact courriel</a><noscript> (contact [arobase] assoc-gama.fr)</noscript></p>
+            </div></div>
+            <div class="" id="content-col-footer4"><div class="gama-contenu">
+                <ul>
+                    <li><a href="/gama/plan-du-site.shtml">Plan du site</a></li>
+                    <li><a href="/gama/mentions-legales.shtml">Mentions légales</a></li>
+                    <li><a href="/gama/politique-de-confidentialite.shtml">Politique de confidentialité</a></li>
+                </ul>
+            </div></div>
+        </div></div>
+    </div>
+</footer>
+<!--
+Ce script pilote des accordéons HTML natifs (<details> situés à l'intérieur de .accordeon) avec quatre comportements :
+
+    Bouton « Tout déplier / Tout replier » (#acc-toggle-all) : s'il existe et qu'il y a au moins un <details>, il affiche le bouton (hidden = false) ; au clic, il ouvre tous les accordéons si au moins un est fermé, ou les referme tous s'ils sont déjà ouverts, et met à jour le libellé du bouton.
+
+    Ouverture automatique sur ancre (#hash) : lit location.hash, cherche l'élément correspondant (getElementById) et, si c'est un <details>, l'ouvre (open = true) et scrolle dessus (scrollIntoView()). Écoute aussi les changements d'ancre (hashchange).
+
+    Dépliage automatique avant impression (beforeprint) : mémorise l'état ouvert/fermé de chaque <details> dans etat, puis ouvre tout pour que le contenu masqué soit imprimable.
+
+    Restauration après impression (afterprint) : remet chaque <details> dans l'état qu'il avait avant l'impression.
+-->
+<script>
+(function () {
+  var items = [].slice.call(document.querySelectorAll('.accordeon details'));
+  var btn = document.getElementById('acc-toggle-all');
+  if (btn && items.length) {
+    btn.hidden = false;
+    btn.addEventListener('click', function () {
+      var ouvrir = items.some(function (d) { return !d.open; });
+      items.forEach(function (d) { d.open = ouvrir; });
+      btn.textContent = ouvrir ? 'Tout replier' : 'Tout déplier';
+    });
+  }
+  function ouvrirAncre() {
+    var id = decodeURIComponent(location.hash.slice(1));
+    var el = id && document.getElementById(id);
+    if (el && el.tagName === 'DETAILS') { el.open = true; el.scrollIntoView(); }
+  }
+  window.addEventListener('hashchange', ouvrirAncre);
+  ouvrirAncre();
+  var etat = [];
+  window.addEventListener('beforeprint', function () {
+    etat = items.map(function (d) { return d.open; });
+    items.forEach(function (d) { d.open = true; });
+  });
+  window.addEventListener('afterprint', function () {
+    items.forEach(function (d, i) { d.open = etat[i]; });
+  });
+})();
+</script>

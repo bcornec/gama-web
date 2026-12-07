@@ -1,0 +1,35 @@
+# Pavés de la zone « Mes activités » de la page d'accueil (ordre = ordre d'affichage).
+# slug    : nom de la page de la catégorie (activites/<slug>.shtml) et valeur de « categorie: » des .yml
+# couleur : classes CSS de la colonne (vertClair, jaune, cyan, bleucyan, vertpomme, orange...)
+# rangee  : activites (1re ligne) ou sports (2e ligne)
+categories:
+- slug: culture
+  label: Culture
+  image: /images/Culture_259x358.jpg
+  couleur: vertClair
+  rangee: activites
+- slug: loisirs-indoor
+  label: Loisirs intérieur
+  image: /images/LoisirIndoor_259x358.jpg
+  couleur: jaune
+  rangee: activites
+- slug: loisirs-outdoor
+  label: Loisirs extérieur
+  image: /images/LoisirsOutdoor_259x358.jpg
+  couleur: cyan
+  rangee: activites
+- slug: sports-nature
+  label: Sports nature
+  image: /images/SportsNature_259x358.jpg
+  couleur: bleucyan
+  rangee: sports
+- slug: sports-indoor
+  label: Sports intérieur
+  image: /images/SportIndoor_259x358.jpg
+  couleur: vertClair vertpomme
+  rangee: sports
+- slug: sports-outdoor
+  label: Sports extérieur
+  image: /images/SportsOutdoor_259x358.jpg
+  couleur: orange
+  rangee: sports

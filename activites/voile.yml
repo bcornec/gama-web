@@ -1,0 +1,40 @@
+# Fichier YAML généré en mode Markdown depuis voile.html
+titre: "Voile"
+categorie: sports-nature
+libelle: Voile
+ordre: 50
+accroche: "en FAMILLE, ENTRE AMIS, PRENEZ LE LARGE !"
+bandeau: /images/Voile_2000x260.jpg
+email_contact: contact_at_assoc-gama.fr
+adhesion_enfants_gratuite: true
+
+helloasso:
+  adhesion_url: https://www.helloasso.com/associations/ashpg-interce/adhesions/adhesion-2026-2027-1
+  activite_url: https://www.helloasso.com/associations/ashpg-interce
+  bouton_autre_label: "Je contacte le RA"
+  bouton_autre_url: "mailto:olivier.peral_at_hp.com"
+
+descriptif: |
+  La section voile vous permet de découvrir **la pratique de la voile** avec un Chef de bord de la section encadrant la sortie
+  **En famille, entre amis, ou avec d’autres équipiers** qui se sont inscrits à la sortie
+
+  Pour une première sortie en toute tranquillité, pour te détendre le temps d'un week-end ou pour découvrir la pratique de la voile, ton chef de bord sera ravi de partager sa passion et d’adapter **la navigation en fonction de tes envies**
+  **La section met à disposition** des ressources d’organisation, une expérience et un matériel difficilement accessibles individuellement
+  Nous abordons cette activité dans un esprit associatif et de partage, mais aussi de responsabilisation des participants et nous gardons une priorité constante sur la sécurité des personnes
+
+tarifs: |
+  <p class="info-enfants"><strong>Enfants d'adhérents : adhésion gratuite.</strong> Sur cette activité, l'adhésion à GAMA des enfants d'adhérents est gratuite. <a href="mailto:contact_at_assoc-gama.fr?subject=Code%20adh%C3%A9sion%20enfant%20d%27adh%C3%A9rent%20-%20Voile">Contactez GAMA</a> pour obtenir le code qui permet de bénéficier de cette réduction. Les enfants doivent néanmoins être adhérents : l'adhésion les couvre en matière d'assurance et sur le plan administratif.</p>
+
+  | **Tarification 2026-2027** |
+  | --- |
+  | **en fonction des sorties (budget à titre indicatif : 250€ et 300€ / personne)** |
+
+infos-pratiques: |
+  Agenda des sorties, informations inscriptions et plus d'informations, site de l'activité voile croisiere :
+
+  [Voile croisiere GAMA](http://www.voilecroisiere.fr/)
+
+contact: |
+  Une question sur **Voile** ? Écrivez-nous.
+
+  <p><a class="boutonContenu" href="mailto:contact_at_assoc-gama.fr?subject=Voile%20-%20demande%20d%27information">Contacter GAMA par e-mail</a></p>

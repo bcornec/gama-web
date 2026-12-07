@@ -1,0 +1,76 @@
+# Fichier YAML généré en mode Markdown depuis tennis.html
+titre: "Tennis"
+categorie: sports-outdoor
+libelle: Tennis
+ordre: 20
+accroche: "LE TENNIS SOUS TOUTES SES FORMEs"
+bandeau: /images/Tennis_2000x260.jpg
+email_contact: contact_at_assoc-gama.fr
+adhesion_enfants_gratuite: false
+
+helloasso:
+  adhesion_url: https://www.helloasso.com/associations/ashpg-interce/adhesions/adhesion-2026-2027-1
+  activite_url: https://www.helloasso.com/associations/ashpg-interce/evenements/tennis-terrain-et-intervenant-2026-2027
+  formulaire_titre: "Terrain et intervenant 2026-2027"
+  bouton_label: "S'inscrire sur HelloAsso"
+
+descriptif: |
+  L'activité tennis se décline de façons multiples : du loisir à la compétition, en passant par des leçons et des stages.
+
+  **Pratique libre**
+
+  Une adhésion supplémentaire permet l'accès aux terrains couverts du TC Echirolles, dans certaines plages horaires.
+
+  **Activités encadrées**
+
+  Les cours hebdomadaires par trimestre.
+
+  Vous pouvez perfectionner votre niveau de tennis par des séances d'entainement encadrées par un professeur en groupe de 3, 4 ou 5 personnes
+
+  - durant tout un trimestre - 9 séances - 12 h de cours entre midi et deux.
+
+  Lieu : Seyssins
+
+  Les stages d'été le soir
+
+  -Durant une semaine pendant l'été - 7 séances soit 7 h 30 de cours, de 17 h-18h30 ou de 18h30-20h
+
+  Lieu : terrain de tennis de GAMA
+
+  Compétition
+
+  Vous rejoignez une équipe constituée de joueurs volontaires et vous souhaitez représenter GAMA dans le championnat corporatif de l'Isère.
+
+tarifs: |
+  Adhésion à GAMA nécessaire ([adhérer en ligne](https://www.helloasso.com/associations/ashpg-interce/adhesions/adhesion-2026-2027-1)).
+
+  | Adhésion annuelle * | 10 € |
+  | --- | --- |
+  | Licence FFT | 33 € |
+  | Prestation TC Echirolles | 120 € |
+
+  * la cotisation annuelle de 10 euros, donne droit à l’utilisation du terrain de tennis
+
+infos-pratiques: |
+  **Conditions :**
+
+  Professeur : Laurent Bassini
+
+  Tous niveaux acceptés.
+
+  Un certificat médical d'aptitude à la pratique de tennis est obligatoire dès l'inscription.
+
+  **Horaires / Lieu :**
+
+  **Echirolles**
+
+  Un accord donne accès au 4 cours couverts et 4 cours extérieurs du club de Tennis d'Echirolles entre 11h30 et 14h30 en semaine, moyennant une cotisation annuelle supplémentaire de 120 €
+
+  **Gymnase de la Ligue FFT à Seyssins**
+
+  Pour les cours hebdomadaires
+
+contact: |
+  Une question sur **Tennis** ? Écrivez-nous.
+
+  <p><a class="boutonContenu" href="mailto:contact_at_assoc-gama.fr?subject=Tennis%20-%20demande%20d%27information">Contacter GAMA par e-mail</a></p>

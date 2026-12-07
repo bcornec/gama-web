@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr" class="no-js">
+<head>
+    <meta name="description" content="Convention de partenariat avec GAMA : avantages pour les CSE partenaires et leurs salariés, services, infrastructures et contact.">
+    <title>Convention de partenariat avec GAMA - Association GAMA</title>
+    <link rel="canonical" href="https://www.assoc-gama.fr/gama/convention-partenariat.shtml">
+    <meta name="theme-color" content="#ffffff">
+<!--#include virtual="/includes/head.html" -->
+<!--#include virtual="/includes/style.html" -->
+</head>
+<body class="activite-page">
+
+<!--#include virtual="/includes/menu.html" -->
+
+<section id="gama-site-body">
+<div id="gama-site-container">
+<div id="gama-site-content">
+<article class="activite cat-gama">
+<div class="activite-bandeau"><img src="/images/DevenirPartenaire_2000x260.jpg" alt="" onerror="this.parentNode.className+=' no-img';this.parentNode.removeChild(this)"></div>
+<div class="gama-conteneur">
+<header class="activite-entete">
+<h1>Convention de partenariat avec GAMA</h1>
+<p class="activite-accroche">Découvrez les modalités et avantages d'une convention de partenariat avec l'association GAMA.</p>
+</header>
+<div class="activite-actions">
+<button type="button" id="acc-toggle-all" hidden>Tout déplier</button>
+</div>
+<div class="accordeon">
+<details id="avantages-cse" open>
+<summary>Avantages pour le CSE partenaire</summary>
+<div class="acc-corps">
+<ul>
+<li>Augmente l'offre de services pour un coût abordable</li>
+<li>Participe à l'amélioration du bien-être des employés</li>
+<li>Liens entre sociétés du bassin grenoblois</li>
+<li>Possibilité de tiers payant sur la part subventionnée par le CSE partenaire</li>
+<li>Participants assurés sans surcoût via la MACIF pour les activités effectuées</li>
+<li>Coût prévisionnel annuel : entre 20 et 200 €/employé adhérent en fonction des activités offertes (couvrant les frais fixes informatiques, le service de l’équipe professionnelle et les locaux)</li>
+</ul>
+</div>
+</details>
+<details id="avantages-salaries">
+<summary>Avantages pour les employés du CSE partenaire</summary>
+<div class="acc-corps">
+<ul>
+<li>Activités à tarif partenaire préférentiel (environ -20 % sur le tarif du bassin grenoblois)</li>
+<li>Accès à de nouvelles activités</li>
+<li>Regroupement de salariés inter-entreprises par affinités d'activités</li>
+<li>Augmente le lien social entre salariés de l’entreprise</li>
+<li>Possibilité de prise en charge complémentaire par votre CSE (subvention)</li>
+</ul>
+</div>
+</details>
+<details id="services-infrastructures">
+<summary>Services et infrastructures</summary>
+<div class="acc-corps">
+<h3>Les services proposés</h3>
+<ul>
+<li>16 activités sportives</li>
+<li>18 activités culture, loisir, bien-être, ludothèque, prêt de matériel</li>
+<li>Activités mutualisées (Arbre de Noël, Fête de fin d’année &amp; de la musique)</li>
+<li>Location de salles pour des événements (conférences, concert, sport, …)</li>
+<li>Sécurité sanitaire et physique des infrastructures, contrôle d’accès</li>
+</ul>
+<h3>Les infrastructures d’accueil</h3>
+<ul>
+<li>2 gymnases (vestiaires avec douches)</li>
+<li>1 terrain de tennis, les locaux de l’association, 1 salle de spectacle</li>
+<li>10 salles multi-activités équipées</li>
+<li>Un parking gratuit</li>
+</ul>
+<p><img src="/images/Photo_du_foyer_InterCE.jpg" alt="Photo des locaux et infrastructures GAMA" style="width: 100%; height: auto;"></p>
+</div>
+</details>
+<details id="activites-proposees">
+<summary>Les activités proposées par GAMA</summary>
+<div class="acc-corps">
+<p><img src="/images/Plaquette_2024_2025.PNG" alt="Aperçu des activités proposées par GAMA" style="width: 100%; height: auto;"></p>
+</div>
+</details>
+<details id="contact">
+<summary>Pour plus d'information, contactez-nous</summary>
+<div class="acc-corps">
+<div class="helloasso-cta">
+<p><strong>Une question, une demande ?</strong></p>
+<p>Contactez GAMA par courrier électronique.</p>
+<p><a class="boutonContenu" href="mailto:contact_at_assoc-gama.fr?subject=Convention%20de%20partenariat">Contacter GAMA par e-mail</a></p>
+</div>
+</div>
+</details>
+</div>
+<p class="activite-retour"><a class="boutonContenu back" href="/index.shtml">&lt; Retour</a></p>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!--#include virtual="/includes/footer.html" -->
+</body>
+</html>

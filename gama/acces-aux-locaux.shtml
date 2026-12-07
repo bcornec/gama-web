@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr" class="no-js">
+<head>
+    <meta name="description" content="Accès aux locaux de l'association GAMA : plan d'accès et renseignements.">
+    <title>Accès aux locaux - Association GAMA</title>
+    <link rel="canonical" href="https://www.assoc-gama.fr/gama/acces-aux-locaux.shtml">
+    <meta name="theme-color" content="#ffffff">
+<!--#include virtual="/includes/head.html" -->
+<!--#include virtual="/includes/style.html" -->
+</head>
+<body class="activite-page">
+
+<!--#include virtual="/includes/menu.html" -->
+
+<section id="gama-site-body">
+<div id="gama-site-container">
+<div id="gama-site-content">
+<article class="activite cat-gama">
+<div class="activite-bandeau"><img src="/images/Service_2000x260.jpg" alt="" onerror="this.parentNode.className+=' no-img';this.parentNode.removeChild(this)"></div>
+<div class="gama-conteneur">
+<header class="activite-entete">
+<h1>Accès aux locaux</h1>
+<p class="activite-accroche">Retrouvez le plan d'accès et les informations pour rejoindre les locaux de l'association GAMA.</p>
+</header>
+<div class="activite-actions">
+<button type="button" id="acc-toggle-all" hidden>Tout déplier</button>
+</div>
+<div class="accordeon">
+<details id="plan-acces" open>
+<summary>Plan d'accès aux locaux</summary>
+<div class="acc-corps">
+<p><img src="/images/AccessFoyer.png" alt="Plan d'accès aux locaux GAMA" style="width: 100%; height: auto;"></p>
+<p><img src="/images/Plan_foyer_InterCE.jpg" alt="Plan du site et des locaux GAMA" style="width: 100%; height: auto;"></p>
+</div>
+</details>
+<details id="contact">
+<summary>Renseignements</summary>
+<div class="acc-corps">
+<p>Besoin d'un renseignement pour venir sur site ?</p>
+<div class="boutons">
+<a class="boutonContenu" href="mailto:contact_at_assoc-gama.fr?subject=Acc%C3%A8s%20aux%20locaux%20-%20Renseignements">Contactez-nous par e-mail</a>
+</div>
+</div>
+</details>
+</div>
+<p class="activite-retour"><a class="boutonContenu back" href="/index.shtml">&lt; Retour</a></p>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!--#include virtual="/includes/footer.html" -->
+</body>
+</html>

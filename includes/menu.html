@@ -1,0 +1,37 @@
+<!-- menu.html : haut de page commun à toutes les pages (en-tête, menu).
+     Inclus dans chaque page par une directive SSI « include virtual » pointant vers ce fichier.
+     Les chemins sont absolus (/…) : ils fonctionnent à n'importe quelle profondeur de dossier.
+     Modifier ce fichier modifie toutes les pages. Ne pas y écrire la directive elle-même (boucle infinie).
+     Comportement (survol des sous-menus) : js/gama.js. Bouton « burger » : Bootstrap 5 (collapse). -->
+<a name="hautPageAuto"></a>
+
+<header id="gama-site-header">
+    <nav id="gama-navbar-menu" class="navbar navbar-expand-lg" aria-label="Menu principal">
+        <div class="gama-conteneur gama-navbar-corps">
+            <a class="gama-entete-logo" href="/index.shtml" title="Association GAMA : accueil"><img src="/images/Logo_GAMA_Reduit.jpg" alt="Association GAMA"></a>
+            <button class="navbar-toggler navbar-toggle-menu collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#gama-navbar-menu-collapse" aria-controls="gama-navbar-menu-collapse" aria-expanded="false" aria-label="Afficher le menu"><span class="navbar-toggler-icon"></span></button>
+            <div id="gama-navbar-menu-collapse" class="collapse navbar-collapse">
+                <ul class="navbar-nav">
+                <li class="menuNum-0 has-sub-level">
+                    <a id="menurub-0" class="menuClass1" href="/gama/presentation.shtml" aria-haspopup="true" aria-expanded="false">GAMA</a>
+                    <ul class="dropdown-menu">
+                        <li class="menuLvl"><a class="menuClass1" href="/gama/association.shtml">L&#039;association</a></li>
+                        <li class="menuLvl"><a class="menuClass1" href="/gama/acces-aux-locaux.shtml">Accès aux locaux</a></li>
+                        <li class="menuLvl"><a class="menuClass1" href="/gama/location-espaces.shtml">Location d&#039;espaces</a></li>
+                        <li class="menuLvl"><a class="menuClass1" href="/gama/guide-responsable-activite.shtml">Guide du Responsable d&#039;Activité</a></li>
+                    </ul>
+                </li>
+                <li class="menuNum-1 has-sub-level">
+                    <a id="menurub-1" class="menuClass1" href="/gama/adherer.shtml" aria-haspopup="true" aria-expanded="false">Adhérer à GAMA</a>
+                    <ul class="dropdown-menu">
+                        <li class="menuLvl"><a class="menuClass2" href="/gama/pourquoi-adherer.shtml">Pourquoi adhérer à l&#039;association GAMA</a></li>
+                        <li class="menuLvl"><a class="menuClass2" href="/gama/bons-plans.shtml">Les bons plans de nos partenaires</a></li>
+                        <li class="menuLvl"><a class="menuClass2" href="/gama/convention-partenariat.shtml">Convention de partenariat avec GAMA</a></li>
+                        <li class="menuLvl"><a class="menuClass2" href="/gama/adhesion.shtml">Adhérer à l&#039;association GAMA</a></li>
+                    </ul>
+                </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>

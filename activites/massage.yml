@@ -1,0 +1,69 @@
+# Fichier YAML généré en mode Markdown depuis massage.html
+titre: "Massage"
+categorie: loisirs-indoor
+menu: false
+accroche: "PROFITEZ D'UNE PAUSE MASSAGE SUR VOTRE LIEU DE TRAVAIL"
+bandeau: /images/BienEtreMass_2000x260.jpg
+brouillon: true
+email_contact: contact_at_assoc-gama.fr
+adhesion_enfants_gratuite: false
+
+helloasso:
+  adhesion_url: https://www.helloasso.com/associations/ashpg-interce/adhesions/adhesion-2026-2027-1
+  activite_url: https://www.helloasso.com/associations/ashpg-interce
+  bouton_autre_label: "INSCRIPTION MASSAGE"
+  bouton_autre_url: "https://docs.google.com/spreadsheets/d/1W2qVEER25v6Vli4hw7xltBOY4mLqqwPP9ZnZfGl8fjw/edit?gid=1283434226#gid=1283434226"
+
+descriptif: |
+  **Oubliez le stress et la fatigue ... retrouvez une énergie nouvelle !**
+
+  Un massage de bien-être c'est une exploration sensorielle, une merveilleuse bulle de détente ... Prendre le temps, prendre soin de soi ...
+
+  Vous souhaitez soulager des tensions musculaires ou articulaires ? Gagner en sérénité ? Améliorer votre récupération sportive ? Ressentir intensément le relâchement du corps et de l'esprit ? ... Venez profiter d'une pause bien-être et découvrir les bienfaits du massage dans notre Nouvel Espace Bien-Etre refait à neuf.
+
+  GAMA propose des massages avec Pascaline ; l’intervenante en Taï Chi, très douce et très accueillante, elle saura vous conseiller pour répondre à vos besoins et vos douleurs.
+
+  A vous de choisir le type de massage dans ce qu’elle propose et le temps souhaité.
+
+  Pour profiter de cet instant vous devez réserver votre créneau dans l'onglet "Inscription massage" en indiquant :
+
+  - Nom et prénom
+
+  - Choix du massage
+
+  - Le temps (réserver le nombre de créneau nécessaire en fonction du temps choisi)
+
+  <img alt="" class="img-responsive" loading="lazy" onerror="this.style.display='none'" src="/images/Massage_GNB.jpg">
+
+  ### [DeSCRIPTIF DES MASSAGES PROPOSÉS](../upload/client/2-DOCUMENTS_ICE/loisir/activite_massage._descriptif_web.pdf)
+
+tarifs: |
+  |  | **Extérieur** |
+  | --- | --- |
+  | **Massage 1h30** | **97.50 €** |
+  | **Massage 1h** | **65 €** |
+  | **Massage 30 minutes** | **32.50 €** |
+  | **Massage 15 minutes** | **16.25 €** |
+
+  Vous serez facturé par votre compte de GAMA.
+
+  Vous pourrez télécharger une facture acquittée, une fois votre prélèvement bancaire effectué uniquement en allant sur "Mon Compte" / "Mes Inscriptions".
+
+infos-pratiques: |
+  ### SALLE ESPACE BIEN ÊTRE
+
+  **Durée des massages : de 15 minutes à 1h30**
+
+  |  | **Horaires** |
+  | --- | --- |
+  | **Jeudi** | entre 11h30 et 14h30 |
+
+  - GAMA se laisse le droit d’annuler des créneaux en fonction du remplissage.
+  - L’intervenante se déplace pour un minimum de 2h. En cas d’annulation l’inscrit sera prévenu par mail renseigné sur son compte GAMA.
+  - De même si les créneaux étaient complets nous pourrions ouvrir plus de plages horaires.
+  - **Les annulations doivent être faites au moins 48h à l'avance sinon la séance sera facturée.**
+
+contact: |
+  Une question sur **Massage** ? Écrivez-nous.
+
+  <p><a class="boutonContenu" href="mailto:contact_at_assoc-gama.fr?subject=Massage%20-%20demande%20d%27information">Contacter GAMA par e-mail</a></p>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr" class="no-js">
+<head>
+    <meta name="description" content="Adhérer à GAMA : association GAMA (GrandAlpe Multi-Activités).">
+    <title>Adhérer à GAMA - Association GAMA</title>
+    <link rel="canonical" href="https://www.assoc-gama.fr/gama/adherer.shtml">
+    <meta name="theme-color" content="#ffffff">
+<!--#include virtual="/includes/head.html" -->
+<!--#include virtual="/includes/style.html" -->
+</head>
+<body class="activite-page">
+
+<!--#include virtual="/includes/menu.html" -->
+
+<section id="gama-site-body">
+<div id="gama-site-container">
+<div id="gama-site-content">
+<article class="activite cat-gama">
+<div class="activite-bandeau no-img"></div>
+<div class="gama-conteneur">
+<header class="activite-entete">
+<h1>Adhérer à GAMA</h1>
+</header>
+<div class="cartes">
+<a class="carte" href="/gama/pourquoi-adherer.shtml"><strong>Pourquoi adhérer à l'association GAMA</strong><span></span><em>Découvrir &rarr;</em></a>
+<a class="carte" href="/gama/adhesion.shtml"><strong>Adhésion GAMA</strong><span></span><em>Découvrir &rarr;</em></a>
+</div>
+<p class="activite-retour"><a class="boutonContenu back" href="/index.shtml">&lt; Retour à l'accueil</a></p>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!--#include virtual="/includes/footer.html" -->
+</body>
+</html>

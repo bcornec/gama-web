@@ -1,0 +1,746 @@
+/* ===== Règles utilisées uniquement par la page d'accueil ===== */
+#pave {
+  padding: 0px 19px;
+}
+
+#pave div.pave-contenu a {
+  display: inline-block;
+  width: 100%;
+  height: 395px;
+}
+
+#pave.cyan span.content-title {
+  background-color: #2eb6ab !important;
+}
+
+#pave.vertClair span.content-title {
+  background-color: #c2cc50 !important;
+}
+
+#pave.orange span.content-title {
+  background-color: #ed9b4a !important;
+}
+
+#pave.jaune span.content-title {
+  background-color: #f5d248 !important;
+}
+
+#pave.vertpomme span.content-title {
+  background-color: #6ecb7b !important;
+}
+
+#pave.bleucyan span.content-title {
+  background-color: #2aafc3 !important;
+}
+
+#block-loader {
+	display:none;
+	position: fixed;
+	top:0;
+	left:0;
+	bottom:0;
+	right:0;
+	z-index:9000;
+}
+
+#block-loader #block-loader-backdrop {
+	position: absolute;
+	top:0;
+	left:0;
+	bottom:0;
+	right:0;
+	background: #000; 
+	opacity: 0.5;
+	z-index:9010;
+}
+
+#block-loader #block-loader-content {
+	position:relative;
+	z-index: 9020;
+	background:#FFF;
+	margin:auto;
+	margin-top:100px;
+	background-repeat:no-repeat;
+	border-radius: 5px;
+
+    width:100px;
+    height:100px;
+    background-image:url(/images/load-small.gif);
+    background-position: center center;
+    text-align: center;
+}
+
+@media screen and (max-width: 1023px) {
+  #pave {
+            margin-bottom: 20px;
+          }
+  #pave div.pave-contenu a {
+            height: 354px;
+          }
+}
+
+@media screen and (max-width: 768px) {
+  #pave div.pave-contenu {
+            text-align: center;
+          }
+  #pave div.pave-contenu a {
+            max-width: 300px;
+            position: relative;
+            margin: auto;
+          }
+}
+
+.pave-contenu {
+  /*
+    text-align: center;
+*/
+}
+
+.pave-contenu div.pave-corps {
+  display: inline-block;
+  width: 100%;
+  height: 395px;
+  cursor: pointer;
+}
+
+@media screen and (max-width: 1023px) {
+  .pave-contenu div.pave-corps {
+              height: 354px;
+            }
+}
+
+@media screen and (max-width: 768px) {
+  .pave-contenu div.pave-corps {
+              max-width: 300px;
+              position: relative;
+              margin: auto;
+            }
+}
+
+.pave-contenu div.pave-corps span.content-img img {
+  max-width: 259px !important;
+}
+
+@media screen and (max-width: 768px) {
+  .pave-contenu div.pave-corps span.content-img img {
+              max-width: 220px !important;
+            }
+}
+
+.pave-contenu div.pave-corps span.content-title {
+  display: block;
+  background-color: #2eb6ab;
+  text-align: center;
+  height: 169px;
+  width: 193px;
+  position: absolute;
+  right: 19px;
+  overflow: hidden;
+  bottom: 0;
+  transition: all 0.4s ease;
+  -webkit-transition: all 0.4s ease;
+  -moz-transition: all 0.4s ease;
+  -ms-transition: all 0.4s ease;
+  -o-transition: all 0.4s ease;
+}
+
+@media screen and (max-width: 1023px) {
+  .pave-contenu div.pave-corps span.content-title {
+              right: -7px;
+              height: 150px;
+              max-width: 163px;
+            }
+}
+
+@media screen and (max-width: 768px) {
+  .pave-contenu div.pave-corps span.content-title {
+              height: 135px;
+              max-width: 190px;
+            }
+}
+
+.pave-contenu div.pave-corps span.content-title span.title {
+  font-family: 'Lato', sans-serif;
+  font-size: 17px;
+  text-transform: uppercase;
+  color: white;
+  font-weight: bold;
+  letter-spacing: 4px;
+  line-height: 22px;
+  display: block;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  transform: translateX(-50%) translateY(-50%);
+}
+
+.pave-contenu div.pave-corps span.content-title span.content-link {
+  display: block;
+  margin-top: 90px;
+  opacity: 0;
+  padding: 0px 10px;
+}
+
+.pave-contenu div.pave-corps span.content-title span.content-link a.pave-lien {
+  height: auto !important;
+  display: inline-block;
+  border: 1px solid#fff;
+  border-radius: 60px;
+  padding: 5px 30px;
+  width: auto;
+  margin-bottom: 5px;
+  color: #fff;
+}
+
+.pave-contenu div.pave-corps span.content-title span.content-link a.pave-lien:hover {
+  background-color: #fff;
+  color: #005071;
+}
+
+.pave-contenu div.pave-corps:hover span.content-title {
+  height: 93%;
+  max-width: 80%;
+}
+
+@media screen and (max-width: 1023px) {
+  .pave-contenu div.pave-corps:hover span.content-title {
+              max-width: 163px;
+            }
+}
+
+@media screen and (max-width: 767px) {
+  .pave-contenu div.pave-corps:hover span.content-title {
+              max-width: 190px;
+            }
+}
+
+.pave-contenu div.pave-corps:hover span.content-title span.title {
+  top: 15%;
+}
+
+.pave-contenu div.pave-corps:hover span.content-title span.content-link {
+  opacity: 1;
+}
+
+#accroche #accroche-gauche {
+  height: 467px;
+}
+
+.pave-contenu div.pave-corps span.content-title span.content-link a.pave-lien {
+  word-break: break-word;
+}
+
+.pave-contenu div.pave-corps span.content-title span.title a,
+.pave-contenu div.pave-corps span.content-title span.title a:link,
+.pave-contenu div.pave-corps span.content-title span.title a:visited,
+.pave-contenu div.pave-corps span.content-title span.title a:hover,
+.pave-contenu div.pave-corps span.content-title span.title a:active,
+.pave-contenu div.pave-corps span.content-title span.title a:focus {
+  color: #ffffff !important;
+  font-family: 'Lato', sans-serif !important;
+  font-size: 17px !important;
+  text-transform: uppercase !important;
+  font-weight: bold !important;
+  letter-spacing: 4px !important;
+  line-height: 22px !important;
+  text-decoration: none !important;
+  background: transparent !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  display: inline-block;
+}
+
+#pave div.pave-contenu div.pave-corps span.content-title span.title a,
+.pave-contenu div.pave-corps span.content-title span.title a {
+  width: auto !important;
+  height: auto !important;
+  display: inline !important;
+  position: static !important;
+  color: #ffffff !important;
+}
+
+/* ===== Règles propres à la page d'accueil ===== */
+
+.accroche-legende {
+  text-shadow: none;
+  z-index: 10;
+  color: #ffffff;
+}
+
+#accroche {
+  position: relative;
+  width: 100%;
+  padding: 0;
+  z-index: 2;
+  margin-bottom: 0px;
+  margin-top: 10px;
+}
+
+@media screen and (max-width: 767px) {
+  #accroche {
+            margin-top: 20px;
+          }
+}
+
+#accroche > .row {
+  margin-right: 0px;
+  position: relative;
+}
+
+#accroche::after {
+  /* content: url('Rectangle185.jpg'); */
+  display: block;
+  width: 360px;
+  position: absolute;
+  right: 65px;
+  bottom: 0px;
+  z-index: -1;
+}
+
+#accroche #accroche-gauche {
+  width: 100%;
+  height: 360px !important;
+  text-align: center;
+}
+
+@media screen and (max-width: 1023px) {
+  #accroche #accroche-gauche {
+            width: 100%;
+            padding: 0;
+          }
+}
+
+@media screen and (max-width: 768px) {
+  #accroche #accroche-gauche {
+            height: 540px;
+          }
+}
+
+#accroche #accroche-gauche .accroche-cadre {
+  display: inline-block;
+  position: relative;
+  width: 491px;
+  margin-left: 130px;
+  background-color: rgba(5, 36, 83, 0.24);
+  height: 100%;
+}
+
+@media screen and (max-width: 1023px) {
+  #accroche #accroche-gauche .accroche-cadre {
+            width: 100%;
+            margin-left: 0px;
+          }
+}
+
+#accroche #accroche-gauche .gama-contenu {
+  width: 1050px;
+  margin: auto;
+  text-align: left;
+  height: 100%;
+  position: relative;
+}
+
+@media screen and (max-width: 1023px) {
+  #accroche #accroche-gauche .gama-contenu {
+            width: 100%;
+          }
+}
+
+#accroche #accroche-gauche .gama-contenu .accroche-texte {
+  width: 100%;
+  height: 335px;
+  position: absolute;
+  top: 55px;
+  left: 0;
+  padding: 0px 65px;
+}
+
+#accroche #accroche-gauche .gama-contenu .accroche-texte .accroche-corps,
+#accroche #accroche-gauche .gama-contenu .accroche-texte .accroche-diapo {
+  width: 100%;
+  height: 100%;
+}
+
+#accroche #accroche-gauche .gama-contenu .accroche-texte .accroche-corps .accroche-legende,
+#accroche #accroche-gauche .gama-contenu .accroche-texte .accroche-diapo .accroche-legende {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 0;
+  text-align: left;
+}
+
+@media screen and (max-width: 1023px) {
+  #accroche #accroche-gauche .gama-contenu .accroche-texte .accroche-corps .accroche-legende,
+    #accroche #accroche-gauche .gama-contenu .accroche-texte .accroche-diapo .accroche-legende {
+            max-width: 580px;
+          }
+}
+
+#accroche #accroche-gauche .gama-contenu .accroche-texte .accroche-corps .accroche-legende h1,
+#accroche #accroche-gauche .gama-contenu .accroche-texte .accroche-diapo .accroche-legende h1 {
+  margin: 0;
+  font-size: 43px;
+  margin-bottom: 41px;
+  margin-left: 1px;
+  color: white;
+}
+
+@media screen and (max-width: 580px) {
+  #accroche #accroche-gauche .gama-contenu .accroche-texte .accroche-corps .accroche-legende h1,
+    #accroche #accroche-gauche .gama-contenu .accroche-texte .accroche-diapo .accroche-legende h1 {
+            font-size: 10vw;
+          }
+}
+
+#accroche #accroche-droite {
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  box-shadow: none;
+  width: 412px;
+  height: 360px;
+  padding: 0;
+  overflow: hidden;
+  margin-top: 0;
+  margin-left: 0;
+  width: 100%;
+  position: absolute;
+  z-index: -1;
+  right: 0px !important;
+  top: 0px;
+}
+
+#accroche #accroche-droite .gama-contenu,
+#accroche #accroche-droite .accroche-corps {
+  width: 100%;
+  height: 100%;
+}
+
+#accroche {
+  position: relative;
+  width: 100%;
+  padding: 0;
+  z-index: 2;
+  margin-bottom: 0px;
+  margin-top: 10px;
+}
+
+@media screen and (max-width: 767px) {
+  #accroche {
+            margin-top: 20px;
+          }
+}
+
+#accroche > .row {
+  margin-right: 0px;
+  position: relative;
+}
+
+#accroche::after {
+  /* content: url('upload/styles/GAMA/img/Rectangle185.jpg'); */
+  display: block;
+  width: 360px;
+  position: absolute;
+  right: 65px;
+  bottom: 0px;
+  z-index: -1;
+  /*@media screen and (max-width: 1023px) {
+            display: none;
+        }*/
+}
+
+#accroche #accroche-gauche {
+  width: 100%;
+  height: 360px !important;
+  text-align: center;
+}
+
+@media screen and (max-width: 1023px) {
+  #accroche #accroche-gauche {
+            width: 100%;
+            /*height: 467px;*/
+            padding: 0;
+          }
+}
+
+@media screen and (max-width: 768px) {
+  #accroche #accroche-gauche {
+            height: 540px;
+          }
+}
+
+#accroche #accroche-gauche .accroche-cadre {
+  display: inline-block;
+  position: relative;
+  width: 491px;
+  margin-left: 130px;
+  background-color: rgba(5, 36, 83, 0.24);
+  height: 100%;
+}
+
+@media screen and (max-width: 1023px) {
+  #accroche #accroche-gauche .accroche-cadre {
+            width: 100%;
+            margin-left: 0px;
+          }
+}
+
+#accroche #accroche-gauche .gama-contenu {
+  width: 1050px;
+  margin: auto;
+  text-align: left;
+  height: 100%;
+  position: relative;
+}
+
+@media screen and (max-width: 1023px) {
+  #accroche #accroche-gauche .gama-contenu {
+            width: 100%;
+          }
+}
+
+#accroche #accroche-gauche .gama-contenu .accroche-texte {
+  width: 100%;
+  height: 335px;
+  position: absolute;
+  top: 55px;
+  left: 0;
+  padding: 0px 65px;
+  /*@media screen and (max-width: 1023px) {
+                    top: 34px;
+                    left: 0;
+                    right: 0;
+                    margin: auto;
+                }*/
+}
+
+#accroche #accroche-gauche .gama-contenu .accroche-texte .accroche-corps,
+#accroche #accroche-gauche .gama-contenu .accroche-texte .accroche-diapo {
+  width: 100%;
+  height: 100%;
+}
+
+#accroche #accroche-gauche .gama-contenu .accroche-texte .accroche-corps .accroche-legende,
+#accroche #accroche-gauche .gama-contenu .accroche-texte .accroche-diapo .accroche-legende {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 0;
+  text-align: left;
+}
+
+@media screen and (max-width: 1023px) {
+  #accroche #accroche-gauche .gama-contenu .accroche-texte .accroche-corps .accroche-legende,
+    #accroche #accroche-gauche .gama-contenu .accroche-texte .accroche-diapo .accroche-legende {
+            max-width: 580px;
+          }
+}
+
+#accroche #accroche-gauche .gama-contenu .accroche-texte .accroche-corps .accroche-legende h1,
+#accroche #accroche-gauche .gama-contenu .accroche-texte .accroche-diapo .accroche-legende h1 {
+  margin: 0;
+  font-size: 43px;
+  margin-bottom: 41px;
+  margin-left: 1px;
+  color: white;
+}
+
+@media screen and (max-width: 580px) {
+  #accroche #accroche-gauche .gama-contenu .accroche-texte .accroche-corps .accroche-legende h1,
+    #accroche #accroche-gauche .gama-contenu .accroche-texte .accroche-diapo .accroche-legende h1 {
+            font-size: 10vw;
+          }
+}
+
+#accroche #accroche-droite {
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  box-shadow: none;
+  width: 412px;
+  height: 360px;
+  padding: 0;
+  overflow: hidden;
+  margin-top: 0;
+  margin-left: 0;
+  width: 100%;
+  position: absolute;
+  z-index: -1;
+  right: 0px !important;
+  top: 0px;
+  /*@media screen and (max-width: 1023px) {
+            width: 50%;
+            margin-top: 10px;
+            margin-left: 0;
+            box-shadow: none;
+            .accroche-diapo {
+                background-size: cover !important;
+            }
+        }*/
+}
+
+#accroche #accroche-droite .gama-contenu,
+#accroche #accroche-droite .accroche-corps {
+  width: 100%;
+  height: 100%;
+}
+
+/* En bas volontairement */
+
+/* Cadre gris du bandeau d'accueil : plus large, textes sur une seule ligne (ordinateur) */
+
+@media screen and (min-width: 1024px) {
+  #accroche #accroche-gauche .accroche-cadre { width: 700px !important; }
+  #accroche #accroche-gauche .gama-contenu .accroche-texte .accroche-legende h1,
+  #accroche #accroche-gauche .gama-contenu .accroche-texte .accroche-legende h2 { white-space: nowrap; }
+  /* Espace sous le titre h1 */
+  #accroche #accroche-gauche .gama-contenu .accroche-texte .accroche-legende h1 { margin-bottom: 30px !important; 
+        }
+  /* Espace sous le sous-titre orange */
+  #accroche #accroche-gauche .gama-contenu .accroche-texte .accroche-legende > h2 { margin-bottom: 0 !important; }
+  /* Bloc blanc "Découvrez nos activités / Sport Loisir Culture" : décalage vers le bas (modifier 60px) */
+  #accroche #accroche-gauche .gama-contenu .accroche-texte .accroche-legende .subtitle { padding-top: 60px; }
+  #accroche #accroche-gauche .gama-contenu .accroche-texte .accroche-legende .subtitle h2 { margin-top: 0 !important; margin-bottom: 10px !important; }
+}
+
+#container-mes-sports {
+  margin-top: 50px;
+}
+
+@media screen and (max-width: 1024px) {
+  #container-mes-sports {
+            margin-top: 50px;
+          }
+}
+
+@media screen and (max-width: 768px) {
+  #container-mes-sports {
+            margin-top: 50px;
+          }
+}
+
+#container-mes-sports h1 {
+  margin-bottom: 50px;
+}
+
+@media screen and (max-width: 768px) {
+  #container-mes-sports h1 {
+            text-align: center;
+            margin-bottom: 36px;
+            margin-top: 0;
+          }
+}
+
+#container-mes-sports {
+  margin-top: 50px;
+}
+
+@media screen and (max-width: 1024px) {
+  #container-mes-sports {
+            margin-top: 50px;
+          }
+}
+
+@media screen and (max-width: 768px) {
+  #container-mes-sports {
+            margin-top: 50px;
+          }
+}
+
+#container-mes-sports h1 {
+  margin-bottom: 50px;
+}
+
+@media screen and (max-width: 768px) {
+  #container-mes-sports h1 {
+            text-align: center;
+            margin-bottom: 36px;
+            margin-top: 0;
+          }
+}
+
+#container-mes-activites {
+  padding: 0px;
+  position: relative;
+  margin-bottom: 40px;
+  padding-top: 20px;
+}
+
+#container-mes-activites h2 {
+  margin-bottom: 35px;
+}
+
+@media screen and (max-width: 768px) {
+  #container-mes-activites {
+            margin-bottom: 10px;
+          }
+}
+
+#container-mes-activites:before {
+  content: "";
+  display: block;
+  height: 425px;
+  width: 100%;
+  background-color: #ed9b4a;
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+#container-mes-activites {
+  padding: 0px;
+  position: relative;
+  margin-bottom: 40px;
+  padding-top: 20px;
+}
+
+#container-mes-activites h2 {
+  margin-bottom: 35px;
+}
+
+@media screen and (max-width: 768px) {
+  #container-mes-activites {
+            margin-bottom: 10px;
+          }
+}
+
+#container-mes-activites:before {
+  content: "";
+  display: block;
+  height: 425px;
+  width: 100%;
+  background-color: #ed9b4a;
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+/* >>> pied-de-page (scripts/fusion_footer.py) : bloc géré par le script, modifier plutôt les valeurs --pied-* */
+/* Accueil : espace entre les pavés d'activités et le pied de page */
+body.accueil-page #gama-site-footer {
+  margin-top: 24px;
+}
+
+/* <<< pied-de-page */
+
+/* Corps de l'accroche (reprend ce que faisait le carrousel Bootstrap : zone coupée, une seule diapositive visible) */
+.accroche-corps {
+  position: relative;
+  overflow: hidden;
+}
+
+.accroche-diapo {
+  position: relative;
+  display: block;
+}
+
+/* Image de fond de l'accroche (auparavant posée par index.js) */
+#accroche-droite {
+  background-image: url('/images/Accueil_2500x467.jpg');
+}

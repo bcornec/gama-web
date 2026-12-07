@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr" class="no-js">
+<head>
+    <meta name="description" content="Pourquoi adhérer à l'association GAMA : association GAMA (GrandAlpe Multi-Activités).">
+    <title>Pourquoi adhérer à l'association GAMA - Association GAMA</title>
+    <link rel="canonical" href="https://www.assoc-gama.fr/gama/pourquoi-adherer.shtml">
+    <meta name="theme-color" content="#ffffff">
+<!--#include virtual="/includes/head.html" -->
+<!--#include virtual="/includes/style.html" -->
+</head>
+<body class="activite-page">
+
+<!--#include virtual="/includes/menu.html" -->
+
+<section id="gama-site-body">
+<div id="gama-site-container">
+<div id="gama-site-content">
+<article class="activite cat-gama">
+<div class="activite-bandeau no-img"></div>
+<div class="gama-conteneur">
+<header class="activite-entete">
+<h1>Pourquoi adhérer à l'association GAMA</h1>
+</header>
+<div class="activite-actions">
+<button type="button" id="acc-toggle-all" hidden>Tout déplier</button>
+</div>
+<div class="accordeon">
+<details id="presentation" open>
+<summary>Une association ouverte à tous sur le campus « HP » à Eybens</summary>
+<div class="acc-corps">
+<p>GAMA vous propose 34 activités sport-loisir-culture. Elle est ouverte à tous quelle que soit votre société d’appartenance. Elle est basée à Eybens sur le Campus ‘HP’. Les activités se déroulent entre 12h00 et 14h00 ou le soir après les heures de travail, sur site ou en dehors pour certaines (ex : ski, montagne, voile etc.)</p>
+</div>
+</details>
+<details id="equipements-services" open>
+<summary>Équipements et services</summary>
+<div class="acc-corps">
+<p>GAMA dispose de multiples équipements et services :</p>
+<ul>
+<li>Ludothèque, Prêt de Matériel</li>
+<li>2 <strong>Gymnases</strong> (9 vestiaires avec douches)</li>
+<li>Un terrain de Tennis, les locaux de l’association, une salle de spectacle</li>
+<li>10 <strong>salles multi-activités</strong> équipées</li>
+<li>Une <strong>équipe</strong> dynamique dédiée</li>
+<li>Activités <strong>mutualisées</strong> (Arbre de Noël, Fête de fin d’année)</li>
+<li><strong>Location</strong> de salles pour des évènements (conférences, concert, sport …)</li>
+<li><a href="https://www.assoc-gama.fr/" rel="noopener noreferrer" target="_blank">Plateforme Web</a> de gestion d’une association (site web, comptabilité, inscriptions)</li>
+<li><strong>Communication</strong> électronique aux adhérents</li>
+<li><strong>Planning</strong> des activités</li>
+<li><strong>Parking sécurisé</strong></li>
+</ul>
+</div>
+</details>
+<details id="avantages-adhesion">
+<summary>Convivialité et avantages de l'adhésion</summary>
+<div class="acc-corps">
+<p>En adhérant à GAMA vous partagerez en toute convivialité une activité avec des personnes ayant les mêmes affinités et vous élargirez vos contacts sur le bassin grenoblois.</p>
+<p>Votre adhésion annuelle à GAMA vous offre l’accès à plusieurs activités vous permettant ainsi d’en découvrir de nouvelles si vous le souhaitez.</p>
+<p>Les tarifs proposés sont très attractifs pour tous et particulièrement avantageux pour les adhérents des CSE Partenaires de l’association.</p>
+<p>Visitez notre site web et informez-vous activité par activité.</p>
+</div>
+</details>
+</div>
+<div class="helloasso-cta">
+<p><strong>Adhérer à GAMA</strong></p>
+<p>Pour participer aux activités de GAMA, il suffit d'être adhérent à l'association.</p>
+<p><a class="boutonContenu" href="https://www.helloasso.com/associations/ashpg-interce/adhesions/adhesion-2026-2027-1" target="_blank" rel="noopener noreferrer">Adhérer à GAMA sur HelloAsso</a></p>
+</div>
+<p class="activite-retour"><a class="boutonContenu back" href="/index.shtml">&lt; Retour à l'accueil</a></p>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!--#include virtual="/includes/footer.html" -->
+</body>
+</html>

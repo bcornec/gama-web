@@ -1,0 +1,69 @@
+titre: Escalade
+categorie: sports-nature
+libelle: Escalade
+ordre: 10
+retour_url: sports-nature.html
+bandeau: /images/salle_escalade_2000x260.jpg
+#brouillon: true
+inscription_url: mailto:daniel.farge_at_hcltech.com
+inscription_label: Je contacte le RA
+
+descriptif: |
+  <h3>Grenoble : ESPACE VERTICAL 3</h3>
+  <p>1900 m2 d’escalade, plus de 300 itinéraires, un espace dédié aux enfants, du bloc, et 5 auto-assureurs automatiques</p>
+  <h3>Saint Martin D'hères : ESPACE VERTICAL 4</h3>
+  <p>1700 m2 d’escalade, plus de 300 itinéraires, un espace initiation, 1 voie de vitesse et 6 auto-assureurs automatiques</p>
+  <h3>Grenoble : Le Labo Salle De Bloc</h3>
+  <p>Le bloc est certainement la discipline la plus ludique de l’escalade. Ici pas besoin de corde ni de harnais, on se challenge sur des parcours nécessitant de l’équilibre, de la souplesse, de la force et un brin d’audace. <br/>Il vous manque l’une de ces qualités ? Pas d’inquiétudes ! La diversité de nos parcours vous permettront de tirer votre épingle du jeu. </p>
+  <p><a href="https://www.espacevertical.com/" rel="noopener noreferrer" target="_blank">site web Espace Vertical</a></p>
+
+tarifs: |
+  <div class="table-responsive"><table class="table table-striped">
+  <tbody>
+  <tr>
+  <td>
+  <strong>Contremarque Espace Vertical</strong>
+  </td>
+  <td>
+  <strong>TARIFs 2026/2027</strong>
+  </td>
+  </tr>
+  <tr>
+  <td>
+  <strong>Carte 10 séances (EV3 - EV4 ou Labo)</strong>
+  </td>
+  <td>
+  <strong>117 €</strong>
+  </td>
+  </tr>
+  <tr>
+  <td>
+  <strong>Abonnement Année (EV3, EV4 et Labo)</strong>
+  </td>
+  <td>
+  <strong>521 €</strong>
+  </td>
+  </tr>
+  <tr>
+  <td>
+  <strong>Abonnement Année (EV3 et EV4)</strong>
+  </td>
+  <td>
+  <strong>431 €</strong>
+  </td>
+  </tr>
+  <tr>
+  <td>
+  <strong>Abonnement Année (Le Labo)</strong>
+  </td>
+  <td>
+  <strong>431 €</strong>
+  </td>
+  </tr>
+  </tbody>
+  </table></div>
+  <p>Condition : être adhérent à GAMA</p>
+
+infos_pratiques: |
+  <p>Le matériel escalade peut être loué sur place.</p>
+  <p><strong>Horaire d'ouverture des salles : <a href="https://www.espacevertical.com/contact/#horaires">https://www.espacevertical.com/contact/#horaires</a> </strong></p>

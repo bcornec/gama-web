@@ -1,0 +1,46 @@
+title: Couture
+accroche: aPPRENDRE OU DEVELOPPER VOTRE CREATIVITE
+categorie: loisirs-indoor
+libelle: Couture
+ordre: 20
+bandeau: /images/Couture_2000x260.jpg
+sections:
+  descriptif: |
+    Dans une ambiance conviviale, Corinne Masson **couturière professionnelle** vous encadre, vous conseille et vous permet de finaliser vos projets !
+
+    Les **cours de 5 personnes maximum** sont adaptés à tous les niveaux, débutants et débutantes n'hésitez pas, c'est l'occasion de vous tester.
+
+    Corinne vous transmet son savoir, ses techniques, ses trucs et astuces pour que vous soyez au top dans la réalisation de vos projets divers
+  tarifs: |
+    Adhésion à GAMA nécessaire pour pouvoir s'inscrire à l'activité Couture.
+
+    **Tarif 2026/2027 à venir**
+
+    | | **Tarif |
+    | :--- | :--- |
+    | **Adhésion annuelle** | - € |
+
+    Merci de contacter la responsable de l'activité pour votre inscription.
+  infos_pratiques: |
+    Cours de **5 personnes** maximum
+
+    Inscription **à l'année**
+
+    **A disposition dans la salle :** machines à coudre ainsi que le matériel pour faire les patrons
+
+    **Prévoir :** un jeu d'épingles, une bonne paire de ciseaux à tissu, du tissu et votre projet !
+
+    | **Locaux de l’association | **Horaires** |
+    | :--- | :--- |
+    | **Un mercredi sur 2** | 16h00 - 19h00 |
+    | **Un jeudi sur 2** | 16h30 - 19h30 |
+  contact: |
+    Une question sur **Couture** ? Écrivez-nous.
+
+    [Contacter GAMA par e-mail](mailto:contact_at_assoc-gama.fr?subject=Couture%20-%20demande%20d%27information)
+inscription:
+  adhesion_helloasso: https://www.helloasso.com/associations/ashpg-interce/adhesions/adhesion-2026-2027-1
+  fallback:
+    label: S'inscrire à l'activité (par e-mail)
+    url: mailto:contact_at_assoc-gama.fr?subject=Inscription%20-%20Couture
+retour: loisirs-indoor.html

@@ -1,0 +1,38 @@
+title: Foot Loisir
+accroche: le foot en toute détente , dans une ambiance conviviale
+categorie: sports-outdoor
+libelle: Foot Loisir
+ordre: 10
+bandeau: /images/FootLoisirs_2000x260.jpg
+sections:
+  descriptif: |
+    L'activité foot loisirs propose des matchs amicaux 3 fois par semaine. Les matchs se déroulent avec fair-play, dans le respect des règles et des autres joueurs et avec un principe d'auto arbitrage. Le jeu dur, les gestes violents et les tacles sont interdits. Vous l'avez compris, la qualité fondamentale et indispensable à tous les participants de Foot-loisirs n'est ni la technique, ni le physique, mais un état d'esprit sportif et collectif !
+
+    L'activité est ouverte toute l'année sans interruption; les séances de jeux sont organisées **les lundis, mercredis et vendredis de 12:10 à 13:25** sur le terrain synthétique des Ruires à Eybens. Pour chaque séance, un email avec un lien d'inscription est envoyé en début de matinée à tous les adhérents de l'activité. En fonction du nombre de participants inscrits, un message de confirmation ou d'annulation de la séance est envoyé vers 11h30.
+  tarifs: |
+    Adhésion à GAMA nécessaire ([adhérer en ligne](https://www.helloasso.com/associations/ashpg-interce/adhesions/adhesion-2026-2027-1)).
+
+    | | |
+    | :--- | :--- |
+    | **Adhésion annuelle** | 25 € |
+  infos_pratiques: |
+    Certificat médical d'aptitude à la pratique du football obligatoire
+
+    Tous niveaux acceptés
+
+    L'activité fournit une chasuble par inscrit pour l'année ainsi qu'un ballon aux participants réguliers qui en font la demande
+
+    Les chaussures à crampons vissés sont interdites
+  contact: |
+    Une question sur **Foot Loisir** ? Écrivez-nous.
+
+    [Contacter GAMA par e-mail](mailto:contact_at_assoc-gama.fr?subject=Foot%20Loisir%20-%20demande%20d%27information)
+inscription:
+  adhesion_helloasso: https://www.helloasso.com/associations/ashpg-interce/adhesions/adhesion-2026-2027-1
+  activite_helloasso:
+    label: Voir les inscriptions sur HelloAsso
+    url: https://www.helloasso.com/associations/ashpg-interce
+  fallback:
+    label: S'inscrire à l'activité (ou par e-mail)
+    url: mailto:contact_at_assoc-gama.fr?subject=Inscription%20-%20Foot%20Loisir
+retour: sports-outdoor.html

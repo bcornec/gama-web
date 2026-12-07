@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr" class="no-js">
+    <head>
+                    <meta name="keywords" content="Activité grenoble,sport grenoble,loisir grenoble, culture grenoble,Activité GrandAlpe,sport GrandAlpe,loisir GrandAlpe, culture GrandAlpe, grenoble, GrandAlpe, association ,multi-activités,spectacle grenoble,spectacle GrandAlpe,adhesion sportive,plongée grenoble, plongée GrandAlpe, sport grenoble, sport GrandAlpe, location salle, tennis grenoble, tennis GrandAlpe">
+                    <meta name="description" content="Notre association regroupe 25 activités variées autour de la Culture, des Loisirs et du Sport. Elle est ouverte à tous.">
+            
+                        <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate, post-check=0, pre-check=0" />
+                    <meta http-equiv="Pragma" content="no-cache" />
+
+                    <title>  Association GAMA - GrandAlpe Multi-Activités</title>
+    
+    <meta name="msapplication-TileColor" content="#da532c">
+
+    <!--#include virtual="/includes/head.html" -->
+
+    <!--#include virtual="/includes/style.html" --></head>
+    <body class="accueil-page">
+            
+    <!--#include virtual="/includes/menu.html" -->
+
+    <!-- CSS only useful for this page -->
+    <link type="text/css" rel="stylesheet" href="/css/index.css" media="all" />
+
+    <section id="gama-site-body">
+        <div id="gama-site-container" class="container-home">
+    
+
+<div class="gama-bloc" id="accroche">
+    <div class="row">
+        <div class="col-md-3 col-12 col-lg-6" id="accroche-gauche">
+            <div class="gama-contenu">
+                <div class="accroche-cadre">
+                    <div class="accroche-texte">
+                        <div class="accroche-corps">
+                            <div class="accroche-diapo">
+                                <div class="accroche-legende"><h1><span style="left:-30px"><span style="color: #ffffff;">Association</span> <span style="color: #ed9a4a;">GAMA</span></span></h1><h2><span style="color: #ed9a4a;">GrandAlpe Multi-activités</span></h2><div class="subtitle"><h2><span style="color: #ffffff;">Découvrez nos activités</span></h2><h2><span style="color: #ffffff;">Sport Loisir Culture</span></h2></div>
+</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3 col-12 col-lg-6" id="accroche-droite"></div>
+    </div>
+</div>
+
+<!--#include virtual="/includes/activites.shtml" -->
+
+</div></div>
+</div>
+        </div>
+    </section>
+
+    <!--#include virtual="/includes/footer.html" -->
+    <div id="block-loader">
+    <div id="block-loader-backdrop"></div>
+    <div id="block-loader-content"></div>
+</div>
+    </body>
+</html>

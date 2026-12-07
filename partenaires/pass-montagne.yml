@@ -1,0 +1,29 @@
+titre: PASS Montagne
+domaine: Forfaits de Ski 
+remise: "-20 %"
+code_partenaire: A demander (et présentation de la carte d'adhésion GAMA)
+image: /images/Pass-Montagne-1080.jpg
+bandeau: /images/bandeau-tous-les-avantages-2.jpg
+site_url: https://www.passemontagne.fr/fr
+site_label: Je découvre le PASS Montagne
+ordre: 10
+
+resume: >-
+  Remise de 20 % sur 
+
+descriptif: |
+  <h3>Forfaits de ski à prix réduit</h3>
+  <ul>
+    <li>Sur ...</li>
+  </ul>
+
+document:
+  - label: Affiche PASS Montagne Code PRO
+    url: /docs/PM-Affiche-Code-Pro.pdf
+  - label: Fiche PASS Montagne pour tout comprendre
+    url: /docs/PM-Fiche.pdf
+  - label: Liste des stations partenaires
+    url: /docs/PM-Stations.pdf
+
+modalites: |
+  <p>Remise applicable en ligne.</p>

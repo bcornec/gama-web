@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr" class="no-js">
+<head>
+    <meta name="description" content="Location d'espaces et de salles à Eybens / Grenoble auprès de l'association GAMA (GrandAlpe Multi-Activités) pour associations et entreprises.">
+    <title>Location Espaces - Association GAMA</title>
+    <link rel="canonical" href="https://www.assoc-gama.fr/gama/location-espaces.shtml">
+    <meta name="theme-color" content="#ffffff">
+<!--#include virtual="/includes/head.html" -->
+<!--#include virtual="/includes/style.html" -->
+</head>
+<body class="activite-page">
+
+<!--#include virtual="/includes/menu.html" -->
+
+<section id="gama-site-body">
+<div id="gama-site-container">
+<div id="gama-site-content">
+<article class="activite cat-association">
+<div class="activite-bandeau"><img src="/images/Evenements_2000x260.jpg" alt="" onerror="this.parentNode.className+=' no-img';this.parentNode.removeChild(this)"></div>
+<div class="gama-conteneur">
+<header class="activite-entete">
+<h1>Location d'espaces</h1>
+<p class="activite-accroche">GAMA met à disposition des associations et des entreprises ses locaux situés à Eybens (site Inter-entreprises, 5 avenue Raymond Chanas, 38053 Grenoble) pour l'organisation de leurs événements.</p>
+</header>
+<div class="activite-actions">
+<button type="button" id="acc-toggle-all" hidden>Tout déplier</button>
+</div>
+<div class="accordeon">
+<details id="descriptif" open>
+<summary>Descriptif</summary>
+<div class="acc-corps">
+<h3>Les salles</h3>
+<ul>
+<li>2 gymnases (Taraflex et Parquet) pour les manifestations sportives ou culturelles</li>
+<li>1 salle de spectacle avec scène, loges et gradins amovibles</li>
+<li>1 hall équipé d'un bar</li>
+<li>1 salle annexe à l'étage</li>
+</ul>
+<h3>Équipements</h3>
+<p><img src="/images/ICE_Equipements_2025.png" alt="Équipements disponibles pour la location d'espaces GAMA" style="width: 100%; height: auto;"></p>
+<div class="boutons">
+<a href="/images/Le_plan_Location_Espaces.pdf" class="boutonContenu" target="_blank" rel="noopener noreferrer">Le plan des locaux (PDF)</a>
+</div>
+</div>
+</details>
+<details id="tarifs">
+<summary>Tarifs</summary>
+<div class="acc-corps">
+<div class="row">
+<div class="col-md-6">
+<h3>Les tarifs de location</h3>
+<p><img src="/images/ICE_Tarifs_location_2025.png" alt="Grille des tarifs de location des espaces GAMA" style="width: 100%; height: auto;"></p>
+</div>
+<div class="col-md-6">
+<h3>Forfait nettoyage</h3>
+<p><img src="/images/ICE_Forfait_nettoyage_2025.png" alt="Grille du forfait nettoyage des espaces GAMA" style="width: 100%; height: auto;"></p>
+</div>
+</div>
+<p>Pour toute location de l’ensemble des locaux de l’association et au-delà d’une journée de location, merci de nous contacter pour établir un devis.</p>
+<p><strong>Adhérents GAMA :</strong> les adhérents à l’association bénéficient d’une remise de 50 % sur le prix de location des salles (hors forfait de nettoyage).</p>
+</div>
+</details>
+<details id="prestations-obligatoires">
+<summary>Prestations obligatoires</summary>
+<div class="acc-corps">
+<ul>
+<li>Un personnel technique sera présent pendant une durée qui sera variable selon le type de manifestation.</li>
+<li>L’accès du site étant sécurisé, chaque participant devra être muni d’un badge d’accès nominatif valide ou être en possession d’une autorisation d’accès ponctuelle demandée à GAMA au moins 5 jours avant l’événement.</li>
+<li>Un personnel SSIAP (sécurité incendie) sera présent 1 h avant l’événement jusqu’à la fin de l’événement selon le type de manifestation et est à la charge du loueur.</li>
+<li>Le forfait nettoyage est appliqué obligatoirement avec la location des locaux.</li>
+</ul>
+</div>
+</details>
+<details id="reservation-reglement">
+<summary>Réservation et règlement</summary>
+<div class="acc-corps">
+<p>La réservation des salles ou de l’ensemble des locaux de l’association sera effective à réception du devis ou du contrat dûment signé accompagné d’un chèque d’acompte de 30 % du montant total. Le solde sera réglé à l’issue de la manifestation.</p>
+</div>
+</details>
+<details id="contact">
+<summary>Contact</summary>
+<div class="acc-corps">
+<p>Si vous souhaitez louer une salle, il vous suffit d'adresser un e-mail détaillé de votre projet au service qui gère la location de salles.</p>
+<div class="boutons">
+<a class="boutonContenu" href="mailto:contact_at_assoc-gama.fr?subject=Location%20d%27espaces">Contacter GAMA par e-mail</a>
+</div>
+</div>
+</details>
+</div>
+<p class="activite-retour"><a class="boutonContenu back" href="/index.shtml">&lt; Retour à l'accueil</a></p>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!--#include virtual="/includes/footer.html" -->
+</body>
+</html>

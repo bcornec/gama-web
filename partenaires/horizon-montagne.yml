@@ -1,0 +1,31 @@
+titre: Horizon Montagne - La Boîte à Ski
+domaine: Ski - trail - rando - vélo / Location & atelier
+remise: "-20 %"
+code_partenaire: GAMA20 et sur présentation de la carte d'adhérent GAMA
+image: /images/Horizon_Montagne_400_x_400.jpg
+bandeau: /images/bandeau-tous-les-avantages-2.jpg
+site_url: https://www.laboiteaskis.fr/
+site_label: Je découvre La Boîte à Ski
+ordre: 10
+
+resume: >-
+  Remise de 20 % sur les prestations d'atelier, les locations et les produits
+  à la vente (ski, trail, randonnée, vélo) sur présentation de la carte d'adhérent GAMA.
+
+descriptif: |
+  <h3>Ski - trail - rando - vélo / Location &amp; atelier</h3>
+  <ul>
+    <li>Sur l'ensemble des prestations d'atelier (remise à déduire des tarifs atelier, hors remises déjà effectuées)</li>
+    <li>Sur l'ensemble des produits à la vente (hors remises en cours, hors produits en « dépôt-vente », hors matériel « test », hors vélos, hors matériel d'occasion rando et fond, hors DVA)</li>
+    <li>Sur les locations (remise à déduire des tarifs de location, hors remises déjà effectuées)</li>
+  </ul>
+
+document:
+  - label: Tarifs location 2026-2027
+    url: /docs/docs/HM-Location.pdf
+  - label: Tarifs atelier 2026-2027
+    url: /docs/HM-Atelier.pdf
+
+modalites: |
+  <p>Remise applicable en magasin sur présentation de la carte d'adhérent GAMA.</p>
+  <p>Hors remises déjà effectuées, produits en dépôt-vente, matériel test, vélos, matériel d'occasion rando/fond et DVA.</p>

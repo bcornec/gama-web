@@ -1,0 +1,55 @@
+title: Chant
+accroche: vivez le piano et le chant, 2 cours proposés
+categorie: culture
+libelle: Chant
+ordre: 30
+bandeau: /images/Piano_2000x260.jpg
+brouillon: true
+sections:
+  descriptif: |
+    **Encadrés par un enseignant professionnel, les cours de piano ou de chant se déclinent selon plusieurs formules à différents tarifs.**
+
+    **Piano en cours individuel :**
+
+    * **30 minutes /semaine x 30 semaines** par an
+    * **45 minutes /semaine x 15 semaines** (formule réservée pour des élèves motivés et non débutants de préférence. Cela demande une implication de l'éléve et une régularité de son travail plus importantes que des cours de 30 min)
+    * **45 minutes/semaine x 30 semaines** (formule réservée pour des élèves motivés et non débutants de préférence. Cela demande une implication de l'éléve et une régularité de son travail plus importantes que des cours de 30 min)
+    * **60 minutes/semaine x 15 semaines** (formule réservée pour des élèves motivés et non débutants de préférence. Cela demande une implication de l'éléve et une régularité de son travail plus importantes que des cours de 30 min)
+
+    **Chant en cours particulier avec un professeur**
+
+    * **45 minutes/semaine X 15 semaines** (1 semaine sur 2)
+    * **45 minutes/semaine X 30 semaines**
+    * **60 minutes/semaine X 15 semaines** (1 semaine sur 2)
+    * **60 minutes/semaine X 30 semaines**
+
+    (Les 30 semaines correspondent aux nombre de semaines disponibles sur l’année associative entre fin septembre et fin juin hors vacances scolaires)
+  tarifs: |
+    Adhésion à GAMA nécessaire ([adhérer en ligne](https://www.helloasso.com/associations/ashpg-interce/adhesions/adhesion-2026-2027-1)).
+
+    Tarifs 2026/2027 à venir.
+
+    | | **Cotisation annuelle** |
+    | :--- | :--- |
+    | **Chant - 45 mn/15 semaines** | **- €** |
+    | **Chant - 45 mn/30 semaines** | **- €** |
+    | **Chant - 60 mn/15 semaines** | **- €** |
+    | **Chant - 60 mn/30 semaines** | **- €** |
+  infos_pratiques: |
+    **Ouvert à tous à partir de 18 ans, quel que soit votre niveaux** du débutant à l'expert
+
+    **Inscriptions finalisées en début d'année,** mais possibilité de se mettre sur liste d'attente si désistement en cours d'année
+
+    **Les cours ont lieu dans les locaux de l’association selon un horaire prédéfini : Salle Orchidée/Potomac, les mardis, jeudis et vendredis**
+
+    **Inscriptions,** auprès des responsables de l'activité
+  contact: |
+    Une question sur **Chant** ? Écrivez-nous.
+
+    [Contacter GAMA par e-mail](mailto:contact_at_assoc-gama.fr?subject=Chant%20-%20demande%20d%27information)
+inscription:
+  adhesion_helloasso: https://www.helloasso.com/associations/ashpg-interce/adhesions/adhesion-2026-2027-1
+  fallback:
+    label: S'inscrire à l'activité (par e-mail)
+    url: mailto:contact_at_assoc-gama.fr?subject=Inscription%20-%20Chant
+retour: culture.html

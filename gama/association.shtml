@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr" class="no-js">
+<head>
+    <meta name="description" content="Notre association regroupe 25 activités variées autour de la Culture, des Loisirs et du Sport. Elle est ouverte à tous.">
+    <title>L'association - Association GAMA</title>
+    <link rel="canonical" href="https://www.assoc-gama.fr/gama/association.shtml">
+    <!--#include virtual="/includes/head.html" -->
+    <!--#include virtual="/includes/style.html" -->
+</head>
+<body class="activite-page">
+
+<!--#include virtual="/includes/menu.html" -->
+
+<section id="gama-site-body">
+
+<div id="gama-site-container">
+<div id="gama-site-content">
+<article class="activite cat-gama">
+<div class="activite-bandeau"><img src="/images/Infrastructures_2000x260.jpg" alt="" onerror="this.parentNode.className+=' no-img';this.parentNode.removeChild(this)"></div>
+<div class="gama-conteneur">
+<header class="activite-entete">
+<h1>L'association</h1>
+</header>
+<div class="activite-actions">
+<button type="button" id="acc-toggle-all" hidden>Tout déplier</button>
+</div>
+<div class="accordeon">
+<details id="association" open>
+<summary>L'association GAMA (Règlement Intérieur &amp; Statuts)</summary>
+<div class="acc-corps">
+<ul>
+<li>Association loi 1901</li>
+<li>Périmètre d’activités : Sport, loisir et Culture</li>
+<li>Soutenue par :
+<ul>
+<li>Le CSE de DXC/ESF via une subvention</li>
+<li>De nombreux bénévoles (RAs, CA, Bureau)</li>
+</ul>
+</li>
+</ul>
+<p><a href="/docs/Reglement_Interieur_InterCE_2024_2025.pdf" target="_blank" rel="noopener">Règlement Intérieur</a></p>
+<p><a href="/docs/Statuts_InterCE_2023-06-22.pdf" target="_blank" rel="noopener">Statuts GAMA</a></p>
+</div>
+</details>
+<details id="services">
+<summary>Services</summary>
+<div class="acc-corps">
+<h3>Les services proposés</h3>
+<ul>
+<li>9 activités Sportives</li>
+<li>11 activités Culture, Loisir, Bien-être, Ludothèque, Prêt de matériel</li>
+<li>Location de salles pour des événements (conférences, pratique musicale, ...)</li>
+<li>Sécurité sanitaire et physique des infrastructures, contrôle d’accès</li>
+</ul>
+</div>
+</details>
+<details id="infrastructures">
+<summary>Infrastructures</summary>
+<div class="acc-corps">
+<h3>Les infrastructures d’accueil</h3>
+<ul>
+<li>8 salles multi-activités équipées</li>
+<li>un parking gratuit</li>
+</ul>
+<p><img src="/images/Photo_du_foyer_InterCE.jpg" alt="Photo du foyer" loading="lazy"></p>
+</div>
+</details>
+<details id="moyens">
+<summary>Moyens</summary>
+<div class="acc-corps">
+<h3>Moyens humains</h3>
+<ul>
+<li>Un Conseil d'Administration : Gestion de la stratégie de l’association, réunion mensuelle</li>
+<li>Un bureau : Gestion opérationnelle de l’association et de son budget, réunion hebdomadaire, gestion de l'informatique et des locaux, facturation, comptabilité</li>
+<li>Des bénévoles Responsables d'Activité (RA) : Gestion opérationnelle de l’activité et de son budget</li>
+</ul>
+<p><img src="/images/AccessFoyer.png" alt="Accès au foyer" loading="lazy"></p>
+<p><img src="/images/Plan_foyer_InterCE.jpg" alt="Plan du foyer" loading="lazy"></p>
+</div>
+</details>
+</div>
+<p class="activite-retour"><a class="boutonContenu back" href="index.shtml">&lt; Retour</a></p>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!--#include virtual="/includes/footer.html" -->
+</body>
+</html>

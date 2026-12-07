@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="fr" class="no-js">
+<head>
+    <meta name="description" content="Politique de protection des données à caractère personnel de l&#x27;association GAMA (GrandAlpe Multi-Activités).">
+    <title>Politique de confidentialité - Association GAMA</title>
+    <link rel="canonical" href="https://www.assoc-gama.fr/gama/politique-de-confidentialite.shtml">
+    <!--#include virtual="/includes/head.html" -->
+    <!--#include virtual="/includes/style.html" -->
+</head>
+<body class="activite-page">
+
+<!--#include virtual="/includes/menu.html" -->
+
+<section id="gama-site-body">
+<div id="gama-site-container">
+<div id="gama-site-content">
+<article class="activite cat-association">
+<div class="gama-conteneur">
+<header class="activite-entete">
+<h1>Politique de protection des données à caractère personnel</h1>
+<p class="activite-accroche">Modalités de collecte, de traitement, de conservation et d'exercice de vos droits sur vos données personnelles.</p>
+</header>
+<div class="activite-actions">
+<button type="button" id="acc-toggle-all" hidden>Tout déplier</button>
+</div>
+<div class="accordeon">
+<details id="introduction" open>
+<summary>Introduction</summary>
+<div class="acc-corps">
+<p>Dans le cadre de la navigation sur le site <a href="https://www.assoc-gama.fr" target="_blank" rel="noopener noreferrer">https://www.assoc-gama.fr</a>, via le logiciel de gestion d’œuvres sociales, <strong>GAMA</strong> est amené à collecter et à traiter des données à caractère personnel au sens du Règlement général sur la protection des données du 27 avril 2016 et de la loi Informatique et Libertés du 6 janvier 1978.</p>
+<p>La présente politique a pour objet d’expliquer aux bénéficiaires des activités sociales et culturelles de GAMA les modalités de traitement de leurs données à caractère personnel, sur le site, par GAMA, agissant en qualité de responsable du traitement.</p>
+</div>
+</details>
+
+<details id="donnees-collectees">
+<summary>1. Données collectées et traitées</summary>
+<div class="acc-corps">
+<p>Conformément au principe de minimisation, GAMA ne collecte que les données personnelles nécessaires au regard des finalités pour lesquelles elles sont traitées.</p>
+<p>La collecte inclut le nom, le prénom et l'e-mail de l'adhérent.</p>
+<p><strong>Pour les prestations offertes, elle peut inclure :</strong></p>
+<ul>
+<li>Nature de la prestation : pour les séjours (dates de début et de fin, lieu du séjour, nom de l’organisme, coût du séjour)</li>
+<li>Montant de la prestation</li>
+</ul>
+</div>
+</details>
+
+<details id="finalites">
+<summary>2. Finalités de traitement des données</summary>
+<div class="acc-corps">
+<p>Les traitements de données personnelles mis en œuvre par GAMA peuvent avoir tout ou partie des finalités suivantes :</p>
+<ul>
+<li><strong>Gestion administrative des bénéficiaires :</strong> création et gestion de la base de données, réalisation d’états statistiques ou de listes de bénéficiaires…</li>
+<li><strong>Gestion de la comptabilité :</strong> établissement de la comptabilité et des écritures comptables, déclarations sociales et fiscales obligatoires…</li>
+<li><strong>Gestion des prestations de GAMA :</strong> gestion des inscriptions, commandes de prestations, remboursements, suivi et historique de commandes de prestations… à titre d’exemple : billetterie - spectacles et loisirs, voyage et séjours, activités sportives, commandes groupées.</li>
+</ul>
+<p><em>GAMA pouvant proposer :</em></p>
+<ul>
+<li>Billetterie - spectacles et loisirs, voyage et séjours, activités sportives, prêts de matériel…</li>
+<li>Proposition d’offres promotionnelles</li>
+<li>Communication : envoi par courriel d’informations relatives aux activités de GAMA, d’invitations à des événements…</li>
+<li>Gestion de la messagerie interne du Site et du module de petites annonces</li>
+<li>Respect de la réglementation en vigueur</li>
+</ul>
+</div>
+</details>
+
+<details id="duree-conservation">
+<summary>3. Durée de conservation</summary>
+<div class="acc-corps">
+<p>GAMA ne conserve les données personnelles que pour la durée nécessaire, au regard des finalités pour lesquelles elles ont été initialement collectées ou traitées.</p>
+<p>GAMA est amené à conserver certaines de vos données personnelles afin de répondre à ses obligations légales (notamment comptables, fiscales et sociales) :</p>
+<ul>
+<li>Les pièces comptables (grand livre, balances) ainsi que les pièces justificatives comme les factures, bons de commandes sont conservées dix (10) ans ;</li>
+<li>Les justificatifs liés à l’attribution de prestation de GAMA sont conservés trois (3) ans, en plus de l’année en cours, en vue de satisfaire aux obligations en matière sociale, en cas de contrôle de l’URSSAF ;</li>
+<li>Les déclarations fiscales et sociales (URSSAF, …) sont conservées au minimum trois (3) ans, en plus de l’année en cours. Cette durée peut aller jusqu’à cinq (5) ans.</li>
+</ul>
+</div>
+</details>
+
+<details id="destinataires">
+<summary>4. Destinataires des données</summary>
+<div class="acc-corps">
+<p>Les destinataires des données personnelles traitées par GAMA sont :</p>
+<ul>
+<li>HelloAsso pour la gestion des paiements sécurisés en ligne des bénéficiaires</li>
+<li>L’organisme bancaire de GAMA pour les paiements</li>
+<li>Organisme ou partenaire organisant des événements, soirées ou sorties pour GAMA auquel peut être transmis la liste des participants (nom, prénom, e-mail)</li>
+<li>Organisme gérant les commandes groupées que propose GAMA (nom, prénom, e-mail)</li>
+</ul>
+</div>
+</details>
+
+<details id="securite">
+<summary>5. Sécurité des données</summary>
+<div class="acc-corps">
+<p>GAMA s’engage à assurer la sécurité des informations et à respecter la réglementation applicable en matière de protection des données, en mettant en œuvre des mesures techniques et organisationnelles appropriées (sensibilisation et formation du personnel, chiffrement des données et des échanges, etc…). Ces mesures sont destinées à protéger les données personnelles contre toute destruction fortuite ou illicite, perte fortuite, altération, divulgation ou un accès non autorisé.</p>
+<p>GAMA veille à ce que ses prestataires autorisés à traiter les données personnelles soient soumis à une obligation de confidentialité et dispensent aux personnes autorisées à traiter les données personnelles la formation nécessaire en matière de protection des données personnelles.</p>
+</div>
+</details>
+
+<details id="droits">
+<summary>6. Droits des personnes concernées</summary>
+<div class="acc-corps">
+<p>Vous pouvez, conformément à la réglementation applicable, exercer vos droits d’accès, de rectification, de suppression, d’opposition, de portabilité et de limitation quant aux données vous concernant, comme suit :</p>
+<ul>
+<li>Auprès de l'association GAMA : en envoyant votre demande à l’adresse e-mail <a href="mailto:contact_at_assoc-gama.fr">contact_at_assoc-gama.fr</a>.</li>
+</ul>
+<p>Bien que la responsabilité sur la durée de conservation des données et donc de la purge de celles-ci incombe à GAMA, l’utilisateur peut demander par e-mail ou courrier la suppression définitive de ses données personnelles à GAMA si la suppression ne va pas à l’encontre des obligations légales et sociales de GAMA.</p>
+</div>
+</details>
+
+<details id="actualisation">
+<summary>7. Actualisation des données transmises</summary>
+<div class="acc-corps">
+<p>Il est important que les informations que vous nous transmettez soient exactes et à jour et que vous nous informiez sans délai de tout changement significatif vous concernant, via l'interface de GAMA dans la rubrique compte ou par la boîte contact de l’association : <a href="mailto:contact_at_assoc-gama.fr">contact_at_assoc-gama.fr</a>.</p>
+</div>
+</details>
+
+<details id="en-savoir-plus">
+<summary>8. En savoir plus</summary>
+<div class="acc-corps">
+<p>Pour en savoir plus sur notre politique de protection des données personnelles, vous pouvez contacter le responsable des traitements à l’adresse suivante : <a href="mailto:contact_at_assoc-gama.fr">contact_at_assoc-gama.fr</a>.</p>
+</div>
+</details>
+
+<details id="modification">
+<summary>9. Modification de la Politique de protection des données</summary>
+<div class="acc-corps">
+<p>GAMA est susceptible de modifier cette politique afin de refléter les changements dans ses pratiques, préciser davantage ses pratiques ou pour assurer le respect de la réglementation. Dans ce cas, vous en serez informé par l’envoi d’un courriel ou d’une notification sur votre compte.</p>
+</div>
+</details>
+</div>
+
+<p class="activite-retour"><a class="boutonContenu back" href="/index.shtml">&lt; Retour</a></p>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!--#include virtual="/includes/footer.html" -->
+</body>
+</html>

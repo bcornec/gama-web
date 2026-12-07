@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr" class="no-js">
+<head>
+    <meta name="description" content="GAMA : association GAMA (GrandAlpe Multi-Activités).">
+    <title>GAMA - Association GAMA</title>
+    <link rel="canonical" href="https://www.assoc-gama.fr/gama/index.shtml">
+    <!--#include virtual="/includes/head.html" -->
+    <!--#include virtual="/includes/style.html" -->
+</head>
+<body class="activite-page">
+<!--#include virtual="/includes/menu.html" -->
+
+<section id="gama-site-body">
+
+<div id="gama-site-container">
+<div id="gama-site-content">
+<article class="activite cat-gama">
+<div class="activite-bandeau no-img"></div>
+<div class="gama-conteneur">
+<header class="activite-entete">
+<h1>GAMA</h1>
+
+
+</header>
+<div class="cartes"><a class="carte" href="presentation.shtml"><strong>Présentation de GAMA</strong><span></span><em>Découvrir &rarr;</em></a><a class="carte" href="association.shtml"><strong>L'association</strong><span></span><em>Découvrir &rarr;</em></a><a class="carte" href="acces-aux-locaux.shtml"><strong>Accès aux locaux</strong><span></span><em>Découvrir &rarr;</em></a><a class="carte" href="guide-responsable-activite.shtml"><strong>Guide du Responsable d'Activité</strong><span></span><em>Découvrir &rarr;</em></a><a class="carte" href="convention-partenariat.shtml"><strong>Convention de partenariat avec GAMA</strong><span></span><em>Découvrir &rarr;</em></a><a class="carte" href="newsletter.shtml"><strong>Newsletter GAMA</strong><span></span><em>Découvrir &rarr;</em></a></div>
+<p class="activite-retour"><a class="boutonContenu back" href="/index.shtml">&lt; Retour à l'accueil</a></p>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!--#include virtual="/includes/footer.html" -->
+<script>
+(function () {
+  var items = [].slice.call(document.querySelectorAll('.accordeon details'));
+  var btn = document.getElementById('acc-toggle-all');
+  if (btn && items.length) {
+    btn.hidden = false;
+    btn.addEventListener('click', function () {
+      var ouvrir = items.some(function (d) { return !d.open; });
+      items.forEach(function (d) { d.open = ouvrir; });
+      btn.textContent = ouvrir ? 'Tout replier' : 'Tout déplier';
+    });
+  }
+  function ouvrirAncre() {
+    var id = decodeURIComponent(location.hash.slice(1));
+    var el = id && document.getElementById(id);
+    if (el && el.tagName === 'DETAILS') { el.open = true; el.scrollIntoView(); }
+  }
+  window.addEventListener('hashchange', ouvrirAncre);
+  ouvrirAncre();
+  var etat = [];
+  window.addEventListener('beforeprint', function () {
+    etat = items.map(function (d) { return d.open; });
+    items.forEach(function (d) { d.open = true; });
+  });
+  window.addEventListener('afterprint', function () {
+    items.forEach(function (d, i) { d.open = etat[i]; });
+  });
+})();
+</script>
+</body>
+</html>

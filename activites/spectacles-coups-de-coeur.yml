@@ -1,0 +1,40 @@
+# Fichier YAML généré en mode Markdown pour spectacles-coups-de-coeur.html
+titre: "Spectacles Coups de Coeur"
+categorie: culture
+libelle: Spectacles Coups de Coeur
+ordre: 40
+accroche: "Une programmation de spectacles sélectionnés par des adhérents passionnés de culture !"
+bandeau: /images/SCC_2000x260.jpg
+email_contact: contact_at_assoc-gama.fr
+adhesion_enfants_gratuite: true
+
+helloasso:
+  adhesion_url: https://www.helloasso.com/associations/ashpg-interce/adhesions/adhesion-2026-2027-1
+  activite_url: https://www.helloasso.com/associations/ashpg-interce/evenements/spectacles-coup-de-coeur-26-27
+
+descriptif: |
+  La particularité des **Spectacles « Coups de Cœur**» (SCC) : plus de **30** **spectacles** retenus sur la multitude de spectacles proposés dans la région Rhône-Alpes de Lyon à Grenoble !
+
+  L'équipe des relais de salles SCC vous assure un choix éclairé de spectacles s'adressant au public le plus large, une garantie d'option auprès des salles, des tarifs réduits sur les salles grenobloises (MC2, La Rampe, l'Hexagone, l'Espace Paul Jargot), des tarifs très attractifs pour découvrir le spectacle vivant.
+
+  Tous les thèmes sont couverts : musique, théâtre, danse, chanson, opéra, cirque... où l’originalité, la créativité, l’humour sont au rendez-vous. Que vous soyez seul, en couple ou en famille, vous serez assurés de passer un moment d'exception qui vous marquera.
+
+  Vous pouvez consulter la **[liste des SCC](https://www.helloasso.com/associations/ashpg-interce/evenements/spectacles-coup-de-coeur-26-27).**
+
+  Notez que l’adhésion à l'association GAMA est nécessaire pour valider votre réservation, avec une adhésion par participant.
+
+tarifs: |
+  Public : Tous les adhérents à jour de cotisation.
+
+  <p class="info-enfants"><strong>Enfants d'adhérents : adhésion gratuite.</strong> Sur cette activité, l'adhésion à GAMA des enfants d'adhérents est gratuite. <a href="mailto:contact_at_assoc-gama.fr?subject=Code%20adh%C3%A9sion%20enfant%20d%27adh%C3%A9rent%20-%20Spectacles%20Coups%20de%20Coeur">Contactez GAMA</a> pour obtenir le code qui permet de bénéficier de cette réduction. Les enfants doivent néanmoins être adhérents : l'adhésion les couvre en matière d'assurance et sur le plan administratif.</p>
+
+  Inscription **1er inscrit /1er servi**
+
+  **Tarif :** Le tarif correspond au tarif collectivité de ce spectacle majoré d'une petite participation aux frais de l'association.
+
+infos-pratiques: |
+  ATTENTION : pour bénéficier des Spectacles Coups de Coeur, vous devez être adhérent individuallement à GAMA.
+
+contact: |
+  Une question sur **Spectacles Coups de Coeur** ? Écrivez-nous.
+  <p><a class="boutonContenu" href="mailto:contact_at_assoc-gama.fr?subject=Spectacles%20Coups%20de%20Coeur%20-%20demande%20d%27information">Contacter GAMA par e-mail</a></p>

@@ -1,0 +1,98 @@
+# Fichier YAML généré en mode Markdown depuis ski-de-fond.html
+titre: "Ski de Fond"
+categorie: sports-nature
+libelle: Ski de Fond
+ordre: 40
+accroche: "PROFITEZ DE LA NEIGE ET DE LA NATURE"
+bandeau: /images/SkideFond_2000x260.jpg
+email_contact: contact_at_assoc-gama.fr
+adhesion_enfants_gratuite: true
+document:
+  label: "Programme 2027"
+  url: "https://www.assoc-gama.fr/Activit%C3%A9s/Ski-de-Fond/Programme-2027.pdf"
+
+helloasso:
+  adhesion_url: https://www.helloasso.com/associations/ashpg-interce/adhesions/adhesion-2026-2027-1
+  activite_url: https://www.helloasso.com/associations/ashpg-interce/evenements/ski-de-fond-cours-2026-2027
+  formulaire_titre: "Cours 2026-2027"
+  bouton_label: "S'inscrire sur HelloAsso"
+
+descriptif: |
+  **La section Ski de fond propose:**
+
+  - **Des cours de Ski de fond (Skating)** pour tous les niveaux dans les stations du Vercors, et à Chamrousse, y compris des cours enfants (enfants moins de 9 ans non acceptés) et des initiations au biathlon
+  - **Des ventes de forfaits de ski** de fond saison
+
+  **Les niveaux requis pour la pratique du Skating sont établis en fonction des différentes date et sorties, ainsi que le lieu, renseignés dans l'onglet "tarifs". Merci d'en prendre note avant votre inscription.**
+
+# Onglet personnalisé : Tarifs et inscriptions
+tarifs-et-inscriptions: |
+  <p class="info-enfants"><strong>Enfants d'adhérents : adhésion gratuite.</strong> Sur cette activité, l'adhésion à GAMA des enfants d'adhérents est gratuite. <a href="mailto:contact_at_assoc-gama.fr?subject=Code%20adh%C3%A9sion%20enfant%20d%27adh%C3%A9rent%20-%20Ski%20de%20Fond">Contactez GAMA</a> pour obtenir le code qui permet de bénéficier de cette réduction. Les enfants doivent néanmoins être adhérents : l'adhésion les couvre en matière d'assurance et sur le plan administratif.</p>
+
+# Onglet personnalisé : Règlement activité ski de fond
+reglement-activite-ski-de-fond: |
+  ### Règlement de la section
+
+  ### Objectifs de la section:
+
+  La section Ski de Fond de GAMA a pour objectifs de permettre aux adhérents d'apprendre le ski de fond, ou de se perfectionner.
+
+  ### Conditions d’adhésion :
+
+  Toute personne peut s'inscrire à la section Ski de Fond si elle est adhérente à GAMA.
+
+  Les enfants peuvent aussi s'inscrire si leurs parents se portent garant du fait que leurs enfants ont le niveau physique et sont assez "mûrs" pour ne pas perturber les cours auxquels ils s'inscrivent.
+
+  ### Inscriptions :
+
+  Les inscriptions se font **[sur le site web de GAMA uniquement](https://www.helloasso.com/associations/ashpg-interce/evenements/ski-de-fond-cours-2026-2027)**.
+
+  L’adhésion à la section donne accès à:
+
+  - La possibilité d'assister aux cours et aux sorties organisées par la section.
+  - Une assurance (voir le chapitre Assurance)
+
+  ### Paiements :
+
+  Uniquement par CB à la réservation via Hello Asso.
+
+  ### Assurance et bilan de santé :
+
+  L’inscription permet aux adhérents d’être assurés dans leur pratique du ski de fond, dans le cadre des sorties organisées par la section. Les principales garanties de cette assurance ainsi que le contrat d'assurance complet sont disponibles auprès de GAMA.
+
+  Le ski de fond et les raquettes sont des activités à sollicitation cardiovasculaire soutenue. Il est de la responsabilité de chacun des membres de la section de :
+
+  - Faire un bilan médical complet pour une participation sans risque
+  - En cas de contre-indication partielle ou problème médical, en informer les responsables de la section et leur fournir une copie du certificat médical autorisant la pratique des activités auxquelles ils s’inscrivent.
+  Les membres de la section déclarent avoir pris connaissance de ces informations concernant l’aptitude physique pour la pratique de l’activité.
+
+  ### Inscriptions aux cours: conditions
+
+  **Les tarifs des activités organisées incluent:**
+
+  - La prestation d'un moniteur diplômé (1 moniteur pour 6 à 8 personnes, 10 à 12 pour la randonnée nordique).
+  - Les éventuelles navettes pour se rendre par exemple à Gève
+
+  Les tarifs (pour le ski de fond) sont donnés pour une session de plusieurs cours. Il n'y a pas de tarifs particuliers ni de remboursement pour des personnes ne pouvant pas assister à l'une des séances d'une session, pour quelque raison que ce soit, **blessure y compris.**
+
+  **Les tarifs n'incluent pas:**
+
+  - Les forfaits
+  - Les déplacements pour se rendre sur le lieu de rendez vous
+  - La location de matériel.
+
+  **Horaires:** Les horaires précis seront indiqués par email avant chaque sortie. Les retardataires ne sont pas attendus, et ne peuvent prétendre à un remboursement.
+
+  ### En cas de report:
+
+  Les activités que nous proposons étant des activités de plein air, il est possible que nous soyons amenés à reporter ou annuler des séances.
+
+  - En général, pas d'annulation pour cause de mauvais temps.
+  - En cas d’annulation d’une des séances de la session souscrite, les cours seront remboursés au pro-rata des séances déjà effectuées.
+  - En cas de report d’une séance, et impossibilité pour un stagiaire de participer à cette séance il n’y a pas de remboursement de cette séance, car nous sommes engagés avec les moniteurs. 
+  Une exception pourra être faite pour les sorties « uniques » (sortie raquette à la journée, sortie sur les hauts plateaux, …)
+
+contact: |
+  Une question sur **Ski de Fond** ? Écrivez-nous.
+
+  <p><a class="boutonContenu" href="mailto:contact_at_assoc-gama.fr?subject=Ski%20de%20Fond%20-%20demande%20d%27information">Contacter GAMA par e-mail</a></p>

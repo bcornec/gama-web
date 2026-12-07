@@ -1,0 +1,1384 @@
+/* ===== Base typographique, éléments HTML et tableaux (reprise du Bootstrap 3 compilé : mise en page conservée à l'identique) ===== */
+html {
+  font-family: sans-serif;
+  -ms-text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+}
+
+article,
+details,
+footer,
+header,
+nav,
+section,
+summary {
+  display: block;
+}
+
+a {
+  background-color: transparent;
+}
+
+a:active,
+a:hover {
+  outline: 0;
+}
+
+b,
+strong {
+  font-weight: bold;
+}
+
+h1 {
+  font-size: 2em;
+  margin: 0.67em 0;
+}
+
+img {
+  border: 0;
+}
+
+svg:not(:root) {
+  overflow: hidden;
+}
+
+button,
+input {
+  color: inherit;
+  font: inherit;
+  margin: 0;
+}
+
+button {
+  overflow: visible;
+}
+
+button {
+  text-transform: none;
+}
+
+button,
+html input[type="button"],
+input[type="reset"],
+input[type="submit"] {
+  -webkit-appearance: button;
+  cursor: pointer;
+}
+
+button[disabled],
+html input[disabled] {
+  cursor: default;
+}
+
+button::-moz-focus-inner,
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+td,
+th {
+  padding: 0;
+}
+
+@media print {
+  *,
+  *:before,
+  *:after {
+              color: #000 !important;
+              text-shadow: none !important;
+              background: transparent !important;
+              box-shadow: none !important;
+            }
+  a,
+  a:visited {
+              text-decoration: underline;
+            }
+  a[href]:after {
+              content: " (" attr(href) ")";
+            }
+  a[href^="#"]:after,
+  a[href^="javascript:"]:after {
+              content: "";
+            }
+  thead {
+              display: table-header-group;
+            }
+  tr,
+  img {
+              page-break-inside: avoid;
+            }
+  img {
+              max-width: 100% !important;
+            }
+  p,
+  h2,
+  h3 {
+              orphans: 3;
+              widows: 3;
+            }
+  h2,
+  h3 {
+              page-break-after: avoid;
+            }
+  .table {
+              border-collapse: collapse !important;
+            }
+  .table td,
+  .table th {
+              background-color: #fff !important;
+            }
+}
+
+* {
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+*:before,
+*:after {
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 10px;
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+}
+
+body {
+  font-family: 'Mulish', sans-serif;
+  font-size: 14px;
+  line-height: 1.42857143;
+  color: #333333;
+  background-color: #ffffff;
+}
+
+input,
+button {
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+}
+
+a {
+  color: #005071;
+  text-decoration: none;
+}
+
+a:hover,
+a:focus {
+  color: #001a25;
+  text-decoration: underline;
+}
+
+a:focus {
+  outline: 5px auto -webkit-focus-ring-color;
+  outline-offset: -2px;
+}
+
+img {
+  vertical-align: middle;
+}
+
+.img-responsive {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+[role="button"] {
+  cursor: pointer;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+  font-family: inherit;
+  font-weight: 500;
+  line-height: 1.1;
+  color: inherit;
+}
+
+h1,
+h2,
+h3 {
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+h4,
+h5 {
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+h1 {
+  font-size: 36px;
+}
+
+h2 {
+  font-size: 30px;
+}
+
+h3 {
+  font-size: 24px;
+}
+
+h4 {
+  font-size: 18px;
+}
+
+h5 {
+  font-size: 14px;
+}
+
+p {
+  margin: 0 0 10px;
+}
+
+ul,
+ol {
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+ul ul,
+ol ul,
+ul ol,
+ol ol {
+  margin-bottom: 0;
+}
+
+table {
+  background-color: transparent;
+}
+
+table td[class*="col-"],
+table th[class*="col-"] {
+  position: static;
+  display: table-cell;
+  float: none;
+}
+
+th {
+  text-align: left;
+}
+
+.table {
+  width: 100%;
+  max-width: 100%;
+  margin-bottom: 20px;
+}
+
+.table > thead > tr > th,
+.table > tbody > tr > th,
+.table > thead > tr > td,
+.table > tbody > tr > td {
+  padding: 8px;
+  line-height: 1.42857143;
+  vertical-align: top;
+  border-top: 1px solid #dddddd;
+}
+
+.table > thead > tr > th {
+  vertical-align: bottom;
+  border-bottom: 2px solid #dddddd;
+}
+
+.table > thead:first-child > tr:first-child > th,
+.table > thead:first-child > tr:first-child > td {
+  border-top: 0;
+}
+
+.table > tbody + tbody {
+  border-top: 2px solid #dddddd;
+}
+
+.table .table {
+  background-color: #ffffff;
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) {
+  background-color: #f9f9f9;
+}
+
+.table > thead > tr > td.active,
+.table > tbody > tr > td.active,
+.table > thead > tr > th.active,
+.table > tbody > tr > th.active,
+.table > thead > tr.active > td,
+.table > tbody > tr.active > td,
+.table > thead > tr.active > th,
+.table > tbody > tr.active > th {
+  background-color: #f5f5f5;
+}
+
+.table-responsive {
+  min-height: .01%;
+  overflow-x: auto;
+}
+
+@media screen and (max-width: 767px) {
+  .table-responsive {
+              width: 100%;
+              margin-bottom: 15px;
+              overflow-y: hidden;
+              -ms-overflow-style: -ms-autohiding-scrollbar;
+              border: 1px solid #dddddd;
+            }
+  .table-responsive > .table {
+              margin-bottom: 0;
+            }
+  .table-responsive > .table > thead > tr > th,
+  .table-responsive > .table > tbody > tr > th,
+  .table-responsive > .table > thead > tr > td,
+  .table-responsive > .table > tbody > tr > td {
+              white-space: nowrap;
+            }
+}
+
+legend {
+  display: block;
+  width: 100%;
+  padding: 0;
+  margin-bottom: 20px;
+  font-size: 21px;
+  line-height: inherit;
+  color: #333333;
+  border: 0;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.collapsing {
+  position: relative;
+  height: 0;
+  overflow: hidden;
+  -webkit-transition-property: height, visibility;
+  transition-property: height, visibility;
+  -webkit-transition-duration: 0.35s;
+  transition-duration: 0.35s;
+  -webkit-transition-timing-function: ease;
+  transition-timing-function: ease;
+}
+
+/* ===== Règles propres à GAMA ===== */
+
+body {
+  counter-reset: section;
+}
+
+body {
+  height: 100%;
+  font-family: 'Mulish', sans-serif;
+}
+a:hover,
+a:focus {
+  text-decoration: none;
+}
+p,
+li {
+  font-size: 17px;
+  font-family: 'Lato', sans-serif;
+}
+h1 {
+  font-family: 'Mulish', sans-serif;
+  text-decoration: none;
+  color: #ed9b4a;
+  font-weight: 900;
+  font-size: 55px;
+  text-transform: uppercase;
+}
+
+@media screen and (max-width: 1023px) {
+  h1 {
+            font-size: 43px;
+          }
+}
+
+@media screen and (max-width: 580px) {
+  h1 {
+            font-size: 10vw;
+            line-height: 12vw !important;
+          }
+}
+
+h2 {
+  color: #ed9b4a;
+  font-family: 'Mulish', sans-serif;
+  font-weight: 900;
+  text-decoration: none;
+  font-size: 34px;
+  text-transform: uppercase;
+}
+
+@media screen and (max-width: 580px) {
+  h2 {
+            font-size: 9vw;
+            line-height: 11vw !important;
+          }
+}
+
+h3 {
+  color: #ed9b4a;
+  font-family: 'Mulish', sans-serif;
+  font-weight: 800;
+  text-decoration: none;
+  font-size: 26px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+@media screen and (max-width: 580px) {
+  h3 {
+            font-size: 8vw;
+            line-height: 10vw !important;
+          }
+}
+
+h4 {
+  color: #ed9b4a;
+  font-family: 'Mulish', sans-serif;
+  font-weight: 800;
+  text-decoration: none;
+  font-size: 22px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+@media screen and (max-width: 580px) {
+  h4 {
+            font-size: 7vw;
+            line-height: 9vw !important;
+          }
+}
+
+h5 {
+  color: #ed9b4a;
+  font-family: 'Mulish', sans-serif;
+  font-weight: 800;
+  text-decoration: none;
+  font-size: 20px;
+  letter-spacing: 0.5px;
+}
+
+@media screen and (max-width: 580px) {
+  h5 {
+            font-size: 5vw;
+            line-height: 7vw !important;
+          }
+}
+
+/* comportement de la barre de menu */
+
+/* ==========================================================================
+   Pages d'activité GAMA : une page par activité, informations en accordéons.
+   Chargé APRÈS n'écrase aucune règle existante, il ajoute.
+   Couleur d'accent = couleur de la bulle de l'accueil (variable --accent).
+   ========================================================================== */
+
+.activite { --accent:#ed9b4a; --accent-dark:#b5651b; --ink:#2b2b2b; margin-bottom:40px; }
+
+.activite.cat-culture { --accent:#c2cc50; --accent-dark:#6f7a14; }
+
+.activite.cat-loisirs-indoor { --accent:#f5d248; --accent-dark:#8a6d00; }
+
+.activite.cat-loisirs-outdoor { --accent:#2eb6ab; --accent-dark:#1c7d74; }
+
+.activite.cat-sports-nature { --accent:#2aafc3; --accent-dark:#17778a; }
+
+.activite.cat-sports-indoor { --accent:#6ecb7b; --accent-dark:#2f8a3d; }
+
+.activite.cat-sports-outdoor { --accent:#ed9b4a; --accent-dark:#b5651b; }
+
+/* Bandeau décoratif : image si elle existe, sinon simple filet de couleur */
+
+.activite-bandeau { background:var(--accent); height:200px; overflow:hidden; margin-bottom:28px; }
+
+.activite-bandeau img { display:block; width:100%; height:100%; object-fit:cover; }
+
+.activite-bandeau.no-img { height:14px; }
+
+.activite-entete { margin-bottom:26px; }
+
+.activite-entete h1 { font-family:'Lato',sans-serif; font-weight:900; text-transform:uppercase;
+  letter-spacing:4px; color:var(--ink); font-size:clamp(26px,4.4vw,44px); line-height:1.15;
+  margin:0 0 10px; padding-bottom:12px; border-bottom:5px solid var(--accent); display:inline-block; }
+
+.activite-accroche { font-family:'Lato',sans-serif; font-weight:700; text-transform:uppercase;
+  letter-spacing:2px; font-size:clamp(15px,2vw,19px); color:var(--accent-dark); margin:8px 0 0; }
+
+/* Barre d'actions au-dessus des accordéons */
+
+.activite-actions { display:flex; flex-wrap:wrap; gap:10px; align-items:center;
+  justify-content:space-between; margin:0 0 14px; }
+
+.activite-actions a.lien-ancre { font-weight:700; letter-spacing:1px; text-transform:uppercase;
+  font-size:14px; color:var(--accent-dark); }
+
+.activite-actions button { background:none; border:1px solid #cfcfcf; border-radius:20px;
+  padding:5px 16px; font-size:14px; color:#555; cursor:pointer; }
+
+.activite-actions button:hover { border-color:var(--accent-dark); color:var(--accent-dark); }
+
+/* Accordéons (balises natives <details>, sans JavaScript indispensable) */
+
+.accordeon details { border:1px solid #e3e3e3; border-left:6px solid var(--accent);
+  border-radius:4px; margin:0 0 12px; background:#fff; }
+
+.accordeon summary { cursor:pointer; list-style:none; position:relative;
+  padding:15px 56px 15px 20px; font-family:'Lato',sans-serif; font-weight:700;
+  font-size:17px; line-height:1.3; text-transform:uppercase; letter-spacing:2px;
+  color:var(--accent-dark); }
+
+.accordeon summary::-webkit-details-marker { display:none; }
+
+.accordeon summary::marker { content:''; }
+
+.accordeon summary::after { content:''; position:absolute; right:22px; top:50%; width:9px; height:9px;
+  border-right:3px solid currentColor; border-bottom:3px solid currentColor;
+  transform:translateY(-70%) rotate(45deg); transition:transform .2s; }
+
+.accordeon details[open] > summary::after { transform:translateY(-25%) rotate(-135deg); }
+
+.accordeon summary:hover { background:#fafafa; }
+
+.accordeon summary:focus-visible { outline:3px solid var(--accent); outline-offset:-3px; }
+
+.accordeon details[open] > summary { background:#f6f6f6; border-bottom:1px solid #e3e3e3; }
+
+.acc-corps { padding:18px 22px 8px; font-size:16px; line-height:1.65; color:#333; }
+
+.acc-corps p { margin:0 0 12px; }
+
+.acc-corps h3 { font-family:'Lato',sans-serif; font-size:17px; font-weight:700; color:var(--accent-dark);
+  margin:18px 0 8px; text-transform:none; letter-spacing:0; }
+
+.acc-corps ul,
+.acc-corps ol { margin:0 0 14px; padding-left:22px; }
+
+.acc-corps a { color:var(--accent-dark); text-decoration:underline; }
+
+.acc-corps a.boutonContenu,
+.activite-inscription a.boutonContenu { display:inline-block; padding:10px 22px; border:1px solid var(--accent-dark);
+  border-radius:4px; background:var(--accent-dark); color:#fff; font-weight:700; line-height:1.3; text-decoration:none; }
+
+.acc-corps a.boutonContenu:hover, .acc-corps a.boutonContenu:focus-visible,
+.activite-inscription a.boutonContenu:hover, .activite-inscription a.boutonContenu:focus-visible { padding:10px 22px; background:#fff; color:var(--accent-dark); }
+
+.activite-inscription a.boutonContenu.fallback { background:#fff; color:var(--accent-dark); }
+
+.activite-inscription a.boutonContenu.fallback:hover, .activite-inscription a.boutonContenu.fallback:focus-visible { background:var(--accent-dark); color:#fff; }
+
+.acc-corps .table-responsive { margin:6px 0 16px; border:0; }
+
+.acc-corps table { background:#fff; }
+
+.acc-corps td,
+.acc-corps th { vertical-align:top; }
+
+.acc-corps td p { margin:0 0 6px; }
+
+.acc-corps img { max-width:100%; height:auto; }
+
+/* Enfants d'adhérents */
+
+.acc-corps .info-enfants { background:#f6f6f6; border-left:5px solid var(--accent); border-radius:4px;
+  padding:12px 16px; margin:0 0 16px; }
+
+/* HelloAsso */
+
+.activite-inscription .ha-formulaire { background:#fff; border:1px solid #e3e3e3; border-radius:4px;
+  padding:12px 16px; margin:0 0 12px; }
+
+.activite-inscription .ha-formulaire p { margin:0 0 10px; }
+
+.activite-inscription .ha-infos { color:#555; font-size:15px; }
+
+.activite-inscription .info-helloasso { margin:8px 0 0; font-size:14px; color:#555; }
+
+.activite-inscription .info-helloasso a { color:var(--accent-dark); text-decoration:underline; }
+
+.activite-inscription .boutons.autres { margin-top:10px; }
+
+.helloasso-cta { background:#f6f6f6; border-left:6px solid #ed9b4a; border-radius:4px;
+  padding:16px 20px; margin:18px auto; max-width:900px; text-align:left; }
+
+.helloasso-cta p { margin:0 0 10px; }
+
+.helloasso-cta p:last-child { margin-bottom:0; }
+
+.activite-inscription .ha-liste { list-style:none; margin:0 0 12px; padding:0; }
+
+.activite-inscription .ha-liste li { display:flex; flex-wrap:wrap; gap:8px 14px; align-items:center;
+  justify-content:space-between; background:#fff; border:1px solid #e3e3e3; border-radius:4px;
+  padding:8px 14px; margin:0 0 8px; }
+
+.activite-inscription .ha-titre { font-weight:700; }
+
+.boutonContenu.petit { padding:4px 16px; font-size:14px; }
+
+a.boutonContenu,
+a.boutonContenu:active,
+a.boutonContenu:link,
+a.boutonContenu:visited,
+a.boutonContenu:hover,
+a.boutonContenu:active:hover,
+a.boutonContenu:link:hover,
+a.boutonContenu:visited:hover {
+  padding-left: 4px;
+}
+
+a.boutonContenu[target=_blank]:after {
+  display: block;
+  width: 17px;
+  height: 13px;
+  position: absolute;
+  right: 14px;
+  top: 12px;
+  fill: white !important;
+}
+
+a.boutonContenu[target=_blank]:after path,
+a.boutonContenu[target=_blank]:after svg {
+  fill: white !important;
+}
+
+a.boutonContenu[target=_blank]:hover:after path,
+a.boutonContenu[target=_blank]:hover:after svg {
+  fill: #f35a5d !important;
+}
+
+@media screen and (max-width: 1050px) {
+  #gama-site-body {
+            overflow: hidden;
+          }
+}
+
+/* Bloc d'inscription */
+
+.activite-inscription { margin:26px 0 8px; padding:20px 22px; background:#f6f6f6;
+  border-left:6px solid var(--accent); border-radius:4px; }
+
+.activite-inscription h2 { font-family:'Lato',sans-serif; font-size:19px; font-weight:900;
+  text-transform:uppercase; letter-spacing:3px; color:var(--accent-dark); margin:0 0 14px; }
+
+.activite-inscription h3 { font-size:15px; font-weight:700; margin:14px 0 8px; color:#444; }
+
+.activite-inscription .boutons { display:flex; flex-wrap:wrap; gap:10px; }
+
+.activite-inscription .boutons a.boutonContenu { display:inline-block; margin:0; }
+
+.activite-retour { margin:24px 0 0; }
+
+@media screen and (max-width: 768px) {
+  #pave div.pave-contenu a span.content-img img {
+            max-width: 220px !important;
+          }
+}
+
+#pave div.pave-contenu a span.content-title {
+  display: block;
+  background-color: #2eb6ab;
+  text-align: center;
+  height: 169px;
+  width: 100%;
+  max-width: 220px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  right: 19px;
+  bottom: 0;
+  transition: all 0.4s ease;
+  -webkit-transition: all 0.4s ease;
+  -moz-transition: all 0.4s ease;
+  -ms-transition: all 0.4s ease;
+  -o-transition: all 0.4s ease;
+}
+
+@media screen and (max-width: 1023px) {
+  #pave div.pave-contenu a span.content-title {
+            right: -7px;
+            height: 150px;
+            max-width: 203px;
+          }
+}
+
+@media screen and (max-width: 768px) {
+  #pave div.pave-contenu a span.content-title {
+            height: 135px;
+            max-width: 190px;
+          }
+}
+
+#pave div.pave-contenu a span.content-title span.title {
+  font-family: 'Lato', sans-serif;
+  font-size: 17px;
+  text-transform: uppercase;
+  color: white;
+  font-weight: bold;
+  letter-spacing: 4px;
+  line-height: 22px;
+}
+
+#pave div.pave-contenu a:hover span.content-title {
+  height: 93%;
+  max-width: 80%;
+}
+
+/* Page « carrefour » : cartes vers les sous-activités */
+
+.cartes { display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:18px; margin:6px 0 10px; }
+
+.carte { display:flex; flex-direction:column; border:1px solid #e3e3e3; border-top:6px solid var(--accent);
+  border-radius:4px; background:#fff; padding:18px 20px; text-decoration:none !important; color:#333;
+  transition:box-shadow .2s, transform .2s; }
+
+.carte:hover,
+.carte:focus-visible { box-shadow:0 4px 16px rgba(0,0,0,.12); transform:translateY(-2px); }
+
+.carte strong { font-family:'Lato',sans-serif; font-size:18px; text-transform:uppercase; letter-spacing:2px;
+  color:var(--accent-dark); margin-bottom:8px; }
+
+.carte span { flex:1; font-size:13px; color:#555; text-transform:uppercase; letter-spacing:1px; }
+
+.carte em { font-style:normal; font-weight:700; font-size:14px; margin-top:12px; color:var(--accent-dark); }
+
+@media (max-width:767px) {
+  .activite-bandeau { height:120px; }
+  .activite-entete h1 { letter-spacing:2px; }
+  .accordeon summary { font-size:15px; letter-spacing:1px; padding-right:48px; }
+  .acc-corps { padding:14px 14px 4px; }
+}
+
+@media print {
+  .activite-actions,
+    .activite-retour,
+    .activite-bandeau { display:none !important; }
+  .accordeon details { border-left-width:3px; break-inside:avoid; }
+  .accordeon summary::after { display:none; }
+}
+
+body {
+	min-width: 319px;
+}
+
+/* >>> pied-de-page (scripts/fusion_footer.py) : bloc géré par le script, modifier plutôt les valeurs --pied-* */
+#gama-site-footer {
+  /* Couleurs du pied de page : à modifier ici (fond, texte, filet vertical) */
+  --pied-fond: var(--gama-orange, #ed9a4a);
+  --pied-texte: var(--gama-texte-bandeau, #005071);
+  --pied-filet: var(--gama-blanc, #ffffff);
+  --pied-decalage-logo: -26px;   /* aligne le bord gauche du logo sur celui des pavés d'activités */
+  background-color: var(--pied-fond);
+  color: var(--pied-texte);
+  padding: 0px;
+  margin-top: 84px;
+  font-weight: 700;
+}
+
+@media screen and (max-width: 1023px) {
+  #gama-site-footer {
+            margin-top: 0px;
+          }
+}
+
+@media screen and (max-width: 768px) {
+  #gama-site-footer {
+            text-align: center;
+          }
+}
+
+#gama-site-footer .row {
+  width: 100%;
+}
+
+#gama-site-footer #container-footer-perso {
+  padding-top: 26px;
+  padding-bottom: 18px;
+}
+
+/* Disposition : logo | bloc contact (avec filet vertical) | liens */
+#gama-site-footer #container-footer-perso .row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+}
+
+#gama-site-footer #container-footer-perso .row > * {
+  float: none;
+  width: 100%;
+  min-height: 0;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+/* Logo cliquable (repris du bandeau du haut), à gauche du filet */
+#gama-site-footer #container-footer-perso #content-col-footer-logo .gama-contenu {
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+
+#gama-site-footer #container-footer-perso .footer-logo {
+  display: inline-block;
+  line-height: 0;
+}
+
+#gama-site-footer #container-footer-perso .footer-logo img {
+  display: block;
+  height: 110px;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+  object-position: left center;
+}
+
+/* Titre CONTACT */
+#gama-site-footer #container-footer-perso #content-col-footer h4 {
+  font-family: 'Lato', sans-serif;
+  font-size: 18px;
+  text-transform: uppercase;
+  color: var(--pied-texte);
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 10px;
+  margin-top: 0px;
+}
+
+@media screen and (max-width: 1024px) {
+  #gama-site-footer #container-footer-perso #content-col-footer h4 {
+            font-size: 16px;
+          }
+}
+
+@media screen and (min-width: 768px) {
+  #gama-site-footer #container-footer-perso #content-col-footer-logo {
+            flex: 0 0 25%;
+            max-width: 25%;
+          }
+  #gama-site-footer #container-footer-perso .footer-logo {
+            margin-left: var(--pied-decalage-logo);
+          }
+  #gama-site-footer #container-footer-perso #content-col-footer {
+            flex: 0 0 38%;
+            max-width: 38%;
+            border-left: 3px solid var(--pied-filet);
+          }
+  #gama-site-footer #container-footer-perso #content-col-footer4 {
+            flex: 1 1 0;
+            padding-top: 30px;
+          }
+}
+
+@media screen and (max-width: 767px) {
+  #gama-site-footer #container-footer-perso #content-col-footer-logo {
+            margin-bottom: 14px;
+          }
+  #gama-site-footer #container-footer-perso #content-col-footer-logo .gama-contenu {
+            justify-content: center;
+          }
+  #gama-site-footer #container-footer-perso .footer-logo img {
+            height: 90px;
+            object-position: center;
+          }
+  #gama-site-footer #container-footer-perso #content-col-footer {
+            margin-bottom: 14px;
+          }
+}
+
+/* Bloc contact : adresse puis lien « contact courriel » */
+#gama-site-footer #container-footer-perso #content-col-footer address,
+#gama-site-footer #container-footer-perso #content-col-footer p,
+#gama-site-footer #container-footer-perso #content-col-footer a {
+  font-size: 17px;
+  line-height: 1.4;
+  font-style: normal;
+  font-weight: 700;
+  margin: 0px;
+  color: var(--pied-texte);
+  transition: all 0.4s ease;
+  -webkit-transition: all 0.4s ease;
+  -moz-transition: all 0.4s ease;
+  -ms-transition: all 0.4s ease;
+  -o-transition: all 0.4s ease;
+}
+
+#gama-site-footer #container-footer-perso #content-col-footer p {
+  margin-top: 6px;
+}
+
+/* Trois liens */
+#gama-site-footer #container-footer-perso #content-col-footer4 ul {
+  list-style: none;
+  margin: 0px;
+  padding-left: 0px;
+}
+
+#gama-site-footer #container-footer-perso #content-col-footer4 ul li {
+  margin-bottom: 4px;
+  line-height: 1.4;
+}
+
+#gama-site-footer #container-footer-perso #content-col-footer4 ul li,
+#gama-site-footer #container-footer-perso #content-col-footer4 ul a {
+  font-family: 'Lato', sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--pied-texte);
+  transition: all 0.4s ease;
+}
+
+#gama-site-footer #container-footer-perso a:hover {
+  color: var(--pied-texte);
+  text-decoration: underline;
+}
+/* <<< pied-de-page */
+
+.gama-bloc {
+  padding-right: 15px;
+  padding-left: 15px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+@media (min-width: 768px) {
+  .gama-bloc {
+            width: 750px;
+          }
+}
+
+@media (min-width: 1024px) {
+  .gama-bloc {
+            width: 1024px;
+          }
+}
+
+@media (min-width: 1024px) {
+  .gama-bloc {
+            width: 1024px;
+          }
+}
+
+.gama-bloc.gama-bloc-large {
+  width: auto !important;
+  max-width: 100% !important;
+}
+
+.gama-bloc.gama-bloc-grille-large {
+  width: auto !important;
+  max-width: 100% !important;
+}
+
+.gama-bloc.gama-bloc-grille-large > .row {
+  margin: auto !important;
+}
+
+@media (min-width: 768px) {
+  .gama-bloc.gama-bloc-grille-large > .row {
+            width: 750px;
+          }
+}
+
+@media (min-width: 1024px) {
+  .gama-bloc.gama-bloc-grille-large > .row {
+            width: 1024px;
+          }
+}
+
+@media (min-width: 1024px) {
+  .gama-bloc.gama-bloc-grille-large > .row {
+            width: 1024px;
+          }
+}
+
+.gama-bloc {
+  padding-top: 15px;
+}
+
+.gama-bloc .gama-bloc {
+  width: 100%;
+  margin: 0px;
+  padding-left: 0px;
+  padding-right: 0px;
+  padding-bottom: 0px;
+}
+
+@media (max-width: 767px) {
+  .row > [class*="col-"] + .col-12 {
+            padding-top: 15px;
+          }
+}
+
+/* ===== Bons plans : cartes partenaires (gama/bons-plans.shtml, généré par scripts/generate_partenaire.py) ===== */
+
+.partenaires-grille {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+    gap: 24px;
+    margin: 24px 0 32px;
+}
+
+.partenaire-carte {
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    border: 1px solid #e3e3e3;
+    border-top: 5px solid var(--accent, #136e91);
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.partenaire-carte:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+.partenaire-carte-visuel {
+    position: relative;
+    background: #f7f7f7;
+    aspect-ratio: 1 / 1;
+    max-height: 240px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border-bottom: 1px solid #ececec;
+}
+
+.partenaire-carte-visuel img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 12px;
+}
+
+.partenaire-carte-badge {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: var(--accent, #136e91);
+    color: #fff;
+    font-weight: 700;
+    font-size: 13px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+}
+
+.partenaire-carte-corps {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 18px 20px 20px;
+}
+
+.partenaire-carte-domaine {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    color: var(--accent-dark, #0f5672);
+    margin: 0 0 6px;
+}
+
+.partenaire-carte-corps h2 {
+    font-size: 20px;
+    line-height: 1.3;
+    margin: 0 0 10px;
+}
+
+.partenaire-carte-corps h2 a {
+    color: #222;
+    text-decoration: none;
+}
+
+.partenaire-carte-corps h2 a:hover {
+    color: var(--accent-dark, #0f5672);
+    text-decoration: underline;
+}
+
+.partenaire-carte-resume {
+    font-size: 15px;
+    line-height: 1.55;
+    color: #444;
+    margin: 0 0 16px;
+    flex: 1;
+}
+
+.partenaire-carte-pied {
+    margin-top: auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+/* Visuel d'une fiche partenaire */
+
+.partenaire-visuel img {
+    width: 100%;
+    height: auto;
+}
+
+/* ===== Conteneur du site (remplace .container.container-md de Bootstrap 3) ===== */
+.gama-conteneur {
+  padding-right: 15px;
+  padding-left: 15px;
+  margin-right: auto;
+  margin-left: auto;
+  max-width: 1024px;
+}
+
+.gama-conteneur::before,
+.gama-conteneur::after {
+  display: table;
+  content: " ";
+}
+
+.gama-conteneur::after {
+  clear: both;
+}
+
+@media (min-width: 768px) {
+  .gama-conteneur {
+    width: 750px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .gama-conteneur {
+    width: 100%;
+  }
+}
+
+/* ===== Grille Bootstrap 5 (flex) : gouttières de 30 px et alignement en haut, comme avec la grille flottante de Bootstrap 3 ===== */
+.row {
+  --bs-gutter-x: 30px;
+  align-items: flex-start;
+}
+
+.row > [class*="col-"] {
+  position: relative;
+  min-height: 1px;
+}
+
+/* Petit écran : dans les accordéons, les colonnes empilées gardent le flux normal (fusion des marges, comme avec Bootstrap 3) */
+@media (max-width: 767px) {
+  .acc-corps .row {
+    display: block;
+  }
+}
+
+/* ===== En-tête : même bandeau orange que le pied de page, logo aligné sur celui du pied, menu à la suite ===== */
+:root {
+  --gama-orange: #ed9a4a;
+  --gama-blanc: #ffffff;
+  --gama-texte-bandeau: #005071; /* bleu des menus : texte des bandeaux orange (en-tête et pied de page) */
+}
+
+#gama-site-header {
+  background-color: var(--gama-orange);
+  color: var(--gama-texte-bandeau);
+  overflow: visible;
+}
+
+body:not(.accueil-page) #gama-site-header {
+  margin-bottom: 25px;
+}
+
+#gama-navbar-menu {
+  position: relative;
+  padding: 0;
+  background: none;
+  border: none;
+  border-radius: 0;
+}
+
+#gama-navbar-menu .gama-navbar-corps {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+
+@media (max-width: 767px) {
+  #gama-navbar-menu .gama-navbar-corps {
+    width: 100%;
+  }
+}
+
+#gama-navbar-menu .gama-navbar-corps::before,
+#gama-navbar-menu .gama-navbar-corps::after {
+  display: none;
+}
+
+/* Logo : bord gauche aligné sur celui du logo du pied de page et sur les pavés d'activités */
+.gama-entete-logo {
+  display: block;
+  position: relative;
+  z-index: 100000;
+  flex: 0 0 auto;
+  line-height: 0;
+}
+
+.gama-entete-logo img {
+  display: block;
+  /* Le réduire si on veut un enetête plus fin encore */
+  height: 44px;
+  width: auto;
+}
+
+@media (min-width: 768px) {
+  .gama-entete-logo {
+    margin-left: 4px;
+  }
+}
+
+/* Menu */
+#gama-navbar-menu .navbar-collapse {
+  flex-grow: 1;
+  padding: 0;
+}
+
+#gama-navbar-menu .navbar-nav {
+  padding-left: 0;
+  margin: 0;
+}
+
+#gama-navbar-menu .navbar-nav > li {
+  position: relative;
+  display: block;
+}
+
+#gama-navbar-menu .navbar-nav > li > a {
+  display: block;
+  position: relative;
+  padding: 2px 18px;
+  line-height: 20px;
+  font-size: 15px;
+  font-weight: bold;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  color: var(--gama-texte-bandeau);
+  transition: color 0.4s ease;
+}
+
+#gama-navbar-menu .navbar-nav a:hover,
+#gama-navbar-menu .navbar-nav a:focus {
+  text-decoration: none;
+}
+
+#gama-navbar-menu .navbar-nav > li > a:hover,
+#gama-navbar-menu .navbar-nav > li > a:focus,
+#gama-navbar-menu .navbar-nav > li.is-open > a {
+  color: var(--gama-texte-bandeau);
+  text-decoration: underline;
+}
+
+/* Sous-menus : boîte blanche sous l'élément (le lien reste bleu, surligné en orange) */
+#gama-navbar-menu .navbar-nav .dropdown-menu {
+  top: 100%;
+  left: 0;
+  min-width: 160px;
+  margin: 0;
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  background-color: #ffffff;
+  font-size: 14px;
+  line-height: 1.42857143;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.175);
+}
+
+#gama-navbar-menu .navbar-nav .dropdown-menu > li > a {
+  display: block;
+  padding: 3px 20px;
+  font-weight: 400;
+  line-height: 1.42857143;
+  white-space: nowrap;
+  color: #005071;
+}
+
+#gama-navbar-menu .navbar-nav .dropdown-menu > li > a:hover,
+#gama-navbar-menu .navbar-nav .dropdown-menu > li > a:focus {
+  background-color: var(--gama-orange);
+  color: var(--gama-texte-bandeau);
+}
+
+#gama-navbar-menu .navbar-nav > li.is-open > .dropdown-menu {
+  display: block;
+}
+
+/* Bouton « burger » (petit écran) */
+#gama-navbar-menu .navbar-toggler {
+  --bs-navbar-toggler-icon-bg: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%23005071' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+  position: relative;
+  z-index: 100000;
+  margin-left: auto;
+  padding: 4px 8px;
+  border: none;
+  box-shadow: none;
+}
+
+@media (min-width: 1024px) {
+  #gama-navbar-menu .navbar-toggler {
+    display: none;
+  }
+  #gama-navbar-menu .navbar-collapse {
+    margin-left: 24px;
+  }
+}
+
+/* Petit écran : menu plein écran orange, sous-menus affichés à la suite */
+@media (max-width: 1023px) {
+  #gama-navbar-menu {
+    z-index: 99999;
+  }
+  #gama-navbar-menu .navbar-collapse {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    margin: 0;
+    padding: 90px 15px 30px;
+    overflow-y: auto;
+    text-align: center;
+    background-color: var(--gama-orange);
+    z-index: 99998;
+  }
+  #gama-navbar-menu .navbar-nav > li > a {
+    padding: 8px 0;
+    font-size: 22px;
+  }
+  #gama-navbar-menu .navbar-nav .dropdown-menu {
+    display: block;
+    position: static;
+    float: none;
+    background: none;
+    box-shadow: none;
+  }
+  #gama-navbar-menu .navbar-nav .dropdown-menu > li > a {
+    padding: 6px 0;
+    font-size: 18px;
+    color: var(--gama-texte-bandeau);
+    white-space: normal;
+  }
+  #gama-navbar-menu .navbar-nav .dropdown-menu > li > a:hover,
+  #gama-navbar-menu .navbar-nav .dropdown-menu > li > a:focus {
+    background: none;
+    text-decoration: underline;
+  }
+}

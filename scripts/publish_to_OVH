@@ -1,0 +1,43 @@
+#!/bin/bash
+
+set -euo pipefail
+
+# Répertoire local du site
+SRC="$HOME/prj/gama-web"
+
+# Alias SSH défini dans ~/.ssh/config
+HOST="gama"
+
+# Répertoire distant (à adapter selon OVH)
+DEST="www"
+
+# Simulation uniquement si DRY_RUN=1
+DRY_RUN="${DRY_RUN:-0}"
+
+OPTIONS="--reverse --verbose \
+	--exclude-glob .git/ \
+	--exclude-glob .*.sw? \
+	--exclude-glob *.yml \
+	--exclude-glob *.bak \
+	--exclude-glob *.orig \
+	--exclude-glob .gitignore \
+	--exclude-glob Makefile \
+	--exclude-glob gama.conf \
+	--exclude-glob helloasso.json \
+	--exclude-glob logs/ \
+	--exclude-glob scripts/ \
+	"
+
+if [ "$DRY_RUN" = "1" ]; then
+    OPTIONS="$OPTIONS --dry-run"
+fi
+
+echo "Déploiement de $SRC vers $HOST:$DEST"
+
+lftp "sftp://$HOST" <<EOF
+set cmd:fail-exit yes
+mirror $OPTIONS "$SRC/" "$DEST/"
+bye
+EOF
+
+echo "Déploiement terminé."

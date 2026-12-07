@@ -1,0 +1,12 @@
+*.sw?
+*~
+logs/
+docs/
+__pycache__/
+# Generated
+partenaires/*.shtml
+activites/*.shtml
+gama/bons-plans.shtml
+gama/plan-du-site.shtml
+includes/activites.shtml
+sitemap.xml

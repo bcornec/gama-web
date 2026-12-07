@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fr" class="no-js">
+<head>
+    <meta name="description" content="Guide du Responsable d'Activité : étapes de création, convention, paramétrage, page web, Flash GAMA, paiements et facturation.">
+    <title>Guide du Responsable d'Activité - Association GAMA</title>
+    <link rel="canonical" href="https://www.assoc-gama.fr/gama/guide-responsable-activite.shtml">
+    <meta name="theme-color" content="#ffffff">
+<!--#include virtual="/includes/head.html" -->
+<!--#include virtual="/includes/style.html" -->
+</head>
+<body class="activite-page">
+
+<!--#include virtual="/includes/menu.html" -->
+
+<section id="gama-site-body">
+<div id="gama-site-container">
+<div id="gama-site-content">
+<article class="activite cat-gama">
+<div class="activite-bandeau"><img src="/images/RAFactures_2000x260.jpg" alt="" onerror="this.parentNode.className+=' no-img';this.parentNode.removeChild(this)"></div>
+<div class="gama-conteneur">
+<header class="activite-entete">
+<h1>Guide du Responsable d'Activité</h1>bureau GAMA :</strong> <a href="mailto:bureau_atassoc-gama.fr">bureau_atassoc-gama.fr</a></p>
+<p class="activite-accroche">Ce guide a pour vocation de vous expliquer comment créer votre activité étape par étape.</p>
+</header>
+<div class="activite-actions">
+<button type="button" id="acc-toggle-all" hidden>Tout déplier</button>
+</div>
+<div class="accordeon">
+<details id="etape-1" open>
+<summary>1 : Préparation des informations et présentation</summary>
+<div class="acc-corps">
+<p><strong>1 - Je réunis toutes les informations nécessaires</strong><br>Concernant l’activité : comment elle va fonctionner, avec qui, nombre de personnes, date et lieu, budget détaillé intégrant une quote part pour l'assocaition GAMA, les intervenants, qui sera le ou les responsable(s), etc.</p>
+<p><strong>2 - Je la présente en réunion de bureau GAMA :</strong> <a href="mailto:bureau_atassoc-gama.fr">bureau_atassoc-gama.fr</a></p>
+<p><strong>3 - Je fais voter l’activité avec :</strong></p>
+<ul>
+<li>Le montant du budget de l’activité</li>
+<li>Le nombre de personnes, si places limitées, et le processus de sélection si plus d’inscrits que de places</li>
+<li>La date limite d’inscription si besoin</li>
+</ul>
+<p><strong>4 - Je travaille avec l'équipe informatique de GAMA pour mettre à jour le site Web et HelloAsso</strong></p>
+</div>
+</details>
+<details id="etape-2">
+<summary>2 : Convention</summary>
+<div class="acc-corps">
+<p><strong>Prévoir un délai pour les étapes suivantes (5 à 8) avant que les adhérents puissent s’inscrire.</strong></p>
+<p><strong>5 - J’établis une convention si nécessaire :</strong></p>
+<ul>
+<li>Je demande un justificatif du statut quand c’est un intervenant</li>
+<li>Durée de l’intervention</li>
+<li>Je fais signer la convention par la <a href="mailto:presidence_at_assoc-gama.fr" target="_blank" rel="noopener noreferrer">Présidence GAMA</a> et l'intervenant.</li>
+<li>Je demande les attestations d’assurance que je fais suivre au <a href="mailto:administratif_atassoc-gama.fr" target="_blank" rel="noopener noreferrer">Pôle administratif</a> de l'association si convention</li>
+<li>Je demande la RGPD de l’organisme si nécessaire</li>
+</ul>
+<p>Pour toute information concernant la couverture de l'assurance de GAMA, contactez : <a href="mailto:administratif_atassoc-gama.fr" target="_blank" rel="noopener noreferrer">administratif_atassoc-gama.fr</a></p>
+</div>
+</details>
+<details id="etape-3">
+<summary>3 : Paramétrage - Page web - Bonnes nouvelles GAMA</summary>
+<div class="acc-corps">
+<h3>6 - Je demande le paramétrage de mon activité</h3>
+<p>Référent : <a href="mailto:bruno_at_assoc-gama.fr">Bruno Cornec</a>, en copie <a href="mailto:yannick_at_assoc-gama.fr">Yannick Radenac</a>.</p>
+<ul>
+<li>Fichier de paramétrage à remplir (envoyé au RA par le bureau de GAMA en début d’exercice)</li>
+<li>Je joins les autres infos du fichier YAML de paramétrage et les documents éventuels concernant l'activité à mettre à disposition</li>
+<p><img src="/images/Guide_RA_1.jpg" alt="Illustration Guide du Responsable d'Activité" style="max-width: 280px; width: 100%; height: auto;"></p>
+<p>Afin que la page web de l'activité soit la plus complète possible, fournissez notamment :</p>
+<ul>
+<li>Le nom de l'activité</li>
+<li>Une phrase ou titre d'accroche</li>
+<li>Le descriptif de l'activité</li>
+<li>Les tarifs</li>
+<li>Les infos pratiques (horaires, lieu...)</li>
+<li>Les contacts</li>
+<li>Liens, Photos, vidéo...</li>
+</ul>
+
+<li>Mail envoyé au RA lorsque le paramétrage et la page Web sont terminés</li>
+</ul>
+<div class="boutons">
+<a class="boutonContenu" href="/images/Fiche-Parametrage-2024-2025.xlsx" target="_blank" rel="noopener noreferrer">Formulaire paramétrage RA GAMA</a>
+</div>
+
+<h3>7 - Je communique autour de mon activité</h3>
+<p>Au delà du cercle habituel des pratiquants, le RA enverra régulièrement une information au <a href="mailto:bureau_atassoc-gama.fr">bureau GAMA :</a></p> pour inciter les autres adhérents à découvrir l'activité et/ou en partager les nouveautés. En particulier, il pourr afournir :
+<ul>
+<li>Un Titre de nouvelle</li>
+<li>Un descriptif</li>
+<li>Les tarifs adhérents</li>
+<li>Une date de fin d’inscription</li>
+<li>Tout autre information pertinente pour la nouvelle à transmettre</li>
+</ul>
+<p><strong>Important :</strong> l'activité sera officiellement ouverte uniquement lorsque le paramétrage et la page web auront été créés.</p>
+<p><img src="/images/Model_article_Flash.png" alt="Modèle d'article Flash GAMA" style="width: 100%; height: auto;"></p>
+</div>
+</details>
+<details id="etape-4">
+<summary>4 : Paiement et planning des virements fournisseurs</summary>
+<div class="acc-corps">
+<h3>8 - Je verse un acompte (si besoin)</h3>
+<ul>
+<li>Je demande une facture d’acompte au fournisseur</li>
+<li>Je réunis un RIB avec adresse postale, e-mail et N° de SIRET du fournisseur</li>
+<li>Je l’adresse à <a href="mailto:tresorerie_at_assoc-gama.fr">la trésorerie GAMA</a> avec le formulaire de <a href="/docs/demande-reglement.xls" target="_blank" rel="noopener noreferrer">demande de règlement de GAMA</a> (raison de la dépense, date de la demande, montant)</li>
+</ul>
+
+<h3>9 - Je demande le règlement de la facture (solde ou global)</h3>
+<ul>
+<li>Je demande une facture de règlement (déduction de l’acompte fait si acompte)</li>
+<li>Je réunis un RIB, adresse postale, e-mail et N° de SIRET du fournisseur</li>
+<li>Je l’adresse à <a href="mailto:tresorerie_at_assoc-gama.fr">la trésorerie GAMA</a> avec le formulaire de demande de règlement.</li>
+</ul>
+<p>Le paiement intervient après la réalisation de l’activité. </p>
+
+<h3>Libellé de facturation</h3>
+<p>Les factures doivent être impérativement libellées au nom de : <strong>GAMA, 14 Rue de Belledonne, 38320 EYBENS</strong> (voir <a href="/docs/normes_factures_CSEHPECCF.pdf" target="_blank" rel="noopener noreferrer">les normes sur les factures</a>).</p>
+<div class="boutons">
+<a class="boutonContenu" href="/docs/Demande_de_reglement_InterCE_EX2122.xls" target="_blank" rel="noopener noreferrer">Télécharger la demande de règlement</a>
+</div>
+</div>
+</details>
+<p class="activite-retour"><a class="boutonContenu back" href="/index.shtml">&lt; Retour</a></p>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!--#include virtual="/includes/footer.html" -->
+</body>
+</html>

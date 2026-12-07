@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr" class="no-js">
+<head>
+    <meta name="description" content="Notre association regroupe 25 activités variées autour de la Culture, des Loisirs et du Sport. Elle est ouverte à tous.">
+    <title>Présentation de GAMA - Association GAMA</title>
+    <link rel="canonical" href="https://www.assoc-gama.fr/gama/presentation.shtml">
+    <meta name="theme-color" content="#ffffff">
+<!--#include virtual="/includes/head.html" -->
+<!--#include virtual="/includes/style.html" -->
+</head>
+<body class="activite-page">
+
+<!--#include virtual="/includes/menu.html" -->
+
+<section id="gama-site-body">
+<div id="gama-site-container">
+<div id="gama-site-content">
+<article class="activite cat-gama">
+<div class="activite-bandeau"><img src="/images/bandeau-tous-les-avantages.jpg" alt="" onerror="this.parentNode.className+=' no-img';this.parentNode.removeChild(this)"></div>
+<div class="gama-conteneur">
+<header class="activite-entete">
+<h1>Présentation de GAMA</h1>
+<p class="activite-accroche">Association inter-entreprises ouverte à tous autour de la culture, des loisirs et du sport sur le bassin grenoblois.</p>
+</header>
+<div class="activite-actions">
+<button type="button" id="acc-toggle-all" hidden>Tout déplier</button>
+</div>
+<div class="accordeon">
+<details id="plaquette" open>
+<summary>Plaquette de présentation</summary>
+<div class="acc-corps">
+<p><img src="/images/Plaquette_page_1_25_26.png" alt="Plaquette GAMA - Page 1 (2025-2026)" style="width: 100%; height: auto;"></p>
+<p><img src="/images/Plaquette_page_2_25_26.png" alt="Plaquette GAMA - Page 2 (2025-2026)" style="width: 100%; height: auto;"></p>
+<div class="boutons">
+<a class="boutonContenu" href="/images/Plaquette_V2_2025_2026.pdf" target="_blank" rel="noopener noreferrer">Télécharger la plaquette</a>
+</div>
+</div>
+</details>
+<details id="contact">
+<summary>Contact &amp; renseignements</summary>
+<div class="acc-corps">
+<p>Besoin d'un renseignement sur l'association GAMA ?</p>
+<div class="boutons">
+<a class="boutonContenu" href="mailto:contact_at_assoc-gama.fr?subject=Pr%C3%A9sentation%20GAMA%20-%20Renseignements">Contactez-nous par e-mail</a>
+</div>
+</div>
+</details>
+</div>
+<p class="activite-retour"><a class="boutonContenu back" href="/index.shtml">&lt; Retour</a></p>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!--#include virtual="/includes/footer.html" -->
+</body>
+</html>

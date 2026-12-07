@@ -1,0 +1,46 @@
+# Fichier YAML généré en mode Markdown depuis visites-de-musees.html
+titre: "Visites de Musées"
+categorie: culture
+libelle: Visites de Musées
+ordre: 50
+accroche: "Profitez d'un temps de qualité à la rencontre d'œuvres d'art dans un musée"
+bandeau: /images/VisitesMusees_2000x260.jpg
+email_contact: bruno_at_musique-ancienne.org
+adhesion_enfants_gratuite: true
+
+helloasso:
+  adhesion_url: https://www.helloasso.com/associations/ashpg-interce/adhesions/adhesion-2026-2027-1
+  activite_url: https://www.helloasso.com/associations/ashpg-interce/evenements/musee-visite-de-la-retrospective-arcabas-musee-hebert-16-01-2027-14h30
+
+descriptif: |
+  Visite guidée de l’exposition : Rétrospective Arcabas le 16/01/2027
+  Présentée par Caroline Roussel
+  À l’occasion du centenaire de la naissance de Jean-Marie Pirot, dit Arcabas (1926-2018), le musée Hébert lui consacre une rétrospective inédite et invite à poser un regard nouveau sur l’univers de l’artiste, au-delà de l’art sacré pour lequel il est reconnu.
+
+tarifs: |
+  <p class="info-enfants"><strong>Enfants d'adhérents : adhésion gratuite.</strong> Sur cette activité, l'adhésion à GAMA des enfants d'adhérents est gratuite. <a href="mailto:contact_at_assoc-gama.fr?subject=Code%20adh%C3%A9sion%20enfant%20d%27adh%C3%A9rent%20-%20Visites%20de%20Mus%C3%A9es">Contactez GAMA</a> pour obtenir le code qui permet de bénéficier de cette réduction. Les enfants doivent néanmoins être adhérents : l'adhésion les couvre en matière d'assurance et sur le plan administratif.</p>
+
+  Inscription **1er inscrit /1er servi**
+
+  | Visite | Tarif |
+  | --- | --- |
+  | **Samedi 16 janvier - de 14h30 à 16** | 13 € |
+
+  Public : Tous les adhérents à jour de cotisation ou inscrits à GAMA.
+
+infos-pratiques: |
+  ATTENTION : pour bénéficier des Visites de Musées, vous devez être adhérent à GAMA.
+
+  L’adhésion à GAMA est individuelle.
+
+  Pour chaque participant, l’adhésion à GAMA est obligatoire pour l’accès à la billetterie.
+
+  **[Musée Hébert](https://musees.isere.fr/musee/musee-hebert)**
+
+  [Chemin Hébert 38700 La Tronche](https://www.openstreetmap.org/way/150134291)
+  
+
+contact: |
+  Une question sur **Visites de Musées** ? Écrivez-nous.
+
+  <p><a class="boutonContenu" href="mailto:contact_at_assoc-gama.fr?subject=Visites%20de%20Mus%C3%A9es%20-%20demande%20d%27information">Contacter GAMA par e-mail</a></p>

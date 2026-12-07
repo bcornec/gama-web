@@ -1,0 +1,47 @@
+title: Guitare
+accroche: VIVEZ LA GUITARE à PLUSIEURS !
+categorie: culture
+libelle: Guitare
+ordre: 20
+bandeau: /images/Guitare_2000x260.jpg
+sections:
+  descriptif: |
+    Nous vous proposons **des cours de guitare en groupe de 3 à 4 personnes,** par niveau, de **débutant à expert**
+
+    Ces cours sont dispensés par un **professeur indépendant : Jean Patrick Carratier**
+
+    Le but est d'encourager les cours collectifs mais les cours individuels sont possibles suivant les demandes
+
+    La salle de guitare peut être mise à disposition des adhérents souhaitant s'entrainer en groupe en dehors des cours
+
+    Nous organisons aussi **2 ou 3 concerts par an** dans le cadre des animations de l’association.
+  tarifs: |
+    Pour adhérer à cette activité : Être adhérent à GAMA.
+
+    | Activité guitare | Tarif (hors subventions partenaires) |
+    | :--- | :--- |
+    | **Inscription Annuelle** | 485 € |
+  infos_pratiques: |
+    Amenez votre guitare, électrique ou sèche
+
+    **Prêt de guitare** pour les élèves désirant commencer cette activité. Les instruments sont attribués en fonction des disponibilités et en priorité aux débutants
+
+    **Amplis disponibles** dans la salle guitare
+
+    Les cours ont lieu **1 h/semaine en groupes ou ½ h/semaine en individuel, entre 12h et 14h dans les locaux de l’association**
+
+    Mesures sanitaires : être détenteur d'un pass sanitaire et le port du masque est recommandé.
+  contact: |
+    Une question sur **Guitare** ? Écrivez-nous.
+
+    [Contacter GAMA par e-mail](mailto:contact_at_assoc-gama.fr?subject=Guitare%20-%20demande%20d%27information)
+inscription:
+  adhesion_helloasso: https://www.helloasso.com/associations/ashpg-interce/adhesions/adhesion-2026-2027-1
+  activite_helloasso:
+    titre: Guitare 2026-2027
+    label: Adhérer à l'activité sur HelloAsso
+    url: https://www.helloasso.com/associations/ashpg-interce/adhesions/guitare-2026-2027
+  autres:
+    - label: Contacter le responsable de l'activité
+      url: mailto:olivier.fauvet_at_dxc.com
+retour: culture.html

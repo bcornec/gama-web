@@ -1,0 +1,35 @@
+/* Polices hébergées sur le site (aucune requête vers Google Fonts).
+   Lato et Mulish : SIL Open Font License 1.1 (voir fonts/LICENCE-*-OFL.txt).
+   Fichiers produits par scripts/installer_polices.py : alphabet latin + latin étendu A. */
+
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/lato-400.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/fonts/lato-700.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url('/fonts/lato-900.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Mulish';
+  font-style: normal;
+  font-weight: 200 1000;
+  font-display: swap;
+  src: url('/fonts/mulish-variable.woff2') format('woff2');
+}

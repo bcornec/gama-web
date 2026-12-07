@@ -1,0 +1,15 @@
+title: Bien-être
+description: "Bien-être : les activités proposées par l'association GAMA."
+categorie: loisirs-indoor
+libelle: Bien-Etre
+ordre: 40
+type: sous-categorie
+brouillon: true
+cartes:
+  - titre: Harmonisation énergétique
+    accroche: une force curative naturelle
+    url: harmonisation-energetique.html
+  - titre: Massage
+    accroche: PROFITEZ D'UNE PAUSE MASSAGE SUR VOTRE LIEU DE TRAVAIL
+    url: massage.html
+retour: loisirs-indoor.html

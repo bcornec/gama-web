@@ -1,0 +1,80 @@
+# Fichier YAML généré en mode Markdown depuis montagne-ski-rando.html
+titre: "Montagne ski rando"
+categorie: sports-nature
+libelle: Montagne ski rando
+ordre: 20
+accroche: "ATTEIGNEZ LES SOMMETS"
+bandeau: /images/bandeau_sorties_montagne_2500x260.jpg
+email_contact: contact_at_assoc-gama.fr
+adhesion_enfants_gratuite: false
+
+helloasso:
+  adhesion_url: https://www.helloasso.com/associations/ashpg-interce/adhesions/adhesion-2026-2027-1
+  activite_url: https://www.helloasso.com/associations/ashpg-interce
+  evenements:
+    - titre: "Raid hivernal"
+      url: "https://www.helloasso.com/associations/ashpg-interce/evenements/montagne-raid-hivernal"
+    - titre: "Raid de printemps"
+      url: "https://www.helloasso.com/associations/ashpg-interce/evenements/montagne-raid-de-printemps"
+    - titre: "Cycle 1000 A"
+      url: "https://www.helloasso.com/associations/ashpg-interce/evenements/montagne-cycle-1000a"
+    - titre: "Cycle 1000 B"
+      url: "https://www.helloasso.com/associations/ashpg-interce/evenements/montagne-cycle-1000b"
+    - titre: "Cycle 1200 A"
+      url: "https://www.helloasso.com/associations/ashpg-interce/evenements/montagne-cycle-1200a"
+    - titre: "Cycle 1200 B"
+      url: "https://www.helloasso.com/associations/ashpg-interce/evenements/montagne-cycle-1200b"
+    - titre: "Cycle 1400"
+      url: "https://www.helloasso.com/associations/ashpg-interce/evenements/montagne-cycle-1400"
+    - titre: "Formation DVA"
+      url: "https://www.helloasso.com/associations/ashpg-interce/evenements/montagne-formation-dva"
+    - titre: "Formation nivologie"
+      url: "https://www.helloasso.com/associations/ashpg-interce/evenements/montagne-formation-nivologie"
+  bouton_autre_label: "Je contacte le RA"
+  bouton_autre_url: "mailto:michael.trehoust_at_hpe.com"
+
+descriptif: |
+  L’objectif de la section est de promouvoir la montagne en hiver dans un cadre convivial et en toute sécurité.
+
+  Les novices y trouveront un encadrement pour leurs premiers pas, les plus expérimentés des outils pour progresser et se faire plaisir. La section organise des sorties encadrées (par des professionnels ou des bénévoles formés) de ski de randonnée.
+
+  **L'ensemble des activités de la section, encadrées par des professionnels, sont :**
+
+  -Ski de randonnée Journée - weekend - raid
+
+  -Formation sécurité en ski de randonnée
+
+  Inscriptions aux différentes sorties dès le 3 décembre 2026 via [HelloAsso]("https://www.helloasso.com/associations/ashpg-interce).
+
+  Le calendrier des activités est disponible sur le blog de la section Montagne :
+
+  [Blog Section Montagne](http://montagnehp.free.fr/blog/)
+
+tarifs: |
+  Adhésion à GAMA nécessaire ([adhérer en ligne](https://www.helloasso.com/associations/ashpg-interce/adhesions/adhesion-2026-2027-1)).
+
+  **Tarification des sorties Ski de Rando et Raid**
+
+  | **Type de sortie** | **Nombre de participants** | **Tarif** |
+  | --- | --- | --- |
+  | **Cool 1000** | **7** | **60 € la journée** |
+  | **Evasion 1200** | **7** | **60 € la journée** |
+  | **Evasion 1400** | **7** | **60 € la journée** |
+  | **Raid Printemps** | **6** | **420 € le séjour** |
+  | **Raid Hivernal** | **6** | **504 € le séjour** |
+  | **Formation DVA** | **16** | **10 € la journée** |
+  | **Formation sécurité** | **6 à 8** | **70 € la journée** |
+
+infos-pratiques: |
+  La préparation de la sortie se fait directement en contact avec le responsable de la sortie par mail ou téléphone, il peut vous proposer une visio conférence pour la préparation de la sortie.
+
+  Le prêt de matériel de sécurité (DVA, Pelle, sonde) sera seulement occasionnel pour 1 sortie, il vous sera remis en début de sortie et rendu en fin de sortie.
+
+  **Pour tous renseignements** contacter le responsable de l'activité : [michael.trehoust_at_hpe.com](mailto:michael.trehoust_at_hpe.com)
+
+  **Pour toutes inscriptions** contacter le responsable de la sortie mentionnée dans le programme.
+
+contact: |
+  Une question sur **Montagne ski rando** ? Écrivez-nous.
+
+  <p><a class="boutonContenu" href="mailto:contact_at_assoc-gama.fr?subject=Montagne%20ski%20rando%20-%20demande%20d%27information">Contacter GAMA par e-mail</a></p>

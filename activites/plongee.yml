@@ -1,0 +1,43 @@
+# Fichier YAML généré en mode Markdown depuis plongee.html
+titre: "Plongée"
+categorie: sports-nature
+libelle: Plongée
+ordre: 30
+accroche: "entre amis ou en famille dans un cadre accueillant et convivial"
+bandeau: /images/Plongee_2000x260.jpg
+email_contact: contact_at_assoc-gama.fr
+adhesion_enfants_gratuite: false
+
+helloasso:
+  adhesion_url: https://www.helloasso.com/associations/ashpg-interce/adhesions/adhesion-2026-2027-1
+  activite_url: https://www.helloasso.com/associations/ashpg-interce
+  evenements:
+    - titre: "Plongée Inscription 2026-2027 (à partir de 35 € · du 01/09/2026 au 31/08/2027)"
+      url: "https://www.helloasso.com/associations/ashpg-interce"
+    - titre: "Sortie fosse Meyzieu - 6 décembre 2026"
+      url: "https://www.helloasso.com/associations/ashpg-interce/evenements/plongee-sortie-fosse-meyzieu-6-decembre-2026-2"
+
+descriptif: |
+  Le club "GAMA SubAquatic Section" a pour but la pratique et la promotion de la plongée sous-marine dans un esprit de loisir et de sécurité.
+
+  C'est apprendre, découvrir, devenir enseignant, ou simplement prendre plaisir à plonger... GAMA SAS est fait pour vous ! En plongeant avec le club GAMA SAS, vous plongez avec des bénévoles passionnés et qualifiés soucieux de vous faire découvrir ou progresser dans les meilleures conditions :
+
+  - Formation en [piscine](https://www.hpgsas.net/index.php?page=la-piscine-2) tout au long de l'année pour développer les automatismes et la précision des gestes
+  - Entrainements de nage pour développer sa condition physique
+  - Des plongées en fosse pour accéder à la profondeur dans des conditions optimales
+  - Des sorties en mer pour valider les formations
+  - Un souci permanent de sécurité, des encadrants disponibles et vigilants
+  - Des plongées magnifiques au quatre coins du monde !
+  - Et surtout, une ambiance familialle et décontractée !
+
+  **Pour participer à la Plongée, il suffit d'être adhérent à GAMA** ([adhérer en ligne](https://www.helloasso.com/associations/ashpg-interce/adhesions/adhesion-2026-2027-1)). Les inscriptions à l'activité (saison 2026-2027, sorties…) se font sur HelloAsso : voir « S'inscrire » ci-dessous.
+
+  [Présentation du club](https://www.hpgsas.net/index.php?page=lassociation)
+
+tarifs: |
+  Les tarifs de la saison 2026-2027 sont indiqués sur les formulaires d'inscription HelloAsso (à partir de 35 €, du 01/09/2026 au 31/08/2027).
+
+contact: |
+  Une question sur **Plongée** ? Écrivez-nous.
+
+  <p><a class="boutonContenu" href="mailto:contact_at_assoc-gama.fr?subject=Plong%C3%A9e%20-%20demande%20d%27information">Contacter GAMA par e-mail</a></p>

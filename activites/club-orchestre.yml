@@ -1,0 +1,48 @@
+title: Club Orchestre
+accroche: TOUS ENSEMBLE POUR LA MUSIQUE, VENEZ SWINGER !
+categorie: culture
+libelle: Club Orchestre
+ordre: 10
+bandeau: /images/Orchestre_2000x260.jpg
+sections:
+  descriptif: |
+    Pour une pratique musicale seul(e) ou en groupe !
+
+    A votre disposition deux salles de répétition toutes équipées : des instruments (batterie, synthétiseur), une sonorisation (amplis individuels, table de mixage, micros, baffles...), et des moyens d’enregistrement.
+
+    Des sessions d’initiation à l'utilisation de ce matériel pourront être organisées ainsi qu'aux techniques d'enregistrement et de sonorisation.
+
+    Votre groupe dispose aussi de la possibilité d'emprunter du matériel pour vos concerts (à but non lucratifs) sous votre responsabilité (détérioration, perte ou vol) - durée maximale 24h
+
+    Le Club Orchestre participe également à des animations par le biais de la commission Culture de GAMA.
+  tarifs: |
+    Adhésion à GAMA nécessaire ([adhérer en ligne](https://www.helloasso.com/associations/ashpg-interce/adhesions/adhesion-2026-2027-1)).
+
+    | | |
+    | :--- | :--- |
+    | **Adhésion annuelle (hors subventions partenaires)** | 40 € |
+  infos_pratiques: |
+    **Lieu : Locaux de l’association - Salle de musique**
+
+    **Créneau hebdomadaire de répétition** pour les groupes constitués
+
+    Réservation par mail auprès du responsable d'activité
+
+    Attribution des créneaux pour l'année lors d'une session pléniére
+
+    **Les demandes exceptionnelles groupe sur plage journée** (répétition exceptionnelle avant un concert, enregistrement …) ont priorité sur les musiciens individuels ce jour-là
+
+    Les musiciens individuels peuvent disposer de la salle en dehors des créneaux de midi et du soir.
+  contact: |
+    Une question sur **Club Orchestre** ? Écrivez-nous.
+
+    [Contacter GAMA par e-mail](mailto:contact_at_assoc-gama.fr?subject=Club%20Orchestre%20-%20demande%20d%27information)
+inscription:
+  adhesion_helloasso: https://www.helloasso.com/associations/ashpg-interce/adhesions/adhesion-2026-2027-1
+  activite_helloasso:
+    label: Voir les inscriptions sur HelloAsso
+    url: https://www.helloasso.com/associations/ashpg-interce
+  fallback:
+    label: S'inscrire à l'activité (ou par e-mail)
+    url: mailto:contact_at_assoc-gama.fr?subject=Inscription%20-%20Club%20Orchestre
+retour: culture.html
