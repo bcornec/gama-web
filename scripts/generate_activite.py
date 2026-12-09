@@ -41,7 +41,7 @@ RACINE = generate_menu_activites.racine_par_defaut()
 CATEGORIES = {}
 
 # Adresse de contact par défaut (clé « email_contact » d'un .yml pour la remplacer)
-EMAIL_CONTACT_DEFAUT = "contact@assoc-gama.fr"
+EMAIL_CONTACT_DEFAUT = "contact_at_assoc-gama.fr"
 
 # Fichiers .yml de configuration du dossier activites/ : ce ne sont pas des activités (aucune page à générer)
 FICHIERS_CONFIG = {"categories.yml"}

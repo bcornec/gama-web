@@ -1,0 +1,8 @@
+#!/bin/sh
+# Refuse un commit contenant une adresse e-mail en « @ » (ou une page non masquée).
+# Activation (une fois par clone) :  git config core.hooksPath .githooks
+racine=$(git rev-parse --show-toplevel) || exit 1
+python3 "$racine/scripts/normaliser_courriels.py" --verifier || {
+    echo "Commit refusé. Corrigez avec : python3 scripts/normaliser_courriels.py" >&2
+    exit 1
+}

@@ -41,7 +41,7 @@
 <div class="acc-corps">
 <p>Besoin d'un renseignement sur l'association GAMA ?</p>
 <div class="boutons">
-<a class="boutonContenu" href="mailto:contact_at_assoc-gama.fr?subject=Pr%C3%A9sentation%20GAMA%20-%20Renseignements">Contactez-nous par e-mail</a>
+<a class="boutonContenu" href="#" data-mel-u="contact" data-mel-d="assoc-gama.fr" data-mel-s="Présentation GAMA - Renseignements">Contactez-nous par e-mail</a><noscript> (contact [arobase] assoc-gama.fr)</noscript>
 </div>
 </div>
 </details>

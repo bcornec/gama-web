@@ -84,7 +84,7 @@
 <div class="helloasso-cta">
 <p><strong>Une question, une demande ?</strong></p>
 <p>Contactez GAMA par courrier électronique.</p>
-<p><a class="boutonContenu" href="mailto:contact_at_assoc-gama.fr?subject=Convention%20de%20partenariat">Contacter GAMA par e-mail</a></p>
+<p><a class="boutonContenu" href="#" data-mel-u="contact" data-mel-d="assoc-gama.fr" data-mel-s="Convention de partenariat">Contacter GAMA par e-mail</a><noscript> (contact [arobase] assoc-gama.fr)</noscript></p>
 </div>
 </div>
 </details>

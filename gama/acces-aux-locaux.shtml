@@ -38,7 +38,7 @@
 <div class="acc-corps">
 <p>Besoin d'un renseignement pour venir sur site ?</p>
 <div class="boutons">
-<a class="boutonContenu" href="mailto:contact_at_assoc-gama.fr?subject=Acc%C3%A8s%20aux%20locaux%20-%20Renseignements">Contactez-nous par e-mail</a>
+<a class="boutonContenu" href="#" data-mel-u="contact" data-mel-d="assoc-gama.fr" data-mel-s="Accès aux locaux - Renseignements">Contactez-nous par e-mail</a><noscript> (contact [arobase] assoc-gama.fr)</noscript>
 </div>
 </div>
 </details>

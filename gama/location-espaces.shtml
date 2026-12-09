@@ -82,7 +82,7 @@
 <div class="acc-corps">
 <p>Si vous souhaitez louer une salle, il vous suffit d'adresser un e-mail détaillé de votre projet au service qui gère la location de salles.</p>
 <div class="boutons">
-<a class="boutonContenu" href="mailto:contact_at_assoc-gama.fr?subject=Location%20d%27espaces">Contacter GAMA par e-mail</a>
+<a class="boutonContenu" href="#" data-mel-u="contact" data-mel-d="assoc-gama.fr" data-mel-s="Location d&#x27;espaces">Contacter GAMA par e-mail</a><noscript> (contact [arobase] assoc-gama.fr)</noscript>
 </div>
 </div>
 </details>

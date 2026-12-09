@@ -48,7 +48,7 @@ def org_url(ha):
     return (ha or {}).get("url_organisation") or DEFAULT_ORG_URL
 
 
-CONTACT_MAIL = "contact@assoc-gama.fr"
+CONTACT_MAIL = "contact_at_assoc-gama.fr"
 
 
 def contact_mail(ha):

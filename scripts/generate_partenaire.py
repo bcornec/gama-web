@@ -38,7 +38,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import courriel  # adresses e-mail masquées contre le spam (data-mel-*, voir scripts/courriel.py)
 
 # Adresse de contact par défaut (clé « email_contact » d'un .yml pour la remplacer)
-EMAIL_CONTACT_DEFAUT = "contact@assoc-gama.fr"
+EMAIL_CONTACT_DEFAUT = "contact_at_assoc-gama.fr"
 
 
 PARTNER_HTML_TEMPLATE = """<!DOCTYPE html>

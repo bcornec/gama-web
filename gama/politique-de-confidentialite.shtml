@@ -104,7 +104,7 @@
 <div class="acc-corps">
 <p>Vous pouvez, conformément à la réglementation applicable, exercer vos droits d’accès, de rectification, de suppression, d’opposition, de portabilité et de limitation quant aux données vous concernant, comme suit :</p>
 <ul>
-<li>Auprès de l'association GAMA : en envoyant votre demande à l’adresse e-mail <a href="mailto:contact_at_assoc-gama.fr">contact_at_assoc-gama.fr</a>.</li>
+<li>Auprès de l'association GAMA : en envoyant votre demande à l’adresse e-mail <a href="#" data-mel-u="contact" data-mel-d="assoc-gama.fr"></a><noscript> (contact [arobase] assoc-gama.fr)</noscript>.</li>
 </ul>
 <p>Bien que la responsabilité sur la durée de conservation des données et donc de la purge de celles-ci incombe à GAMA, l’utilisateur peut demander par e-mail ou courrier la suppression définitive de ses données personnelles à GAMA si la suppression ne va pas à l’encontre des obligations légales et sociales de GAMA.</p>
 </div>
@@ -113,14 +113,14 @@
 <details id="actualisation">
 <summary>7. Actualisation des données transmises</summary>
 <div class="acc-corps">
-<p>Il est important que les informations que vous nous transmettez soient exactes et à jour et que vous nous informiez sans délai de tout changement significatif vous concernant, via l'interface de GAMA dans la rubrique compte ou par la boîte contact de l’association : <a href="mailto:contact_at_assoc-gama.fr">contact_at_assoc-gama.fr</a>.</p>
+<p>Il est important que les informations que vous nous transmettez soient exactes et à jour et que vous nous informiez sans délai de tout changement significatif vous concernant, via l'interface de GAMA dans la rubrique compte ou par la boîte contact de l’association : <a href="#" data-mel-u="contact" data-mel-d="assoc-gama.fr"></a><noscript> (contact [arobase] assoc-gama.fr)</noscript>.</p>
 </div>
 </details>
 
 <details id="en-savoir-plus">
 <summary>8. En savoir plus</summary>
 <div class="acc-corps">
-<p>Pour en savoir plus sur notre politique de protection des données personnelles, vous pouvez contacter le responsable des traitements à l’adresse suivante : <a href="mailto:contact_at_assoc-gama.fr">contact_at_assoc-gama.fr</a>.</p>
+<p>Pour en savoir plus sur notre politique de protection des données personnelles, vous pouvez contacter le responsable des traitements à l’adresse suivante : <a href="#" data-mel-u="contact" data-mel-d="assoc-gama.fr"></a><noscript> (contact [arobase] assoc-gama.fr)</noscript>.</p>
 </div>
 </details>
 
