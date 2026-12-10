@@ -1,0 +1,4 @@
+RewriteEngine On
+RewriteCond %{HTTPS} !=on [OR]
+RewriteCond %{HTTP_HOST} !^www\.assoc-gama\.fr$ [NC]
+RewriteRule ^(.*)$ https://www.assoc-gama.fr/$1 [R=301,L]
