@@ -6,7 +6,7 @@ set -euo pipefail
 SRC="$HOME/prj/gama-web"
 
 # Alias SSH défini dans ~/.ssh/config
-HOST="gama"
+HOST="gama-web"
 
 # Répertoire distant (à adapter selon OVH)
 DEST="www"
