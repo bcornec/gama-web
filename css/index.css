@@ -1,35 +1,35 @@
 /* ===== Règles utilisées uniquement par la page d'accueil ===== */
-#pave {
+.pave {
   padding: 0px 19px;
 }
 
-#pave div.pave-contenu a {
+.pave div.pave-contenu a {
   display: inline-block;
   width: 100%;
   height: 395px;
 }
 
-#pave.cyan span.content-title {
+.pave.cyan span.content-title {
   background-color: #2eb6ab !important;
 }
 
-#pave.vertClair span.content-title {
+.pave.vertClair span.content-title {
   background-color: #c2cc50 !important;
 }
 
-#pave.orange span.content-title {
+.pave.orange span.content-title {
   background-color: #ed9b4a !important;
 }
 
-#pave.jaune span.content-title {
+.pave.jaune span.content-title {
   background-color: #f5d248 !important;
 }
 
-#pave.vertpomme span.content-title {
+.pave.vertpomme span.content-title {
   background-color: #6ecb7b !important;
 }
 
-#pave.bleucyan span.content-title {
+.pave.bleucyan span.content-title {
   background-color: #2aafc3 !important;
 }
 
@@ -71,19 +71,19 @@
 }
 
 @media screen and (max-width: 1023px) {
-  #pave {
+  .pave {
             margin-bottom: 20px;
           }
-  #pave div.pave-contenu a {
+  .pave div.pave-contenu a {
             height: 354px;
           }
 }
 
 @media screen and (max-width: 768px) {
-  #pave div.pave-contenu {
+  .pave div.pave-contenu {
             text-align: center;
           }
-  #pave div.pave-contenu a {
+  .pave div.pave-contenu a {
             max-width: 300px;
             position: relative;
             margin: auto;
@@ -185,12 +185,12 @@
 .pave-contenu div.pave-corps span.content-title span.content-link a.pave-lien {
   height: auto !important;
   display: inline-block;
-  border: 1px solid#fff;
+  border: 1px solid #ffffff;
   border-radius: 60px;
   padding: 5px 30px;
   width: auto;
   margin-bottom: 5px;
-  color: #fff;
+  color: #ffffff;
 }
 
 .pave-contenu div.pave-corps span.content-title span.content-link a.pave-lien:hover {
@@ -251,12 +251,13 @@
   display: inline-block;
 }
 
-#pave div.pave-contenu div.pave-corps span.content-title span.title a,
+.pave div.pave-contenu div.pave-corps span.content-title span.title a,
 .pave-contenu div.pave-corps span.content-title span.title a {
   width: auto !important;
   height: auto !important;
   display: inline !important;
   position: static !important;
+  /* color: #1b1b1b !important; */ /* contraste >= 4,5:1 sur tous les pavés colorés */
   color: #ffffff !important;
 }
 
@@ -322,7 +323,7 @@
   position: relative;
   width: 491px;
   margin-left: 130px;
-  background-color: rgba(5, 36, 83, 0.24);
+  background-color: rgba(0, 20, 40, 0.68);
   height: 100%;
 }
 
@@ -478,7 +479,7 @@
   position: relative;
   width: 491px;
   margin-left: 130px;
-  background-color: rgba(5, 36, 83, 0.24);
+  background-color: rgba(0, 20, 40, 0.68);
   height: 100%;
 }
 

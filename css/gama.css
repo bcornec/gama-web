@@ -485,9 +485,9 @@ h5 {
    Couleur d'accent = couleur de la bulle de l'accueil (variable --accent).
    ========================================================================== */
 
-.activite { --accent:#ed9b4a; --accent-dark:#b5651b; --ink:#2b2b2b; margin-bottom:40px; }
+.activite { --accent:#ed9b4a; --accent-dark:#a65d19; --ink:#2b2b2b; margin-bottom:40px; }
 
-.activite.cat-culture { --accent:#c2cc50; --accent-dark:#6f7a14; }
+.activite.cat-culture { --accent:#c2cc50; --accent-dark:#6a7513; }
 
 .activite.cat-loisirs-indoor { --accent:#f5d248; --accent-dark:#8a6d00; }
 
@@ -495,9 +495,9 @@ h5 {
 
 .activite.cat-sports-nature { --accent:#2aafc3; --accent-dark:#17778a; }
 
-.activite.cat-sports-indoor { --accent:#6ecb7b; --accent-dark:#2f8a3d; }
+.activite.cat-sports-indoor { --accent:#6ecb7b; --accent-dark:#2b7f38; }
 
-.activite.cat-sports-outdoor { --accent:#ed9b4a; --accent-dark:#b5651b; }
+.activite.cat-sports-outdoor { --accent:#ed9b4a; --accent-dark:#a65d19; }
 
 /* Bandeau décoratif : image si elle existe, sinon simple filet de couleur */
 
@@ -844,7 +844,7 @@ body {
 }
 
 /* Titre CONTACT */
-#gama-site-footer #container-footer-perso #content-col-footer h4 {
+#gama-site-footer #container-footer-perso #content-col-footer .titre-contact {
   font-family: 'Lato', sans-serif;
   font-size: 18px;
   text-transform: uppercase;
@@ -856,7 +856,7 @@ body {
 }
 
 @media screen and (max-width: 1024px) {
-  #gama-site-footer #container-footer-perso #content-col-footer h4 {
+  #gama-site-footer #container-footer-perso #content-col-footer .titre-contact {
             font-size: 16px;
           }
 }
@@ -1068,7 +1068,7 @@ body {
     position: absolute;
     top: 12px;
     right: 12px;
-    background: var(--accent, #136e91);
+    background: var(--accent-dark, #136e91);
     color: #fff;
     font-weight: 700;
     font-size: 13px;
@@ -1184,7 +1184,7 @@ body {
 :root {
   --gama-orange: #ed9a4a;
   --gama-blanc: #ffffff;
-  --gama-texte-bandeau: #005071; /* bleu des menus : texte des bandeaux orange (en-tête et pied de page) */
+  --gama-texte-bandeau: #00445c; /* bleu foncé : texte des bandeaux orange (en-tête et pied de page), 4,7:1 minimum (WCAG AA) */
 }
 
 #gama-site-header {
@@ -1381,4 +1381,38 @@ body:not(.accueil-page) #gama-site-header {
     background: none;
     text-decoration: underline;
   }
+}
+
+
+/* ===== Accessibilité (audit W3C / WCAG 2.2 AA) ===== */
+/* Texte des liens du bandeau orange (menu principal et pied de page) : contraste suffisant sur #ed9a4a */
+#gama-navbar-menu .navbar-nav > li > a,
+#gama-site-footer a {
+  color: var(--gama-texte-bandeau);
+}
+/* Lien d'évitement : invisible tant qu'il n'a pas le focus clavier */
+.lien-evitement {
+  position: absolute;
+  left: 8px;
+  top: -60px;
+  z-index: 10000;
+  padding: 10px 16px;
+  background: #fff;
+  color: #00445c;
+  font-weight: 700;
+  border: 2px solid #00445c;
+  border-radius: 4px;
+}
+.lien-evitement:focus {
+  top: 8px;
+}
+#contenu:focus {
+  outline: none;
+}
+/* Cibles tactiles : 24 px de haut minimum (WCAG 2.5.8) */
+.activite-actions a.lien-ancre,
+.partenaire-carte-pied a.boutonContenu {
+  display: inline-block;
+  min-height: 24px;
+  line-height: 24px;
 }

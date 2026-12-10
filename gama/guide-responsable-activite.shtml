@@ -19,7 +19,7 @@
 <div class="activite-bandeau"><img src="/images/RAFactures_2000x260.jpg" alt="" onerror="this.parentNode.className+=' no-img';this.parentNode.removeChild(this)"></div>
 <div class="gama-conteneur">
 <header class="activite-entete">
-<h1>Guide du Responsable d'Activité</h1>bureau GAMA : <a href="#" data-mel-u="bureau" data-mel-d="assoc-gama.fr"></a><noscript> (bureau [arobase] assoc-gama.fr)</noscript></p>
+<h1>Guide du Responsable d'Activité</h1>
 <p class="activite-accroche">Ce guide a pour vocation de vous expliquer comment créer votre activité étape par étape.</p>
 </header>
 <div class="activite-actions">
@@ -63,6 +63,8 @@
 <ul>
 <li>Fichier de paramétrage à remplir (envoyé au RA par le bureau de GAMA en début d’exercice)</li>
 <li>Je joins les autres infos du fichier YAML de paramétrage et les documents éventuels concernant l'activité à mettre à disposition</li>
+<li>Mail envoyé au RA lorsque le paramétrage et la page Web sont terminés</li>
+</ul>
 <p><img src="/images/Guide_RA_1.jpg" alt="Illustration Guide du Responsable d'Activité" style="max-width: 280px; width: 100%; height: auto;"></p>
 <p>Afin que la page web de l'activité soit la plus complète possible, fournissez notamment :</p>
 <ul>
@@ -73,9 +75,6 @@
 <li>Les infos pratiques (horaires, lieu...)</li>
 <li>Les contacts</li>
 <li>Liens, Photos, vidéo...</li>
-</ul>
-
-<li>Mail envoyé au RA lorsque le paramétrage et la page Web sont terminés</li>
 </ul>
 <div class="boutons">
 <a class="boutonContenu" href="/images/Fiche-Parametrage-2024-2025.xlsx" target="_blank" rel="noopener noreferrer">Formulaire paramétrage RA GAMA</a>
@@ -119,6 +118,7 @@
 </div>
 </div>
 </details>
+</div>
 <p class="activite-retour"><a class="boutonContenu back" href="/index.shtml">&lt; Retour</a></p>
 </div>
 </article>

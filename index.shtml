@@ -16,7 +16,7 @@
     <!--#include virtual="/includes/menu.html" -->
 
     <!-- CSS only useful for this page -->
-    <link type="text/css" rel="stylesheet" href="/css/index.css" media="all" />
+    <link rel="stylesheet" href="/css/index.css" media="all">
 
     <section id="gama-site-body">
         <div id="gama-site-container" class="container-home">
@@ -44,8 +44,6 @@
 
 <!--#include virtual="/includes/activites.shtml" -->
 
-</div></div>
-</div>
         </div>
     </section>
 

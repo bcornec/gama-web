@@ -34,7 +34,7 @@ BANDEAU_EN_TETE = (
 
 # --- gabarits : repris à l'identique du balisage historique de index.shtml (le CSS du thème en dépend) ---
 TUILE = (
-    '<div class="col-md-3 col-12 {couleur} col-lg-4" id="pave" style="">'
+    '<div class="col-md-3 col-12 {couleur} col-lg-4 pave" style="">'
     '<div class="gama-contenu">'
     '<div class="pave-contenu">\n'
     '<div class="pave-corps"><span class="content-img"><img src="{image}" alt="">&nbsp;</span>'
