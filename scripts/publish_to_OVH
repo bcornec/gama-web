@@ -25,6 +25,7 @@ OPTIONS="--reverse --verbose \
 	--exclude-glob gama.conf \
 	--exclude-glob helloasso.json \
 	--exclude-glob logs/ \
+	--exclude-glob candidats/ \
 	--exclude-glob scripts/ \
 	"
 
