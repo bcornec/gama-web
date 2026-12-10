@@ -86,6 +86,12 @@ def _bouton(url, label, petit=False):
 
 
 def activity_region(ha, slug, had_cms_registration=False):
+    """Étape 2 complète : titre + billetteries ; rien du tout s'il n'y a aucune entrée HelloAsso."""
+    corps = _activity_region_corps(ha, slug, had_cms_registration)
+    return ("<h3>2. S'inscrire à l'activité</h3>\n" + corps) if corps else ""
+
+
+def _activity_region_corps(ha, slug, had_cms_registration=False):
     """Étape 2 : billetteries / adhésions HelloAsso de l'activité (ou lien générique si
     l'ancienne inscription passait par le CMS et que le formulaire n'est pas encore connu)."""
     forms = ((ha or {}).get("activites") or {}).get(slug) or []

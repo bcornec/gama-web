@@ -43,6 +43,9 @@ CATEGORIES = {}
 # Adresse de contact par défaut (clé « email_contact » d'un .yml pour la remplacer)
 EMAIL_CONTACT_DEFAUT = "contact_at_assoc-gama.fr"
 
+# Libellé du bouton d'inscription HelloAsso (remplaçable par « formulaire_titre » / « label » dans le .yml)
+LIBELLE_HELLOASSO = "S'inscrire sur HelloAsso"
+
 # Fichiers .yml de configuration du dossier activites/ : ce ne sont pas des activités (aucune page à générer)
 FICHIERS_CONFIG = {"categories.yml"}
 
@@ -57,7 +60,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 <!--#include virtual="/includes/head.html" -->
 <!--#include virtual="/includes/style.html" -->
 </head>
-<body class="activite-page">
+<body class="body-sf body-rwd activite-page">
 
 <!--#include virtual="/includes/menu.html" -->
 
@@ -113,11 +116,9 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 {info_enfants_helloasso}
 <p class="info-helloasso">Besoin d'en savoir plus ? <a href="/gama/pourquoi-adherer.shtml">Pourquoi adhérer à l'association GAMA</a></p>
 <!-- helloasso:adhesion:fin -->
-<h3>2. S'inscrire à l'activité</h3>
 <!-- helloasso:activite:debut -->
 {helloasso_activites_html}
 <!-- helloasso:activite:fin -->
-<div class="boutons autres"><a class="boutonContenu fallback" href="mailto:{email_contact}?subject={subject_inscription}">S'inscrire à l'activité (ou par e-mail)</a></div>
 </section>
 <p class="activite-retour"><a class="boutonContenu back" href="{cat_url}">&lt; Retour</a></p>
 </div>
@@ -250,6 +251,13 @@ def render_block_html(block_value, default_html: str = "") -> str:
     return _simple_markdown_to_html(raw_text)
 
 
+def forcer_adresse_contact(html_texte: str, adresse: str) -> str:
+    """Dans le bloc « Contact » du .yml, toute adresse de lien mailto: est remplacée par `email_contact`
+    (le sujet du message est conservé)."""
+    adresse = html.escape(adresse, quote=True)
+    return re.sub(r"(mailto:)[^\"'?<>\s]+", lambda m: m.group(1) + adresse, html_texte)
+
+
 def render_documents_html(raw_docs) -> str:
     """
     Génère les liens de documents à partir du tag YAML `document` (ou `documents`).
@@ -302,10 +310,9 @@ def render_helloasso_activites_html(helloasso: dict) -> str:
               url: "https://www.helloasso.com/..."
       - Ancien format rétrocompatible :
           activite_url: "https://www.helloasso.com/..."
-          formulaire_titre: "Voir les inscriptions sur HelloAsso" (optionnel)
+          formulaire_titre: "S'inscrire sur HelloAsso" (optionnel)
     """
-    default_url = "https://www.helloasso.com/associations/ashpg-interce"
-    default_label = "Voir les inscriptions sur HelloAsso"
+    default_label = LIBELLE_HELLOASSO
 
     raw_activites = helloasso.get("activites")
     entries = []
@@ -337,7 +344,7 @@ def render_helloasso_activites_html(helloasso: dict) -> str:
 
     # Rétrocompatibilité avec `activite_url` (chaîne ou liste) et `formulaire_titre`
     if not entries:
-        legacy_url = helloasso.get("activite_url", default_url)
+        legacy_url = helloasso.get("activite_url")
         legacy_label = str(helloasso.get("formulaire_titre") or default_label).strip()
         if isinstance(legacy_url, list):
             for u in legacy_url:
@@ -348,15 +355,17 @@ def render_helloasso_activites_html(helloasso: dict) -> str:
                         entries.append((lbl, url))
                 elif str(u).strip():
                     entries.append((legacy_label, str(u).strip()))
-        else:
-            url_str = str(legacy_url or default_url).strip()
-            entries.append((legacy_label, url_str))
+        elif str(legacy_url or "").strip():
+            entries.append((legacy_label, str(legacy_url).strip()))
+
+    # Ancien libellé « Voir les inscriptions… » : remplacé par le libellé courant
+    entries = [(LIBELLE_HELLOASSO if "voir les inscriptions" in lbl.lower() else lbl, u) for lbl, u in entries]
 
     blocks = []
     for label, url in entries:
         blocks.append(
             f'<div class="boutons"><a class="boutonContenu" href="{html.escape(url, quote=True)}" '
-            f'target="_blank" rel="noopener noreferrer">{html.escape(label)}</a></div>'
+            f'target="_blank" rel="noopener noreferrer">{html.escape(label, quote=False)}</a></div>'
         )
 
     return "\n".join(blocks)
@@ -422,7 +431,8 @@ def generate_shtml_from_yaml(
         f'<p><a class="boutonContenu" href="mailto:{html.escape(email_contact)}?subject={subject_contact}">'
         f"Contacter GAMA par e-mail</a></p>"
     )
-    contact_html = render_block_html(blocks.get("contact"), default_html=default_contact)
+    contact_html = forcer_adresse_contact(
+        render_block_html(blocks.get("contact"), default_html=default_contact), email_contact)
 
     # Section HelloAsso
     helloasso = data.get("helloasso") or {}
@@ -433,6 +443,8 @@ def generate_shtml_from_yaml(
         )
     )
     helloasso_activites_html = render_helloasso_activites_html(helloasso)
+    if helloasso_activites_html:            # aucune entrée HelloAsso : ni titre ni bouton (la zone reste, vide, pour maj_inscriptions.py)
+        helloasso_activites_html = "<h3>2. S'inscrire à l'activité</h3>\n" + helloasso_activites_html
 
     if data.get("adhesion_enfants_gratuite", False):
         subject_enfant = quote(f"Code adhésion enfant d'adhérent - {titre}")
@@ -445,7 +457,6 @@ def generate_shtml_from_yaml(
     else:
         info_enfants_helloasso = ""
 
-    subject_inscription = quote(f"Inscription - {titre}")
     rendered = HTML_TEMPLATE.format(
         meta_description=meta_description,
         titre_escaped=titre_escaped,
@@ -463,8 +474,6 @@ def generate_shtml_from_yaml(
         helloasso_adhesion_url=helloasso_adhesion_url,
         helloasso_activites_html=helloasso_activites_html,
         info_enfants_helloasso=info_enfants_helloasso,
-        email_contact=html.escape(email_contact),
-        subject_inscription=subject_inscription,
     )
 
     output_path.parent.mkdir(parents=True, exist_ok=True)
