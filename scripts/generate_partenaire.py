@@ -45,10 +45,10 @@ PARTNER_HTML_TEMPLATE = """<!DOCTYPE html>
 <!-- Fichier généré par scripts/generate_partenaire.py à partir de partenaires/*.yml : ne pas modifier à la main. -->
 <html lang="fr" class="no-js">
 <head>
+<!--#include virtual="/includes/head.html" -->
     <meta name="description" content="{meta_description}">
     <title>{titre_escaped} - Bons Plans Association GAMA</title>
     <link rel="canonical" href="https://www.assoc-gama.fr/partenaires/{slug}.shtml">
-<!--#include virtual="/includes/head.html" -->
 <!--#include virtual="/includes/style.html" -->
 </head>
 <body class="activite-page">

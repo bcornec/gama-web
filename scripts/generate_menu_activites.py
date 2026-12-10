@@ -37,7 +37,7 @@ TUILE = (
     '<div class="col-md-3 col-12 {couleur} col-lg-4" id="pave" style="">'
     '<div class="gama-contenu">'
     '<div class="pave-contenu">\n'
-    '<div class="pave-corps"><span class="content-img"><img src="{image}" width="100%" height="auto">&nbsp;</span>'
+    '<div class="pave-corps"><span class="content-img"><img src="{image}" alt="">&nbsp;</span>'
     '<span class="content-title"><span class="title"><a href="activites/{slug}.shtml">{label}</a><br></span> '
     '<span class="content-link">{liens}</span> </span></div>\n'
     '</div>\n<p></p></div></div>'

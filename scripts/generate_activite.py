@@ -54,10 +54,10 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 <!-- Fichier généré par scripts/generate_activite.py à partir de activites/{slug}.yml : ne pas modifier à la main. -->
 <html lang="fr" class="no-js">
 <head>
+<!--#include virtual="/includes/head.html" -->
     <meta name="description" content="{meta_description}">
     <title>{titre_escaped} - Association GAMA</title>
     <link rel="canonical" href="https://www.assoc-gama.fr/activites/{slug}.shtml">
-<!--#include virtual="/includes/head.html" -->
 <!--#include virtual="/includes/style.html" -->
 </head>
 <body class="body-sf body-rwd activite-page">

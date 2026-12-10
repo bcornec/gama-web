@@ -1,17 +1,14 @@
 <!DOCTYPE html>
 <html lang="fr" class="no-js">
     <head>
+    <!--#include virtual="/includes/head.html" -->
+
                     <meta name="keywords" content="Activité grenoble,sport grenoble,loisir grenoble, culture grenoble,Activité GrandAlpe,sport GrandAlpe,loisir GrandAlpe, culture GrandAlpe, grenoble, GrandAlpe, association ,multi-activités,spectacle grenoble,spectacle GrandAlpe,adhesion sportive,plongée grenoble, plongée GrandAlpe, sport grenoble, sport GrandAlpe, location salle, tennis grenoble, tennis GrandAlpe">
                     <meta name="description" content="Notre association regroupe 25 activités variées autour de la Culture, des Loisirs et du Sport. Elle est ouverte à tous.">
             
-                        <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate, post-check=0, pre-check=0" />
-                    <meta http-equiv="Pragma" content="no-cache" />
-
                     <title>  Association GAMA - GrandAlpe Multi-Activités</title>
     
     <meta name="msapplication-TileColor" content="#da532c">
-
-    <!--#include virtual="/includes/head.html" -->
 
     <!--#include virtual="/includes/style.html" --></head>
     <body class="accueil-page">

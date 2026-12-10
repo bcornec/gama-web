@@ -82,10 +82,10 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 <!-- Fichier généré par scripts/generate_plan_du_site.py à partir de activites/categories.yml, gama/sitemap.yml et des pages du site : ne pas modifier à la main. -->
 <html lang="fr" class="no-js">
 <head>
+<!--#include virtual="/includes/head.html" -->
     <meta name="description" content="Plan du site de l'association GAMA (GrandAlpe Multi-Activités) : accès rapide à toutes les rubriques, activités, services et partenaires.">
     <title>Plan du site - Association GAMA</title>
     <link rel="canonical" href="{site_url}{plan_url_path}">
-<!--#include virtual="/includes/head.html" -->
 <!--#include virtual="/includes/style.html" -->
 </head>
 <body class="activite-page">
