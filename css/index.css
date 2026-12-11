@@ -745,3 +745,15 @@ body.accueil-page #gama-site-footer {
 #accroche-droite {
   background-image: url('/images/Accueil_2500x467.jpg');
 }
+
+/* Mobile : titres du bandeau d'accueil réduits pour tenir dans le cadre (hauteur 360px) */
+@media screen and (max-width: 767px) {
+  #accroche #accroche-gauche .gama-contenu .accroche-texte .accroche-legende h1,
+  #accroche #accroche-gauche .gama-contenu .accroche-texte .accroche-legende h2 { white-space: normal; line-height: 1.15; }
+  /* Taille du titre page d'accueil */
+  #accroche #accroche-gauche .gama-contenu .accroche-texte .accroche-legende h1 { font-size: 6vw !important; margin-bottom: 14px !important; }
+  /* Taille des sous-titres page d'accueil */
+  #accroche #accroche-gauche .gama-contenu .accroche-texte .accroche-legende h2 { font-size: 4.9vw; margin: 0 0 6px !important; }
+  #accroche #accroche-gauche .gama-contenu .accroche-texte .accroche-legende > h2 { margin-bottom: 0 !important; }
+  #accroche #accroche-gauche .gama-contenu .accroche-texte .accroche-legende .subtitle { padding-top: 22px; }
+}
