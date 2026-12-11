@@ -8,8 +8,10 @@ bandeau: /images/SkideFond_2000x260.jpg
 email_contact: contact_at_assoc-gama.fr
 adhesion_enfants_gratuite: true
 document:
-  label: "Programme 2027"
-  url: "https://www.assoc-gama.fr/Activit%C3%A9s/Ski-de-Fond/Programme-2027.pdf"
+  - label: "Programme 2027"
+    url: "/docs/Ski-de-Fond-Programme-2027.pdf"
+  - label: "Week-end 23/24 janvier 2027"
+    url: "/docs/Ski-de-Fond-Week-End-2027-01-23-24.pdf"
 
 helloasso:
   adhesion_url: https://www.helloasso.com/associations/ashpg-interce/adhesions/adhesion-2026-2027-1
