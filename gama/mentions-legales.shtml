@@ -11,10 +11,10 @@
 
 <!--#include virtual="/includes/menu.html" -->
 
-<section id="gama-site-body">
+<div id="gama-site-body">
 <div id="gama-site-container">
 <div id="gama-site-content">
-<article class="activite cat-association">
+<div class="activite cat-association">
 <div class="gama-conteneur">
 <header class="activite-entete">
 <h1>Mentions légales</h1>
@@ -25,7 +25,7 @@
 </div>
 <div class="accordeon">
 <details id="presentation-site" open>
-<summary>1. Présentation du site</summary>
+<summary><h2 class="acc-titre">1. Présentation du site</h2></summary>
 <div class="acc-corps">
 <p>En vertu de l'article 6 de la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l'économie numérique, il est précisé aux utilisateurs du site <a href="https://www.assoc-gama.fr" target="_blank" rel="noopener noreferrer">https://www.assoc-gama.fr</a> (ci-après le « site ») l'identité des différents intervenants dans le cadre de sa réalisation et de son suivi :</p>
 <ul>
@@ -38,7 +38,7 @@
 </details>
 
 <details id="cgu">
-<summary>2. Conditions générales d'utilisation du site et des services proposés</summary>
+<summary><h2 class="acc-titre">2. Conditions générales d'utilisation du site et des services proposés</h2></summary>
 <div class="acc-corps">
 <p>L'utilisation du site <a href="https://www.assoc-gama.fr" target="_blank" rel="noopener noreferrer">https://www.assoc-gama.fr</a> implique l'acceptation pleine et entière des conditions générales d'utilisation ci-après décrites. Ces conditions d'utilisation sont susceptibles d'être modifiées ou complétées à tout moment, les utilisateurs du site <a href="https://www.assoc-gama.fr" target="_blank" rel="noopener noreferrer">https://www.assoc-gama.fr</a> sont donc invités à les consulter de manière régulière.</p>
 <p>Ce site est normalement accessible à tout moment aux utilisateurs. Une interruption pour raison de maintenance technique peut être toutefois décidée par <a href="https://www.assoc-gama.fr" target="_blank" rel="noopener noreferrer">https://www.assoc-gama.fr</a>, qui s'efforcera alors de communiquer préalablement aux utilisateurs les dates et heures de l'intervention.</p>
@@ -47,7 +47,7 @@
 </details>
 
 <details id="description-services">
-<summary>3. Description des services fournis</summary>
+<summary><h2 class="acc-titre">3. Description des services fournis</h2></summary>
 <div class="acc-corps">
 <p>Le site <a href="https://www.assoc-gama.fr" target="_blank" rel="noopener noreferrer">https://www.assoc-gama.fr</a> a pour objet de fournir une information concernant l'ensemble des activités de l’Association.</p>
 <p>L’Association s'efforce de fournir sur le site <a href="https://www.assoc-gama.fr" target="_blank" rel="noopener noreferrer">https://www.assoc-gama.fr</a> des informations aussi précises que possible. Toutefois, il ne pourra être tenu responsable des omissions, des inexactitudes et des carences dans la mise à jour, qu'elles soient de son fait ou du fait des tiers partenaires qui lui fournissent ces informations.</p>
@@ -56,7 +56,7 @@
 </details>
 
 <details id="informations-techniques">
-<summary>4. Informations d'ordre technique</summary>
+<summary><h2 class="acc-titre">4. Informations d'ordre technique</h2></summary>
 <div class="acc-corps">
 <p>Le site utilise la technologie JavaScript.</p>
 <p>L’Association ne pourra être tenue responsable de dommages matériels liés à l'utilisation du site. De plus, l'utilisateur du site s'engage à accéder au site en utilisant un matériel récent, ne contenant pas de virus et avec un navigateur de dernière génération mis à jour.</p>
@@ -64,7 +64,7 @@
 </details>
 
 <details id="propriete-intellectuelle">
-<summary>5. Propriété intellectuelle et contrefaçons</summary>
+<summary><h2 class="acc-titre">5. Propriété intellectuelle et contrefaçons</h2></summary>
 <div class="acc-corps">
 <p>L’Association est propriétaire des droits de propriété intellectuelle ou détient les droits d'usage sur tous les éléments accessibles sur le site, notamment les textes, images, graphismes, logo, icônes, sons, logiciels.</p>
 <p>Le contenu du site est fourni sous la licence <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC-BY-SA 4.0</a>.</p>
@@ -72,14 +72,14 @@
 </details>
 
 <details id="limitations-responsabilite">
-<summary>6. Limitations de responsabilité</summary>
+<summary><h2 class="acc-titre">6. Limitations de responsabilité</h2></summary>
 <div class="acc-corps">
 <p>L’Association GAMA ne pourra être tenue responsable des dommages directs et indirects causés au matériel de l'utilisateur, lors de l'accès au site, et résultant soit de l'utilisation d'un matériel ne répondant pas aux spécifications indiquées au point 4, soit de l'apparition d'un bug ou d'une incompatibilité.</p>
 </div>
 </details>
 
 <details id="donnees-personnelles">
-<summary>7. Protection des données personnelles</summary>
+<summary><h2 class="acc-titre">7. Protection des données personnelles</h2></summary>
 <div class="acc-corps">
 <p>À l'occasion de l'utilisation du site <a href="https://www.assoc-gama.fr" target="_blank" rel="noopener noreferrer">https://www.assoc-gama.fr</a>, et pour les besoins de certains services proposés par le site, des données à caractère personnel de l’utilisateur peuvent être collectées et traitées. Ces traitements de données à caractère personnel sont réalisés par l’Association, en qualité de responsable du traitement.</p>
 <p>L’utilisateur est informé des données devant obligatoirement être communiquées pour bénéficier des services notamment par l’apposition du symbole * à côté des champs obligatoires dans les formulaires d’inscription ou de souscription.</p>
@@ -90,7 +90,7 @@
 </details>
 
 <details id="liens-hypertextes-cookies">
-<summary>8. Liens hypertextes et cookies</summary>
+<summary><h2 class="acc-titre">8. Liens hypertextes et cookies</h2></summary>
 <div class="acc-corps">
 <p>Le site <a href="https://www.assoc-gama.fr" target="_blank" rel="noopener noreferrer">https://www.assoc-gama.fr</a> contient un certain nombre de liens hypertextes vers d'autres sites, mis en place avec l'autorisation de l’Association. Cependant, l’Association n'a pas la possibilité de vérifier le contenu des sites ainsi visités, et n'assumera en conséquence aucune responsabilité de ce fait.</p>
 </div>
@@ -99,10 +99,10 @@
 
 <p class="activite-retour"><a class="boutonContenu back" href="/index.shtml">&lt; Retour</a></p>
 </div>
-</article>
 </div>
 </div>
-</section>
+</div>
+</div>
 <!--#include virtual="/includes/footer.html" -->
 </body>
 </html>

@@ -1384,11 +1384,41 @@ body:not(.accueil-page) #gama-site-header {
 }
 
 
+/* Titre de section d'un accordéon : un vrai titre h2 pour la structure du document, sans changer l'apparence du <summary> */
+summary > h2.acc-titre {
+  display: inline;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  color: inherit;
+  line-height: inherit;
+  background: none;
+}
+
 /* ===== Accessibilité (audit W3C / WCAG 2.2 AA) ===== */
 /* Texte des liens du bandeau orange (menu principal et pied de page) : contraste suffisant sur #ed9a4a */
 #gama-navbar-menu .navbar-nav > li > a,
 #gama-site-footer a {
   color: var(--gama-texte-bandeau);
+}
+/* Texte réservé aux lecteurs d'écran (légendes de tableaux, versions texte des images) : retiré du flux */
+.visually-hidden {
+  position: absolute !important;
+}
+/* légende de tableau masquée : reste dans le tableau (donc annoncée) mais n'ajoute aucune hauteur */
+caption.visually-hidden {
+  display: table-caption !important;
+  position: static !important;
+  width: 1px !important;
+  height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  line-height: 0;
+  clip-path: inset(50%);
 }
 /* Lien d'évitement : invisible tant qu'il n'a pas le focus clavier */
 .lien-evitement {

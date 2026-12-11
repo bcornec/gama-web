@@ -12,10 +12,10 @@
 
 <!--#include virtual="/includes/menu.html" -->
 
-<section id="gama-site-body">
+<div id="gama-site-body">
 <div id="gama-site-container">
 <div id="gama-site-content">
-<article class="activite cat-gama">
+<div class="activite cat-gama">
 <div class="activite-bandeau no-img"></div>
 <div class="gama-conteneur">
 <header class="activite-entete">
@@ -26,13 +26,13 @@
 </div>
 <div class="accordeon">
 <details id="presentation" open>
-<summary>Une association ouverte à tous sur le campus « HP » à Eybens</summary>
+<summary><h2 class="acc-titre">Une association ouverte à tous sur le campus « HP » à Eybens</h2></summary>
 <div class="acc-corps">
 <p>GAMA vous propose 34 activités sport-loisir-culture. Elle est ouverte à tous quelle que soit votre société d’appartenance. Elle est basée à Eybens sur le Campus ‘HP’. Les activités se déroulent entre 12h00 et 14h00 ou le soir après les heures de travail, sur site ou en dehors pour certaines (ex : ski, montagne, voile etc.)</p>
 </div>
 </details>
 <details id="equipements-services" open>
-<summary>Équipements et services</summary>
+<summary><h2 class="acc-titre">Équipements et services</h2></summary>
 <div class="acc-corps">
 <p>GAMA dispose de multiples équipements et services :</p>
 <ul>
@@ -51,7 +51,7 @@
 </div>
 </details>
 <details id="avantages-adhesion">
-<summary>Convivialité et avantages de l'adhésion</summary>
+<summary><h2 class="acc-titre">Convivialité et avantages de l'adhésion</h2></summary>
 <div class="acc-corps">
 <p>En adhérant à GAMA vous partagerez en toute convivialité une activité avec des personnes ayant les mêmes affinités et vous élargirez vos contacts sur le bassin grenoblois.</p>
 <p>Votre adhésion annuelle à GAMA vous offre l’accès à plusieurs activités vous permettant ainsi d’en découvrir de nouvelles si vous le souhaitez.</p>
@@ -67,10 +67,10 @@
 </div>
 <p class="activite-retour"><a class="boutonContenu back" href="/index.shtml">&lt; Retour à l'accueil</a></p>
 </div>
-</article>
 </div>
 </div>
-</section>
+</div>
+</div>
 <!--#include virtual="/includes/footer.html" -->
 </body>
 </html>

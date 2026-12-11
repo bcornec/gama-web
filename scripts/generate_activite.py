@@ -30,6 +30,7 @@ except ImportError:
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import courriel  # adresses e-mail masquées contre le spam (data-mel-*, voir scripts/courriel.py)
+import a11y_tableaux  # <caption> et scope des tableaux (accessibilité)
 import generate_menu_activites  # liste des pavés de l'accueil + catégories (activites/categories.yml)
 
 # Racine du site (contient activites/ et includes/) ; modifiable avec --root
@@ -64,11 +65,11 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 
 <!--#include virtual="/includes/menu.html" -->
 
-<section id="gama-site-body">
+<div id="gama-site-body">
 
 <div id="gama-site-container">
 <div id="gama-site-content">
-<article class="activite {cat_class}">
+<div class="activite {cat_class}">
 <div class="activite-bandeau"><img src="{bandeau}" alt="" onerror="this.parentNode.className+=' no-img';this.parentNode.removeChild(this)"></div>
 <div class="gama-conteneur">
 <header class="activite-entete">
@@ -81,26 +82,26 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 </div>
 <div class="accordeon">
 <details id="descriptif" open>
-<summary>Descriptif</summary>
+<summary><h2 class="acc-titre">Descriptif</h2></summary>
 <div class="acc-corps">
 {descriptif_html}
 {documents_html}
 </div>
 </details>
 <details id="tarifs">
-<summary>Tarifs</summary>
+<summary><h2 class="acc-titre">Tarifs</h2></summary>
 <div class="acc-corps">
 {tarifs_html}
 </div>
 </details>
 <details id="infos-pratiques">
-<summary>Infos pratiques</summary>
+<summary><h2 class="acc-titre">Infos pratiques</h2></summary>
 <div class="acc-corps">
 {infos_pratiques_html}
 </div>
 </details>
 <details id="contact">
-<summary>Contact</summary>
+<summary><h2 class="acc-titre">Contact</h2></summary>
 <div class="acc-corps">
 {contact_html}
 </div>
@@ -122,10 +123,10 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 </section>
 <p class="activite-retour"><a class="boutonContenu back" href="{cat_url}">&lt; Retour</a></p>
 </div>
-</article>
 </div>
 </div>
-</section>
+</div>
+</div>
 <!--#include virtual="/includes/footer.html" -->
 </body>
 </html>
@@ -477,6 +478,7 @@ def generate_shtml_from_yaml(
     )
 
     output_path.parent.mkdir(parents=True, exist_ok=True)
+    rendered = a11y_tableaux.accessibiliser(rendered)  # légende masquée + scope sur les <th>
     rendered, _ = courriel.masquer_html(rendered)  # aucune adresse e-mail en clair dans la page
     output_path.write_text(rendered, encoding="utf-8")
     return output_path

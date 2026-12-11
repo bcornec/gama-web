@@ -11,10 +11,10 @@
 
 <!--#include virtual="/includes/menu.html" -->
 
-<section id="gama-site-body">
+<div id="gama-site-body">
 <div id="gama-site-container">
 <div id="gama-site-content">
-<article class="activite cat-association">
+<div class="activite cat-association">
 <div class="gama-conteneur">
 <header class="activite-entete">
 <h1>Politique de protection des données à caractère personnel</h1>
@@ -25,7 +25,7 @@
 </div>
 <div class="accordeon">
 <details id="introduction" open>
-<summary>Introduction</summary>
+<summary><h2 class="acc-titre">Introduction</h2></summary>
 <div class="acc-corps">
 <p>Dans le cadre de la navigation sur le site <a href="https://www.assoc-gama.fr" target="_blank" rel="noopener noreferrer">https://www.assoc-gama.fr</a>, via le logiciel de gestion d’œuvres sociales, <strong>GAMA</strong> est amené à collecter et à traiter des données à caractère personnel au sens du Règlement général sur la protection des données du 27 avril 2016 et de la loi Informatique et Libertés du 6 janvier 1978.</p>
 <p>La présente politique a pour objet d’expliquer aux bénéficiaires des activités sociales et culturelles de GAMA les modalités de traitement de leurs données à caractère personnel, sur le site, par GAMA, agissant en qualité de responsable du traitement.</p>
@@ -33,7 +33,7 @@
 </details>
 
 <details id="donnees-collectees">
-<summary>1. Données collectées et traitées</summary>
+<summary><h2 class="acc-titre">1. Données collectées et traitées</h2></summary>
 <div class="acc-corps">
 <p>Conformément au principe de minimisation, GAMA ne collecte que les données personnelles nécessaires au regard des finalités pour lesquelles elles sont traitées.</p>
 <p>La collecte inclut le nom, le prénom et l'e-mail de l'adhérent.</p>
@@ -46,7 +46,7 @@
 </details>
 
 <details id="finalites">
-<summary>2. Finalités de traitement des données</summary>
+<summary><h2 class="acc-titre">2. Finalités de traitement des données</h2></summary>
 <div class="acc-corps">
 <p>Les traitements de données personnelles mis en œuvre par GAMA peuvent avoir tout ou partie des finalités suivantes :</p>
 <ul>
@@ -66,7 +66,7 @@
 </details>
 
 <details id="duree-conservation">
-<summary>3. Durée de conservation</summary>
+<summary><h2 class="acc-titre">3. Durée de conservation</h2></summary>
 <div class="acc-corps">
 <p>GAMA ne conserve les données personnelles que pour la durée nécessaire, au regard des finalités pour lesquelles elles ont été initialement collectées ou traitées.</p>
 <p>GAMA est amené à conserver certaines de vos données personnelles afin de répondre à ses obligations légales (notamment comptables, fiscales et sociales) :</p>
@@ -79,7 +79,7 @@
 </details>
 
 <details id="destinataires">
-<summary>4. Destinataires des données</summary>
+<summary><h2 class="acc-titre">4. Destinataires des données</h2></summary>
 <div class="acc-corps">
 <p>Les destinataires des données personnelles traitées par GAMA sont :</p>
 <ul>
@@ -92,7 +92,7 @@
 </details>
 
 <details id="securite">
-<summary>5. Sécurité des données</summary>
+<summary><h2 class="acc-titre">5. Sécurité des données</h2></summary>
 <div class="acc-corps">
 <p>GAMA s’engage à assurer la sécurité des informations et à respecter la réglementation applicable en matière de protection des données, en mettant en œuvre des mesures techniques et organisationnelles appropriées (sensibilisation et formation du personnel, chiffrement des données et des échanges, etc…). Ces mesures sont destinées à protéger les données personnelles contre toute destruction fortuite ou illicite, perte fortuite, altération, divulgation ou un accès non autorisé.</p>
 <p>GAMA veille à ce que ses prestataires autorisés à traiter les données personnelles soient soumis à une obligation de confidentialité et dispensent aux personnes autorisées à traiter les données personnelles la formation nécessaire en matière de protection des données personnelles.</p>
@@ -100,7 +100,7 @@
 </details>
 
 <details id="droits">
-<summary>6. Droits des personnes concernées</summary>
+<summary><h2 class="acc-titre">6. Droits des personnes concernées</h2></summary>
 <div class="acc-corps">
 <p>Vous pouvez, conformément à la réglementation applicable, exercer vos droits d’accès, de rectification, de suppression, d’opposition, de portabilité et de limitation quant aux données vous concernant, comme suit :</p>
 <ul>
@@ -111,21 +111,21 @@
 </details>
 
 <details id="actualisation">
-<summary>7. Actualisation des données transmises</summary>
+<summary><h2 class="acc-titre">7. Actualisation des données transmises</h2></summary>
 <div class="acc-corps">
 <p>Il est important que les informations que vous nous transmettez soient exactes et à jour et que vous nous informiez sans délai de tout changement significatif vous concernant, via l'interface de GAMA dans la rubrique compte ou par la boîte contact de l’association : <a href="#" data-mel-u="contact" data-mel-d="assoc-gama.fr"></a><noscript> (contact [arobase] assoc-gama.fr)</noscript>.</p>
 </div>
 </details>
 
 <details id="en-savoir-plus">
-<summary>8. En savoir plus</summary>
+<summary><h2 class="acc-titre">8. En savoir plus</h2></summary>
 <div class="acc-corps">
 <p>Pour en savoir plus sur notre politique de protection des données personnelles, vous pouvez contacter le responsable des traitements à l’adresse suivante : <a href="#" data-mel-u="contact" data-mel-d="assoc-gama.fr"></a><noscript> (contact [arobase] assoc-gama.fr)</noscript>.</p>
 </div>
 </details>
 
 <details id="modification">
-<summary>9. Modification de la Politique de protection des données</summary>
+<summary><h2 class="acc-titre">9. Modification de la Politique de protection des données</h2></summary>
 <div class="acc-corps">
 <p>GAMA est susceptible de modifier cette politique afin de refléter les changements dans ses pratiques, préciser davantage ses pratiques ou pour assurer le respect de la réglementation. Dans ce cas, vous en serez informé par l’envoi d’un courriel ou d’une notification sur votre compte.</p>
 </div>
@@ -134,10 +134,10 @@
 
 <p class="activite-retour"><a class="boutonContenu back" href="/index.shtml">&lt; Retour</a></p>
 </div>
-</article>
 </div>
 </div>
-</section>
+</div>
+</div>
 <!--#include virtual="/includes/footer.html" -->
 </body>
 </html>

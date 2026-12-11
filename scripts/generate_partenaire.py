@@ -55,11 +55,11 @@ PARTNER_HTML_TEMPLATE = """<!DOCTYPE html>
 
 <!--#include virtual="/includes/menu.html" -->
 
-<section id="gama-site-body">
+<div id="gama-site-body">
 
 <div id="gama-site-container">
 <div id="gama-site-content">
-<article class="activite {cat_class}">
+<div class="activite {cat_class}">
 <div class="activite-bandeau"><img src="{bandeau}" alt="" onerror="this.parentNode.className+=' no-img';this.parentNode.removeChild(this)"></div>
 <div class="gama-conteneur">
 <header class="activite-entete">
@@ -72,26 +72,26 @@ PARTNER_HTML_TEMPLATE = """<!DOCTYPE html>
 </div>
 <div class="accordeon">
 <details id="descriptif" open>
-<summary>Descriptif de l'offre</summary>
+<summary><h2 class="acc-titre">Descriptif de l'offre</h2></summary>
 <div class="acc-corps">
 {descriptif_bloc_html}
 {documents_html}
 </div>
 </details>
 <details id="avantages">
-<summary>Remises &amp; avantages</summary>
+<summary><h2 class="acc-titre">Remises &amp; avantages</h2></summary>
 <div class="acc-corps">
 {avantages_html}
 </div>
 </details>
 <details id="modalites">
-<summary>Modalités &amp; conditions</summary>
+<summary><h2 class="acc-titre">Modalités &amp; conditions</h2></summary>
 <div class="acc-corps">
 {modalites_html}
 </div>
 </details>
 <details id="contact">
-<summary>Contact &amp; accès</summary>
+<summary><h2 class="acc-titre">Contact &amp; accès</h2></summary>
 <div class="acc-corps">
 {contact_html}
 </div>
@@ -106,10 +106,10 @@ PARTNER_HTML_TEMPLATE = """<!DOCTYPE html>
 </section>
 <p class="activite-retour"><a class="boutonContenu back" href="{retour_url}">&lt; Retour aux Bons Plans</a></p>
 </div>
-</article>
 </div>
 </div>
-</section>
+</div>
+</div>
 <!--#include virtual="/includes/footer.html" -->
 </body>
 </html>
@@ -130,10 +130,10 @@ INDEX_CARDS_TEMPLATE = """<!DOCTYPE html>
 
 <!--#include virtual="/includes/menu.html" -->
 
-<section id="gama-site-body">
+<div id="gama-site-body">
 <div id="gama-site-container">
 <div id="gama-site-content">
-<article class="activite cat-association">
+<div class="activite cat-association">
 <div class="activite-bandeau"><img src="/images/bandeau-tous-les-avantages-2.jpg" alt="" onerror="this.parentNode.className+=' no-img';this.parentNode.removeChild(this)"></div>
 <div class="gama-conteneur">
 <header class="activite-entete">
@@ -147,10 +147,10 @@ INDEX_CARDS_TEMPLATE = """<!DOCTYPE html>
 
 <p class="activite-retour"><a class="boutonContenu back" href="/index.shtml">&lt; Retour</a></p>
 </div>
-</article>
 </div>
 </div>
-</section>
+</div>
+</div>
 <!--#include virtual="/includes/footer.html" -->
 </body>
 </html>

@@ -37,11 +37,11 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
 
 <!--#include virtual="/includes/menu.html" -->
 
-<section id="gama-site-body">
+<div id="gama-site-body">
 
 <div id="gama-site-container">
 <div id="gama-site-content">
-<article class="activite cat-{slug}">
+<div class="activite cat-{slug}">
 <div class="activite-bandeau no-img"></div>
 <div class="gama-conteneur">
 <header class="activite-entete">
@@ -50,10 +50,10 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
 <div class="cartes">{cartes}</div>
 <p class="activite-retour"><a class="boutonContenu back" href="/index.shtml#container-mes-activites">&lt; Retour à l'accueil</a></p>
 </div>
-</article>
 </div>
 </div>
-</section>
+</div>
+</div>
 <!--#include virtual="/includes/footer.html" -->
 </body>
 </html>

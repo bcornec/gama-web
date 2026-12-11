@@ -10,11 +10,11 @@
 <body class="activite-page">
 <!--#include virtual="/includes/menu.html" -->
 
-<section id="gama-site-body">
+<div id="gama-site-body">
 
 <div id="gama-site-container">
 <div id="gama-site-content">
-<article class="activite cat-gama">
+<div class="activite cat-gama">
 <div class="activite-bandeau no-img"></div>
 <div class="gama-conteneur">
 <header class="activite-entete">
@@ -25,10 +25,10 @@
 <div class="cartes"><a class="carte" href="presentation.shtml"><strong>Présentation de GAMA</strong><span></span><em>Découvrir &rarr;</em></a><a class="carte" href="association.shtml"><strong>L'association</strong><span></span><em>Découvrir &rarr;</em></a><a class="carte" href="acces-aux-locaux.shtml"><strong>Accès aux locaux</strong><span></span><em>Découvrir &rarr;</em></a><a class="carte" href="guide-responsable-activite.shtml"><strong>Guide du Responsable d'Activité</strong><span></span><em>Découvrir &rarr;</em></a><a class="carte" href="convention-partenariat.shtml"><strong>Convention de partenariat avec GAMA</strong><span></span><em>Découvrir &rarr;</em></a><a class="carte" href="newsletter.shtml"><strong>Newsletter GAMA</strong><span></span><em>Découvrir &rarr;</em></a></div>
 <p class="activite-retour"><a class="boutonContenu back" href="/index.shtml">&lt; Retour à l'accueil</a></p>
 </div>
-</article>
 </div>
 </div>
-</section>
+</div>
+</div>
 <!--#include virtual="/includes/footer.html" -->
 <script>
 (function () {

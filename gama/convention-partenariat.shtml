@@ -12,10 +12,10 @@
 
 <!--#include virtual="/includes/menu.html" -->
 
-<section id="gama-site-body">
+<div id="gama-site-body">
 <div id="gama-site-container">
 <div id="gama-site-content">
-<article class="activite cat-gama">
+<div class="activite cat-gama">
 <div class="activite-bandeau"><img src="/images/DevenirPartenaire_2000x260.jpg" alt="" onerror="this.parentNode.className+=' no-img';this.parentNode.removeChild(this)"></div>
 <div class="gama-conteneur">
 <header class="activite-entete">
@@ -27,7 +27,7 @@
 </div>
 <div class="accordeon">
 <details id="avantages-cse" open>
-<summary>Avantages pour le CSE partenaire</summary>
+<summary><h2 class="acc-titre">Avantages pour le CSE partenaire</h2></summary>
 <div class="acc-corps">
 <ul>
 <li>Augmente l'offre de services pour un coût abordable</li>
@@ -40,7 +40,7 @@
 </div>
 </details>
 <details id="avantages-salaries">
-<summary>Avantages pour les employés du CSE partenaire</summary>
+<summary><h2 class="acc-titre">Avantages pour les employés du CSE partenaire</h2></summary>
 <div class="acc-corps">
 <ul>
 <li>Activités à tarif partenaire préférentiel (environ -20 % sur le tarif du bassin grenoblois)</li>
@@ -52,7 +52,7 @@
 </div>
 </details>
 <details id="services-infrastructures">
-<summary>Services et infrastructures</summary>
+<summary><h2 class="acc-titre">Services et infrastructures</h2></summary>
 <div class="acc-corps">
 <h3>Les services proposés</h3>
 <ul>
@@ -73,13 +73,13 @@
 </div>
 </details>
 <details id="activites-proposees">
-<summary>Les activités proposées par GAMA</summary>
+<summary><h2 class="acc-titre">Les activités proposées par GAMA</h2></summary>
 <div class="acc-corps">
 <p><img src="/images/Plaquette_2024_2025.PNG" alt="Aperçu des activités proposées par GAMA" style="width: 100%; height: auto;"></p>
 </div>
 </details>
 <details id="contact">
-<summary>Pour plus d'information, contactez-nous</summary>
+<summary><h2 class="acc-titre">Pour plus d'information, contactez-nous</h2></summary>
 <div class="acc-corps">
 <div class="helloasso-cta">
 <p><strong>Une question, une demande ?</strong></p>
@@ -91,10 +91,10 @@
 </div>
 <p class="activite-retour"><a class="boutonContenu back" href="/index.shtml">&lt; Retour</a></p>
 </div>
-</article>
 </div>
 </div>
-</section>
+</div>
+</div>
 <!--#include virtual="/includes/footer.html" -->
 </body>
 </html>

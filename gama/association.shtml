@@ -11,11 +11,11 @@
 
 <!--#include virtual="/includes/menu.html" -->
 
-<section id="gama-site-body">
+<div id="gama-site-body">
 
 <div id="gama-site-container">
 <div id="gama-site-content">
-<article class="activite cat-gama">
+<div class="activite cat-gama">
 <div class="activite-bandeau"><img src="/images/Infrastructures_2000x260.jpg" alt="" onerror="this.parentNode.className+=' no-img';this.parentNode.removeChild(this)"></div>
 <div class="gama-conteneur">
 <header class="activite-entete">
@@ -26,7 +26,7 @@
 </div>
 <div class="accordeon">
 <details id="association" open>
-<summary>L'association GAMA (Règlement Intérieur &amp; Statuts)</summary>
+<summary><h2 class="acc-titre">L'association GAMA (Règlement Intérieur &amp; Statuts)</h2></summary>
 <div class="acc-corps">
 <ul>
 <li>Association loi 1901</li>
@@ -43,7 +43,7 @@
 </div>
 </details>
 <details id="services">
-<summary>Services</summary>
+<summary><h2 class="acc-titre">Services</h2></summary>
 <div class="acc-corps">
 <h3>Les services proposés</h3>
 <ul>
@@ -55,7 +55,7 @@
 </div>
 </details>
 <details id="infrastructures">
-<summary>Infrastructures</summary>
+<summary><h2 class="acc-titre">Infrastructures</h2></summary>
 <div class="acc-corps">
 <h3>Les infrastructures d’accueil</h3>
 <ul>
@@ -66,7 +66,7 @@
 </div>
 </details>
 <details id="moyens">
-<summary>Moyens</summary>
+<summary><h2 class="acc-titre">Moyens</h2></summary>
 <div class="acc-corps">
 <h3>Moyens humains</h3>
 <ul>
@@ -81,10 +81,10 @@
 </div>
 <p class="activite-retour"><a class="boutonContenu back" href="index.shtml">&lt; Retour</a></p>
 </div>
-</article>
 </div>
 </div>
-</section>
+</div>
+</div>
 <!--#include virtual="/includes/footer.html" -->
 </body>
 </html>

@@ -35,6 +35,19 @@
     });
 })();
 
+// Menu mobile (plein écran) : la touche Échap le referme et rend le focus au bouton « menu »
+document.addEventListener('DOMContentLoaded', function () {
+    var menu = document.getElementById('gama-navbar-menu-collapse');
+    var bouton = document.querySelector('#gama-navbar-menu .navbar-toggler');
+    if (!menu || !bouton) return;
+    document.addEventListener('keydown', function (e) {
+        if (e.key !== 'Escape' || !menu.classList.contains('show')) return;
+        if (window.bootstrap && window.bootstrap.Collapse) window.bootstrap.Collapse.getOrCreateInstance(menu, { toggle: false }).hide();
+        else bouton.click();
+        bouton.focus();
+    });
+});
+
 // >>> adresses e-mail masquées (scripts/courriel.py)
 // <a href="#" data-mel-u="contact" data-mel-d="assoc-gama.fr" data-mel-s="Sujet (facultatif)">…</a>  ->  lien mailto:
 document.addEventListener('DOMContentLoaded', function () {

@@ -12,10 +12,10 @@
 
 <!--#include virtual="/includes/menu.html" -->
 
-<section id="gama-site-body">
+<div id="gama-site-body">
 <div id="gama-site-container">
 <div id="gama-site-content">
-<article class="activite cat-gama">
+<div class="activite cat-gama">
 <div class="activite-bandeau"><img src="/images/bandeau-tous-les-avantages.jpg" alt="" onerror="this.parentNode.className+=' no-img';this.parentNode.removeChild(this)"></div>
 <div class="gama-conteneur">
 <header class="activite-entete">
@@ -27,17 +27,30 @@
 </div>
 <div class="accordeon">
 <details id="plaquette" open>
-<summary>Plaquette de présentation</summary>
+<summary><h2 class="acc-titre">Plaquette de présentation</h2></summary>
 <div class="acc-corps">
-<p><img src="/images/Plaquette_page_1_25_26.png" alt="Plaquette GAMA - Page 1 (2025-2026)" style="width: 100%; height: auto;"></p>
-<p><img src="/images/Plaquette_page_2_25_26.png" alt="Plaquette GAMA - Page 2 (2025-2026)" style="width: 100%; height: auto;"></p>
+<p><img src="/images/Plaquette_page_1_25_26.png" alt="Plaquette GAMA, page 1 (2025-2026) : présentation et accès (version texte ci-dessous)" style="width: 100%; height: auto;"></p>
+<div class="visually-hidden">
+<p>Plaquette, page 1. L'association organise des activités culturelles, sportives et de loisir, à la pause de midi ou le soir. Elles sont ouvertes à tous. Campus HP Eybens (face au Summum), parking privé gratuit.</p>
+<p>Le site : 2850 m² de surface au total pour les activités : deux gymnases et 9 vestiaires (douches), un terrain de tennis, 10 salles multi activités, une salle de spectacle (140 places), du matériel pour les activités, une équipe dédiée et dévouée. Possibilité de location pour organiser des activités et des évènements.</p>
+<p>Pour nous retrouver : 5 avenue Raymond Chanas, Eybens. En voiture : sortie 6 Alpexpo. En tram : ligne A, arrêt Pôle Sud/Alpexpo. En bus : C3, arrêt Alpexpo ; C6 et C12, arrêt Grand Place.</p>
+</div>
+<p><img src="/images/Plaquette_page_2_25_26.png" alt="Plaquette GAMA, page 2 (2025-2026) : liste des activités (version texte ci-dessous)" style="width: 100%; height: auto;"></p>
+<div class="visually-hidden">
+<p>Plaquette, page 2 : liste des activités 2025/2026.</p>
+<ul>
+<li>Le sport : badminton, football loisir, tennis, handball, basket-ball, volley-ball, golf, karaté, plongée, voile croisière, Hit &amp; Forme, montagne (ski de rando et salles d'escalade), ski de fond (cours et forfaits), tai-chi, hip-hop, quad rugby, yoga, salle Athletic Club Eybens.</li>
+<li>Les loisirs : apiculture, couture, ludothèque, brasserie, prêt de matériel de bricolage, bien-être, pilates, photo numérique et drones, impressions photo (Oasis).</li>
+<li>La culture : billetterie spectacles coups de cœur, piano et chant, visites de musées, musique orchestre, guitare.</li>
+</ul>
+</div>
 <div class="boutons">
 <a class="boutonContenu" href="/images/Plaquette_V2_2025_2026.pdf" target="_blank" rel="noopener noreferrer">Télécharger la plaquette</a>
 </div>
 </div>
 </details>
 <details id="contact">
-<summary>Contact &amp; renseignements</summary>
+<summary><h2 class="acc-titre">Contact &amp; renseignements</h2></summary>
 <div class="acc-corps">
 <p>Besoin d'un renseignement sur l'association GAMA ?</p>
 <div class="boutons">
@@ -48,10 +61,10 @@
 </div>
 <p class="activite-retour"><a class="boutonContenu back" href="/index.shtml">&lt; Retour</a></p>
 </div>
-</article>
 </div>
 </div>
-</section>
+</div>
+</div>
 <!--#include virtual="/includes/footer.html" -->
 </body>
 </html>

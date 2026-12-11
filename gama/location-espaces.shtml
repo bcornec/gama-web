@@ -12,10 +12,10 @@
 
 <!--#include virtual="/includes/menu.html" -->
 
-<section id="gama-site-body">
+<div id="gama-site-body">
 <div id="gama-site-container">
 <div id="gama-site-content">
-<article class="activite cat-association">
+<div class="activite cat-association">
 <div class="activite-bandeau"><img src="/images/Evenements_2000x260.jpg" alt="" onerror="this.parentNode.className+=' no-img';this.parentNode.removeChild(this)"></div>
 <div class="gama-conteneur">
 <header class="activite-entete">
@@ -27,7 +27,7 @@
 </div>
 <div class="accordeon">
 <details id="descriptif" open>
-<summary>Descriptif</summary>
+<summary><h2 class="acc-titre">Descriptif</h2></summary>
 <div class="acc-corps">
 <h3>Les salles</h3>
 <ul>
@@ -44,12 +44,29 @@
 </div>
 </details>
 <details id="tarifs">
-<summary>Tarifs</summary>
+<summary><h2 class="acc-titre">Tarifs</h2></summary>
 <div class="acc-corps">
 <div class="row">
 <div class="col-md-6">
 <h3>Les tarifs de location</h3>
-<p><img src="/images/ICE_Tarifs_location_2025.png" alt="Grille des tarifs de location des espaces GAMA" style="width: 100%; height: auto;"></p>
+<p><img src="/images/ICE_Tarifs_location_2025.png" alt="Tableau des tarifs de location des espaces GAMA (version texte ci-dessous)" style="width: 100%; height: auto;"></p>
+<div class="visually-hidden">
+<table>
+<caption>Tarifs de location des espaces GAMA (2025)</caption>
+<thead><tr><th scope="col">Salle</th><th scope="col">Capacité d'accueil</th><th scope="col">Superficie (m²)</th><th scope="col">Tarif horaire</th><th scope="col">Tarif demi-journée</th><th scope="col">Tarif journée complète</th></tr></thead>
+<tbody>
+<tr><th scope="row">Salle multi activité</th><td>10 personnes</td><td>30</td><td>15 €</td><td>55 €</td><td>110 €</td></tr>
+<tr><th scope="row">Salle de spectacle avec loge</th><td>140 personnes</td><td>193</td><td>60 € (34 € si activité sportive)</td><td>240 €</td><td>480 €</td></tr>
+<tr><th scope="row">Gymnase parquet</th><td>non précisée</td><td>800</td><td>50 €</td><td>200 € (300 € pour une soirée)</td><td>400 €</td></tr>
+<tr><th scope="row">Gymnase taraflex</th><td>non précisée</td><td>620</td><td>37 €</td><td>148 €</td><td>296 €</td></tr>
+<tr><th scope="row">Foyer complet</th><td>1200 personnes</td><td>non précisée</td><td>non applicable</td><td>non précisé</td><td>1800 €</td></tr>
+<tr><th scope="row">Bar hall d'entrée</th><td>non précisée</td><td>138</td><td colspan="3">55 € ; gratuit pour toute réservation du foyer complet hors nettoyage</td></tr>
+<tr><th scope="row">Mezzanine</th><td>50 personnes</td><td>non précisée</td><td>37 €</td><td>non précisé</td><td>non précisé</td></tr>
+<tr><th scope="row">Terrasse</th><td>80 personnes</td><td>non précisée</td><td>37 €</td><td>non précisé</td><td>non précisé</td></tr>
+<tr><th scope="row">Support technique</th><td>non précisée</td><td>non précisée</td><td>55 €</td><td>non précisé</td><td>non précisé</td></tr>
+</tbody>
+</table>
+</div>
 </div>
 <div class="col-md-6">
 <h3>Forfait nettoyage</h3>
@@ -61,7 +78,7 @@
 </div>
 </details>
 <details id="prestations-obligatoires">
-<summary>Prestations obligatoires</summary>
+<summary><h2 class="acc-titre">Prestations obligatoires</h2></summary>
 <div class="acc-corps">
 <ul>
 <li>Un personnel technique sera présent pendant une durée qui sera variable selon le type de manifestation.</li>
@@ -72,13 +89,13 @@
 </div>
 </details>
 <details id="reservation-reglement">
-<summary>Réservation et règlement</summary>
+<summary><h2 class="acc-titre">Réservation et règlement</h2></summary>
 <div class="acc-corps">
 <p>La réservation des salles ou de l’ensemble des locaux de l’association sera effective à réception du devis ou du contrat dûment signé accompagné d’un chèque d’acompte de 30 % du montant total. Le solde sera réglé à l’issue de la manifestation.</p>
 </div>
 </details>
 <details id="contact">
-<summary>Contact</summary>
+<summary><h2 class="acc-titre">Contact</h2></summary>
 <div class="acc-corps">
 <p>Si vous souhaitez louer une salle, il vous suffit d'adresser un e-mail détaillé de votre projet au service qui gère la location de salles.</p>
 <div class="boutons">
@@ -89,10 +106,10 @@
 </div>
 <p class="activite-retour"><a class="boutonContenu back" href="/index.shtml">&lt; Retour à l'accueil</a></p>
 </div>
-</article>
 </div>
 </div>
-</section>
+</div>
+</div>
 <!--#include virtual="/includes/footer.html" -->
 </body>
 </html>

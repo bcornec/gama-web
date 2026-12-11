@@ -12,10 +12,10 @@
 
 <!--#include virtual="/includes/menu.html" -->
 
-<section id="gama-site-body">
+<div id="gama-site-body">
 <div id="gama-site-container">
 <div id="gama-site-content">
-<article class="activite cat-gama">
+<div class="activite cat-gama">
 <div class="activite-bandeau"><img src="/images/RAFactures_2000x260.jpg" alt="" onerror="this.parentNode.className+=' no-img';this.parentNode.removeChild(this)"></div>
 <div class="gama-conteneur">
 <header class="activite-entete">
@@ -27,7 +27,7 @@
 </div>
 <div class="accordeon">
 <details id="etape-1" open>
-<summary>1 : Préparation des informations et présentation</summary>
+<summary><h2 class="acc-titre">1 : Préparation des informations et présentation</h2></summary>
 <div class="acc-corps">
 <p><strong>1 - Je réunis toutes les informations nécessaires</strong><br>Concernant l’activité : comment elle va fonctionner, avec qui, nombre de personnes, date et lieu, budget détaillé intégrant une quote part pour l'assocaition GAMA, les intervenants, qui sera le ou les responsable(s), etc.</p>
 <p><strong>2 - Je la présente en réunion de bureau GAMA :</strong> <a href="#" data-mel-u="bureau" data-mel-d="assoc-gama.fr"></a><noscript> (bureau [arobase] assoc-gama.fr)</noscript></p>
@@ -41,7 +41,7 @@
 </div>
 </details>
 <details id="etape-2">
-<summary>2 : Convention</summary>
+<summary><h2 class="acc-titre">2 : Convention</h2></summary>
 <div class="acc-corps">
 <p><strong>Prévoir un délai pour les étapes suivantes (5 à 8) avant que les adhérents puissent s’inscrire.</strong></p>
 <p><strong>5 - J’établis une convention si nécessaire :</strong></p>
@@ -56,7 +56,7 @@
 </div>
 </details>
 <details id="etape-3">
-<summary>3 : Paramétrage - Page web - Bonnes nouvelles GAMA</summary>
+<summary><h2 class="acc-titre">3 : Paramétrage - Page web - Bonnes nouvelles GAMA</h2></summary>
 <div class="acc-corps">
 <h3>6 - Je demande le paramétrage de mon activité</h3>
 <p>Référent : <a href="#" data-mel-u="bruno" data-mel-d="assoc-gama.fr">Bruno Cornec</a><noscript> (bruno [arobase] assoc-gama.fr)</noscript>, en copie <a href="#" data-mel-u="yannick" data-mel-d="assoc-gama.fr">Yannick Radenac</a><noscript> (yannick [arobase] assoc-gama.fr)</noscript>.</p>
@@ -94,7 +94,7 @@
 </div>
 </details>
 <details id="etape-4">
-<summary>4 : Paiement et planning des virements fournisseurs</summary>
+<summary><h2 class="acc-titre">4 : Paiement et planning des virements fournisseurs</h2></summary>
 <div class="acc-corps">
 <h3>8 - Je verse un acompte (si besoin)</h3>
 <ul>
@@ -121,10 +121,10 @@
 </div>
 <p class="activite-retour"><a class="boutonContenu back" href="/index.shtml">&lt; Retour</a></p>
 </div>
-</article>
 </div>
 </div>
-</section>
+</div>
+</div>
 <!--#include virtual="/includes/footer.html" -->
 </body>
 </html>

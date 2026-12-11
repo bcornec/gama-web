@@ -92,10 +92,10 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 
 <!--#include virtual="/includes/menu.html" -->
 
-<section id="gama-site-body">
+<div id="gama-site-body">
 <div id="gama-site-container">
 <div id="gama-site-content">
-<article class="activite cat-gama">
+<div class="activite cat-gama">
 <div class="activite-bandeau no-img"></div>
 <div class="gama-conteneur">
 <header class="activite-entete">
@@ -110,10 +110,10 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 </div>
 <p class="activite-retour"><a class="boutonContenu back" href="/index.shtml">&lt; Retour à l'accueil</a></p>
 </div>
-</article>
 </div>
 </div>
-</section>
+</div>
+</div>
 <!--#include virtual="/includes/footer.html" -->
 </body>
 </html>
@@ -471,7 +471,7 @@ def render_plan_du_site(
         open_attr = " open" if meta.get("ouvert", False) else ""
         sections_blocks.append(
             f'<details id="plan-{html.escape(rub_key)}"{open_attr}>'
-            f"<summary>{html.escape(meta['titre'])} ({len(items)})</summary>"
+            f'<summary><h2 class="acc-titre">{html.escape(meta["titre"])} ({len(items)})</h2></summary>'
             f'<div class="acc-corps">'
             f"<ul>" + " ".join(li_lines) + "</ul>"
             f"</div>"
