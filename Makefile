@@ -47,6 +47,10 @@ INCLUDE_PAVES     := $(INCLUDES_DIR)/activites.shtml
 PLAN_SHTML        := $(GAMA_DIR)/plan-du-site.shtml
 SITEMAP_XML       := $(SITE_ROOT)/sitemap.xml
 
+# Env file pour formulaires
+GAMA_ENV_FILE ?= $(HOME)/prj/HelloAsso-GAMA/.env
+export GAMA_ENV_FILE
+
 # Pages écrites à la main (le plan du site les prend en compte)
 STATIC_SHTML := $(filter-out $(BONS_PLANS_PAGE) $(PLAN_SHTML), $(wildcard $(SITE_ROOT)/index.shtml $(GAMA_DIR)/*.shtml))
 
@@ -54,7 +58,7 @@ STATIC_SHTML := $(filter-out $(BONS_PLANS_PAGE) $(PLAN_SHTML), $(wildcard $(SITE
         purge-brouillons clean check-deps publish help
 .DELETE_ON_ERROR:
 
-all: purge-brouillons activites partenaires categories sitemap $(if $(wildcard $(HELLOASSO_JSON)),appliquer)
+all: purge-brouillons activites partenaires categories sitemap $(if $(wildcard $(HELLOASSO_JSON)),formulaires) $(if $(wildcard $(HELLOASSO_JSON)),appliquer)
 
 activites: $(ACTIVITES_SHTML)
 partenaires bons-plans: $(PARTENAIRES_SHTML) $(BONS_PLANS_PAGE)

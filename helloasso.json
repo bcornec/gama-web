@@ -16,85 +16,198 @@
     "plongee": [
       {
         "titre": "Plongée Inscription 2026-2027",
-        "type": "evenement",
-        "url": null,
+        "type": "adhesion",
+        "url": "https://www.helloasso.com/associations/ashpg-interce/adhesions/plongee-inscription-2026-2027",
         "prix": "à partir de 35 €",
         "periode": "du 01/09/2026 au 31/08/2027",
         "source": "annuaire public HelloAsso (Eybens)"
       },
       {
-        "titre": "Sortie fosse Meyzieu - 6 décembre 2026",
+        "titre": "Plongée Sortie Fosse Meyzieu 6 Décembre 2026",
         "type": "evenement",
         "url": "https://www.helloasso.com/associations/ashpg-interce/evenements/plongee-sortie-fosse-meyzieu-6-decembre-2026-2"
+      },
+      {
+        "titre": "Plongée Sortie Marseille 27 au 30 Mai 2027",
+        "type": "evenement",
+        "url": "https://www.helloasso.com/associations/ashpg-interce/evenements/plongee-sortie-marseille-mai-2027"
+      },
+      {
+        "titre": "Sortie plongée de nouvelle année 2027",
+        "type": "evenement",
+        "url": "https://www.helloasso.com/associations/ashpg-interce/evenements/plongee-sortie-plongee-de-nouvelle-annee-2027",
+        "periode": "du 09/01/2027 au 09/01/2027"
+      },
+      {
+        "titre": "Plongée Location de Matériel 2026-2027",
+        "type": "evenement",
+        "url": "https://www.helloasso.com/associations/ashpg-interce/evenements/plongee-location-de-materiel-2026-2027"
+      },
+      {
+        "titre": "Plongée Formations de spécialités 2026-2027",
+        "type": "evenement",
+        "url": "https://www.helloasso.com/associations/ashpg-interce/evenements/plongee-formations-de-specialites-2026-2027"
+      },
+      {
+        "titre": "Plongée Sortie La Ciotat 24-25 Octobre 2026",
+        "type": "evenement",
+        "url": "https://www.helloasso.com/associations/ashpg-interce/evenements/plongee-sortie-la-ciotat-24-25-octobre-2026",
+        "periode": "du 23/10/2026 au 01/12/2026"
+      },
+      {
+        "titre": "Plongée 26-27 Facturations Autres",
+        "type": "evenement",
+        "url": "https://www.helloasso.com/associations/ashpg-interce/evenements/facturation-plongee-26-27-autres",
+        "periode": "du 01/09/2026 au 31/08/2027"
+      },
+      {
+        "titre": "Facturation Plongée 26-27 Egypte",
+        "type": "evenement",
+        "url": "https://www.helloasso.com/associations/ashpg-interce/evenements/facturation-plongee-26-27-egypte",
+        "periode": "du 01/09/2026 au 31/08/2027"
+      },
+      {
+        "titre": "Facturation Plongée 26-27 Bormes",
+        "type": "evenement",
+        "url": "https://www.helloasso.com/associations/ashpg-interce/evenements/facturation-plongee-26-27-bormes",
+        "periode": "du 01/09/2026 au 31/08/2027"
       }
     ],
     "ski-de-fond": [
       {
-        "titre": "Cours 2026-2027",
+        "titre": "Ski de Fond Cours 2026-2027",
         "type": "evenement",
-        "url": "https://www.helloasso.com/associations/ashpg-interce/evenements/ski-de-fond-cours-2026-2027"
+        "url": "https://www.helloasso.com/associations/ashpg-interce/evenements/ski-de-fond-cours-2026-2027",
+        "periode": "du 02/01/2027 au 31/03/2027"
       }
     ],
     "tennis": [
       {
-        "titre": "Terrain et intervenant 2026-2027",
+        "titre": "Tennis 2026-2027 : séances d'entrainement",
         "type": "evenement",
         "url": "https://www.helloasso.com/associations/ashpg-interce/evenements/tennis-terrain-et-intervenant-2026-2027"
+      },
+      {
+        "titre": "Tennis Inscription 2026-2027",
+        "type": "adhesion",
+        "url": "https://www.helloasso.com/associations/ashpg-interce/adhesions/tennis-inscription-2026-2027",
+        "periode": "du 01/09/2026 au 31/08/2027"
       }
     ],
     "guitare": [
       {
-        "titre": "Guitare 2026-2027",
+        "titre": "Guitare Inscription 2026-2027",
         "type": "adhesion",
-        "url": "https://www.helloasso.com/associations/ashpg-interce/adhesions/guitare-2026-2027"
+        "url": "https://www.helloasso.com/associations/ashpg-interce/adhesions/guitare-2026-2027",
+        "periode": "du 01/09/2026 au 31/08/2027"
       }
     ],
     "montagne-ski-rando": [
       {
-        "titre": "Raid hivernal",
+        "titre": "Montagne - Raid hivernal avec Sébastien Escande",
         "type": "evenement",
-        "url": "https://www.helloasso.com/associations/ashpg-interce/evenements/montagne-raid-hivernal"
+        "url": "https://www.helloasso.com/associations/ashpg-interce/evenements/montagne-raid-hivernal",
+        "periode": "du 10/02/2027 au 14/02/2027"
       },
       {
-        "titre": "Raid de printemps",
+        "titre": "Montagne - Raid de printemps avec Marc Vanpé",
         "type": "evenement",
-        "url": "https://www.helloasso.com/associations/ashpg-interce/evenements/montagne-raid-de-printemps"
+        "url": "https://www.helloasso.com/associations/ashpg-interce/evenements/montagne-raid-de-printemps",
+        "periode": "du 03/04/2027 au 07/04/2027"
       },
       {
-        "titre": "Cycle 1000 A",
+        "titre": "Montagne - Cycle 1000A avec Gaétan Boyer et Pascal",
         "type": "evenement",
-        "url": "https://www.helloasso.com/associations/ashpg-interce/evenements/montagne-cycle-1000a"
+        "url": "https://www.helloasso.com/associations/ashpg-interce/evenements/montagne-cycle-1000a",
+        "periode": "du 01/12/2026 au 30/04/2027"
       },
       {
-        "titre": "Cycle 1000 B",
+        "titre": "Montagne - Cycle 1000B avec Aurélien Roche et Josée/Didier",
         "type": "evenement",
-        "url": "https://www.helloasso.com/associations/ashpg-interce/evenements/montagne-cycle-1000b"
+        "url": "https://www.helloasso.com/associations/ashpg-interce/evenements/montagne-cycle-1000b",
+        "periode": "du 01/12/2026 au 30/04/2027"
       },
       {
-        "titre": "Cycle 1200 A",
+        "titre": "Montagne - Cycle 1200A avec Antoine Boyrie ",
         "type": "evenement",
-        "url": "https://www.helloasso.com/associations/ashpg-interce/evenements/montagne-cycle-1200a"
+        "url": "https://www.helloasso.com/associations/ashpg-interce/evenements/montagne-cycle-1200a",
+        "periode": "du 01/12/2026 au 30/04/2027"
       },
       {
-        "titre": "Cycle 1200 B",
+        "titre": "Montagne - Cycle 1200B avec Samuel Blanc et Karim",
         "type": "evenement",
-        "url": "https://www.helloasso.com/associations/ashpg-interce/evenements/montagne-cycle-1200b"
+        "url": "https://www.helloasso.com/associations/ashpg-interce/evenements/montagne-cycle-1200b",
+        "periode": "du 01/12/2026 au 30/04/2027"
       },
       {
-        "titre": "Cycle 1400",
+        "titre": "Montagne - Cycle 1400 avec Marc Vanpé et Michaël",
         "type": "evenement",
-        "url": "https://www.helloasso.com/associations/ashpg-interce/evenements/montagne-cycle-1400"
+        "url": "https://www.helloasso.com/associations/ashpg-interce/evenements/montagne-cycle-1400",
+        "periode": "du 01/12/2026 au 30/04/2027"
       },
       {
-        "titre": "Formation DVA",
+        "titre": "Montagne - Formation DVA (animée par le club)",
         "type": "evenement",
-        "url": "https://www.helloasso.com/associations/ashpg-interce/evenements/montagne-formation-dva"
+        "url": "https://www.helloasso.com/associations/ashpg-interce/evenements/montagne-formation-dva",
+        "periode": "du 17/01/2027 au 17/01/2027"
       },
       {
-        "titre": "Formation nivologie",
+        "titre": "Montagne - Formation Nivologie avec Sébastien Escande",
         "type": "evenement",
-        "url": "https://www.helloasso.com/associations/ashpg-interce/evenements/montagne-formation-nivologie"
+        "url": "https://www.helloasso.com/associations/ashpg-interce/evenements/montagne-formation-nivologie",
+        "periode": "du 13/12/2026 au 13/12/2026"
+      }
+    ],
+    "club-photo-drone": [
+      {
+        "titre": "Club Photo Inscription 2026-2027",
+        "type": "adhesion",
+        "url": "https://www.helloasso.com/associations/ashpg-interce/adhesions/club-photo-inscription-2026-2027",
+        "periode": "du 01/09/2027 au 31/08/2028"
+      }
+    ],
+    "visites-de-musees": [
+      {
+        "titre": "Musée - Visite de la Rétrospective Arcabas (Musée Hébert) 16/01/2027 14h30",
+        "type": "evenement",
+        "url": "https://www.helloasso.com/associations/ashpg-interce/evenements/musee-visite-de-la-retrospective-arcabas-musee-hebert-16-01-2027-14h30",
+        "periode": "du 16/01/2027 au 16/01/2027"
+      }
+    ],
+    "voile": [
+      {
+        "titre": "Voile Solde Sortie du 6 Nov 2026 - Julien Massol",
+        "type": "evenement",
+        "url": "https://www.helloasso.com/associations/ashpg-interce/evenements/voile-solde-sortie-du-6-nov-2026-julien-massol"
+      },
+      {
+        "titre": "Voile Acompte Sortie",
+        "type": "evenement",
+        "url": "https://www.helloasso.com/associations/ashpg-interce/evenements/voile-acompte-sortie"
+      }
+    ],
+    "foot-loisir": [
+      {
+        "titre": "Foot Inscription 2026-2027",
+        "type": "adhesion",
+        "url": "https://www.helloasso.com/associations/ashpg-interce/adhesions/foot-inscription-2026-2027",
+        "periode": "du 01/09/2026 au 31/08/2027"
+      }
+    ],
+    "spectacles-coups-de-coeur": [
+      {
+        "titre": "Spectacles Coup de Coeur 26-27",
+        "type": "evenement",
+        "url": "https://www.helloasso.com/associations/ashpg-interce/evenements/spectacles-coup-de-coeur-26-27"
       }
     ]
-  }
+  },
+  "_non_attribues": [
+    {
+      "titre": "Checkout",
+      "type": "evenement",
+      "url": "https://www.helloasso.com/associations/ashpg-interce/checkout"
+    }
+  ],
+  "ignorer": []
 }

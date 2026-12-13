@@ -3,13 +3,22 @@
 """maj_inscriptions.py : met à jour les inscriptions HelloAsso (billetteries et adhésions,
 publiques ou privées) affichées sur les pages d'activité du site GAMA.
 
-  1. python3 scripts/maj_inscriptions.py formulaires
+  1. python3 scripts/maj_inscriptions.py formulaires [--env /chemin/HelloAsso-GAMA/.env]
        interroge l'API HelloAsso (variables HELLOASSO_CLIENT_ID / HELLOASSO_CLIENT_SECRET, comme
        l'appli Flask), rattache chaque formulaire à son activité d'après son titre, et met à jour
        helloasso.json (que l'on peut aussi corriger à la main : titre, url, prix, periode).
+       Les variables sont lues dans l'environnement ou, à défaut, dans un fichier .env cherché ici :
+       --env, variable GAMA_ENV_FILE, dossier scripts/, racine du site, répertoire courant.
+       Également reprises du .env si présentes : HELLOASSO_ORGANIZATION_SLUG,
+       HELLOASSO_API_BASE (ex. https://api.helloasso.com/v5), HELLOASSO_TOKEN_URL.
   2. python3 scripts/maj_inscriptions.py appliquer
        réécrit les blocs « S'inscrire » des pages d'activité (zones entre repères <!-- helloasso:… -->).
        Le reste des pages n'est pas touché ; relancer le script est sans danger.
+
+Titre affiché pour un formulaire : celui défini dans le .yml de l'activité (formulaire_titre, label
+ou titre, dans helloasso: ou helloasso.activites:) l'emporte sur le titre de la campagne HelloAsso.
+Le rapprochement se fait par l'URL du formulaire ; s'il n'y a qu'un formulaire et un seul titre dans
+le .yml, ils sont associés même sans URL identique. Le bouton reprend « bouton_label » s'il est défini.
 
 À lancer APRÈS generate_activite.py (qui régénère les pages avec les valeurs des .yml) :
   - le bloc « adhésion » n'est réécrit que si helloasso.json contient une adhésion générale ;
@@ -19,6 +28,25 @@ publiques ou privées) affichées sur les pages d'activité du site GAMA.
 Le site est repéré à partir de l'emplacement du script (dossier parent de scripts/) ; --site permet d'en
 indiquer un autre. helloasso.json est lu / écrit à la racine du site par défaut.
 Format de helloasso.json : voir le fichier fourni avec le site.
+Formulaires à ignorer (clé « ignorer » de helloasso.json)
+  Liste d'URL de formulaires HelloAsso à ne jamais afficher sur le site : formulaires privés
+  réservés à quelques personnes, formulaires de test, anciennes campagnes encore actives…
+  Elle se place au premier niveau de helloasso.json, à côté de « activites » :
+
+      "ignorer": [
+        "https://www.helloasso.com/associations/ashpg-interce/evenements/un-formulaire-a-masquer",
+        "https://www.helloasso.com/associations/ashpg-interce/adhesions/un-autre-formulaire"
+      ],
+
+  - URL : adresse publique du formulaire (champ « url » de l'API ou barre d'adresse du
+    navigateur) ; majuscules, « / » final et paramètres « ?… » sont sans importance.
+  - « formulaires » : ces formulaires ne sont plus rattachés à aucune activité et sont retirés
+    de « activites » s'ils y figuraient ; la liste « ignorer » est conservée telle quelle.
+  - « appliquer » : ces formulaires ne sont jamais affichés, même si « formulaires » n'a pas été
+    relancé. Si tous les formulaires d'une activité sont ignorés, le bloc issu du .yml est gardé.
+  - Pour réafficher un formulaire : retirer son URL de la liste, puis relancer « formulaires »
+    et « appliquer ».
+  Une campagne qui ne sert plus du tout est plutôt à désactiver sur HelloAsso.
 """
 import argparse
 import glob
@@ -42,6 +70,45 @@ DEFAULT_ORG_URL = "https://www.helloasso.com/associations/ashpg-interce"
 
 def _e(s):
     return _html.escape(str(s), quote=True)
+
+
+# -- fichier .env (même format que pour l'appli Flask HelloAsso-GAMA) --------------
+def lire_dotenv(chemin):
+    """Lit un .env (KEY=valeur, guillemets, commentaires # en début ou fin de ligne)."""
+    valeurs = {}
+    with open(chemin, encoding="utf-8") as fh:
+        for ligne in fh:
+            ligne = ligne.strip()
+            if not ligne or ligne.startswith("#"):
+                continue
+            if ligne.startswith("export "):
+                ligne = ligne[7:].lstrip()
+            if "=" not in ligne:
+                continue
+            cle, val = (x.strip() for x in ligne.split("=", 1))
+            if val[:1] in ("'", '"'):
+                fin = val.find(val[0], 1)
+                val = val[1:fin] if fin > 0 else val[1:]
+            else:
+                val = re.split(r"\s+#", val, maxsplit=1)[0].strip()
+            valeurs[cle] = val
+    return valeurs
+
+
+def charger_env(chemin_cli=None):
+    """Complète os.environ avec le premier .env trouvé (l'environnement garde la priorité).
+    Retourne le chemin du .env lu, ou None."""
+    candidats = [chemin_cli, os.getenv("GAMA_ENV_FILE"),
+                 Path(__file__).resolve().parent / ".env", RACINE / ".env", Path.cwd() / ".env"]
+    if chemin_cli and not os.path.isfile(chemin_cli):
+        sys.exit(f"Fichier .env introuvable : {chemin_cli}")
+    for c in candidats:
+        if c and os.path.isfile(c):
+            for cle, val in lire_dotenv(c).items():
+                if val != "" and not os.getenv(cle):
+                    os.environ[cle] = val
+            return str(c)
+    return None
 
 
 def org_url(ha):
@@ -101,6 +168,8 @@ def _activity_region_corps(ha, slug, had_cms_registration=False):
         return ""
 
     def label(f):
+        if f.get("bouton"):
+            return f["bouton"]
         return "Adhérer à l'activité sur HelloAsso" if f.get("type") == "adhesion" else "S'inscrire sur HelloAsso"
 
     def infos(f):
@@ -178,7 +247,7 @@ def activite_de(titre, slug_formulaire=""):
 # -- API ------------------------------------------------------------------
 def jeton(client_id, client_secret):
     import requests
-    r = requests.post(f"{API}/oauth2/token",
+    r = requests.post(os.getenv("HELLOASSO_TOKEN_URL") or f"{API}/oauth2/token",
                       data={"client_id": client_id, "client_secret": client_secret, "grant_type": "client_credentials"},
                       headers={"Content-Type": "application/x-www-form-urlencoded"}, timeout=30)
     r.raise_for_status()
@@ -189,8 +258,9 @@ def lire_formulaires(org, token):
     """Tous les formulaires de l'association (publics et privés), avec pagination."""
     import requests
     out, params = [], {"pageSize": 100}
+    base = (os.getenv("HELLOASSO_API_BASE") or f"{API}/v5").rstrip("/")   # comme dans le .env : …/v5
     while True:
-        r = requests.get(f"{API}/v5/organizations/{org}/forms", params=params,
+        r = requests.get(f"{base}/organizations/{org}/forms", params=params,
                          headers={"Authorization": f"Bearer {token}"}, timeout=60)
         r.raise_for_status()
         data = r.json()
@@ -224,11 +294,19 @@ def fusionner(ha, formulaires, org, purger=False):
     ha["_non_attribues"] = []
     candidats_adhesion = []
     vus = set()
+    ignores = {_url_norm(u) for u in ha.setdefault("ignorer", [])}
+    # retire aussi les entrées déjà présentes qui sont désormais ignorées
+    for act, liste in list(ha["activites"].items()):
+        ha["activites"][act] = [e for e in liste if _url_norm(e.get("url")) not in ignores]
+        if not ha["activites"][act]:
+            del ha["activites"][act]
     for f in formulaires:
         if f.get("state") in ("Draft", "Disabled"):
             continue
         url = url_publique(org, f)
         if not url or f.get("formType") in ("Donation", "Crowdfunding"):
+            continue
+        if _url_norm(url) in ignores:
             continue
         vus.add(url)
         titre = f.get("title") or f.get("formSlug")
@@ -271,6 +349,83 @@ def region(texte, nom, contenu):
     return rx.sub(lambda m: m.group(1) + contenu + m.group(2), texte, count=1)
 
 
+# Libellés de bouton génériques : ce ne sont pas des titres de formulaire
+LIBELLES_GENERIQUES = ("s'inscrire sur HelloAsso", "voir les inscriptions")
+
+
+def _url_norm(u):
+    return (u or "").strip().split("?")[0].split("#")[0].rstrip("/").lower()
+
+
+def titres_yml(racine, slug):
+    """Titres de formulaires définis dans activites/<slug>.yml.
+    Retourne ([(titre, url_normalisée_ou_""), ...], bouton_label_ou_None)."""
+    chemin = Path(racine) / "activites" / f"{slug}.yml"
+    if not chemin.is_file():
+        return [], None
+    try:
+        import yaml
+    except ImportError:
+        print("  (PyYAML absent : titres des .yml ignorés)", file=sys.stderr)
+        return [], None
+    try:
+        data = yaml.safe_load(chemin.read_text(encoding="utf-8")) or {}
+    except Exception as e:
+        print(f"  {chemin.name} illisible ({e}) : titre HelloAsso conservé", file=sys.stderr)
+        return [], None
+    ha_yml = data.get("helloasso") or {}
+    if not isinstance(ha_yml, dict):
+        return [], None
+
+    def entree(d):
+        t = str(d.get("formulaire_titre") or d.get("label") or d.get("titre") or "").strip()
+        u = str(d.get("activite_url") or d.get("url") or "").strip()
+        if t and not any(g in sans_accents(t) for g in LIBELLES_GENERIQUES):
+            return (t, _url_norm(u))
+        return None
+
+    brut = ha_yml.get("activites")
+    candidats = []
+    if isinstance(brut, list):
+        candidats = [entree(x) for x in brut if isinstance(x, dict)]
+    elif isinstance(brut, dict):
+        candidats = [entree(brut)]
+    if not any(candidats):   # ancien format : activite_url (chaîne ou liste) + formulaire_titre
+        legacy_titre = ha_yml.get("formulaire_titre")
+        urls = ha_yml.get("activite_url")
+        urls = urls if isinstance(urls, list) else [urls]
+        for u in urls:
+            if isinstance(u, dict):
+                d = dict(u)
+                d.setdefault("formulaire_titre", legacy_titre)
+                candidats.append(entree(d))
+            else:
+                candidats.append(entree({"formulaire_titre": legacy_titre, "url": u or ""}))
+    bouton = str(ha_yml.get("bouton_label") or "").strip() or None
+    return [c for c in candidats if c], bouton
+
+
+def formulaires_page(ha, racine, slug):
+    """Formulaires de l'activité avec, si le .yml en définit, son titre à la place de celui de HelloAsso
+    (copie : helloasso.json n'est pas modifié)."""
+    ignores = {_url_norm(u) for u in (ha.get("ignorer") or [])}
+    forms = [dict(f) for f in ((ha.get("activites") or {}).get(slug) or [])
+             if _url_norm(f.get("url")) not in ignores]
+    titres, bouton = titres_yml(racine, slug)
+    par_url = {u: t for t, u in titres if u}
+    for f in forms:
+        t = par_url.get(_url_norm(f.get("url")))
+        if t:
+            f["titre"] = t
+        if bouton:
+            f["bouton"] = bouton
+    if len(forms) == 1 and len(titres) == 1 and not par_url.get(_url_norm(forms[0].get("url"))):
+        forms[0]["titre"] = titres[0][0]
+    # adhésions d'abord, puis billetteries (tri stable : l'ordre de helloasso.json est gardé dans chaque groupe)
+    forms.sort(key=lambda f: 0 if f.get("type") == "adhesion" else 1)
+    return forms
+
+
 def lire_region(texte, nom):
     m = re.search(rf"<!-- helloasso:{nom}:debut -->\n(.*?)\n<!-- helloasso:{nom}:fin -->", texte, re.S)
     return m.group(1) if m else ""
@@ -291,8 +446,11 @@ def appliquer(ha, racine, simulation=False):
         if adhesion_connue:
             garde_enfants = "Enfants d'adhérents" in lire_region(t, "adhesion")   # message posé par le .yml
             n = region(n, "adhesion", adhesion_region(ha, slug, titre, garde_enfants))
-        if (ha.get("activites") or {}).get(slug):
-            n = region(n, "activite", activity_region(ha, slug))
+        forms = formulaires_page(ha, racine, slug)
+        if forms:   # sinon (aucun formulaire ou tous ignorés) : le bloc du .yml est conservé
+            ha_page = dict(ha, activites=dict(ha.get("activites") or {}))
+            ha_page["activites"][slug] = forms
+            n = region(n, "activite", activity_region(ha_page, slug))
             # formulaire connu : plus de bouton e-mail de secours
             n = re.sub(r'<a class="boutonContenu fallback"[^>]*>.*?</a>', "", n, flags=re.S)
             n = n.replace('<div class="boutons autres"></div>\n', "")
@@ -310,7 +468,10 @@ def main():
                                 formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = p.add_subparsers(dest="cmd", required=True)
     f = sub.add_parser("formulaires", help="lit les formulaires sur HelloAsso et met à jour helloasso.json")
-    f.add_argument("--org", default=os.getenv("HELLOASSO_ORGANIZATION_SLUG", "ashpg-interce"))
+    f.add_argument("--org", default=None,
+                   help="slug de l'association (défaut : HELLOASSO_ORGANIZATION_SLUG, sinon ashpg-interce)")
+    f.add_argument("--env", default=None,
+                   help="fichier .env à lire (défaut : GAMA_ENV_FILE, puis scripts/.env, <racine>/.env, ./.env)")
     f.add_argument("--json", type=Path, default=None, help="défaut : <racine>/helloasso.json")
     f.add_argument("--purger", action="store_true", help="retire du JSON les formulaires qui n'existent plus sur HelloAsso")
     a = sub.add_parser("appliquer", help="réécrit les blocs d'inscription des pages d'après helloasso.json")
@@ -323,9 +484,14 @@ def main():
     args.json = args.json or racine / "helloasso.json"
     ha = json.load(open(args.json, encoding="utf-8")) if os.path.exists(args.json) else {}
     if args.cmd == "formulaires":
+        env_lu = charger_env(args.env)
+        if env_lu:
+            print("Variables complétées depuis", env_lu)
+        args.org = args.org or os.getenv("HELLOASSO_ORGANIZATION_SLUG") or "ashpg-interce"
         cid, secret = os.getenv("HELLOASSO_CLIENT_ID"), os.getenv("HELLOASSO_CLIENT_SECRET")
         if not (cid and secret):
-            sys.exit("Variables HELLOASSO_CLIENT_ID et HELLOASSO_CLIENT_SECRET à renseigner (comme pour l'appli Flask).")
+            sys.exit("Variables HELLOASSO_CLIENT_ID et HELLOASSO_CLIENT_SECRET à renseigner : dans l'environnement "
+                     "ou dans le .env de l'appli Flask (--env /chemin/.env ou GAMA_ENV_FILE=/chemin/.env).")
         formulaires = lire_formulaires(args.org, jeton(cid, secret))
         ha = fusionner(ha, formulaires, args.org, args.purger)
         json.dump(ha, open(args.json, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
