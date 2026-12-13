@@ -1,59 +1,34 @@
-# Fichier YAML généré en mode Markdown depuis tennis.html
+# Fichier YAML en mode Markdown
 titre: "Tennis"
 categorie: sports-outdoor
 libelle: Tennis
 ordre: 20
-accroche: "LE TENNIS SOUS TOUTES SES FORMEs"
+accroche: "LE TENNIS SOUS TOUTES SES FORMES"
 bandeau: /images/Tennis_2000x260.jpg
-email_contact: contact_at_assoc-gama.fr
+email_contact: yann.busch_at_hp.com
 adhesion_enfants_gratuite: false
 
 helloasso:
   adhesion_url: https://www.helloasso.com/associations/ashpg-interce/adhesions/adhesion-2026-2027-1
   activite_url: https://www.helloasso.com/associations/ashpg-interce/evenements/tennis-terrain-et-intervenant-2026-2027
-  formulaire_titre: "Terrain et intervenant 2026-2027"
+  #formulaire_titre: "Tennis 2026-2027"
   bouton_label: "S'inscrire sur HelloAsso"
 
 descriptif: |
-  L'activité tennis se décline de façons multiples : du loisir à la compétition, en passant par des leçons et des stages.
+  L'activité tennis vous donne la possibilité de suivre un entrainement hebdomadaire tout le long de l’année avec un professeur diplômé, pour vous faire progresser vers votre objectif sportif.
 
-  **Pratique libre**
-
-  Une adhésion supplémentaire permet l'accès aux terrains couverts du TC Echirolles, dans certaines plages horaires.
-
-  **Activités encadrées**
-
-  Les cours hebdomadaires par trimestre.
-
-  Vous pouvez perfectionner votre niveau de tennis par des séances d'entainement encadrées par un professeur en groupe de 3, 4 ou 5 personnes
-
-  - durant tout un trimestre - 9 séances - 12 h de cours entre midi et deux.
-
-  Lieu : Seyssins
-
-  Les stages d'été le soir
-
-  -Durant une semaine pendant l'été - 7 séances soit 7 h 30 de cours, de 17 h-18h30 ou de 18h30-20h
-
-  Lieu : terrain de tennis de GAMA
-
-  Compétition
-
-  Vous rejoignez une équipe constituée de joueurs volontaires et vous souhaitez représenter GAMA dans le championnat corporatif de l'Isère.
+  Les cours hebdomadaires d’1h20 vous permettent de perfectionner votre niveau de tennis, par des séances d'entrainement encadrées par notre professeur diplômé, en groupe de 3, 4 ou 5 personnes.
 
 tarifs: |
   Adhésion à GAMA nécessaire ([adhérer en ligne](https://www.helloasso.com/associations/ashpg-interce/adhesions/adhesion-2026-2027-1)).
 
-  | Adhésion annuelle * | 10 € |
-  | --- | --- |
-  | Licence FFT | 33 € |
-  | Prestation TC Echirolles | 120 € |
+  Adhésion annuelle : la cotisation annuelle de 80€ inclut la location du terrain de tennis de la ligue.
 
-  * la cotisation annuelle de 10 euros, donne droit à l’utilisation du terrain de tennis
+  Licence FFT : 33 €
+
+  Puis le règlement des séances effectivement faites se fait à la fin de chaque trimestre, selon le bilan individuel.
 
 infos-pratiques: |
-  **Conditions :**
-
   Professeur : Laurent Bassini
 
   Tous niveaux acceptés.
@@ -62,15 +37,11 @@ infos-pratiques: |
 
   **Horaires / Lieu :**
 
-  **Echirolles**
+    • Les cours se déroulent à l’heure du déjeuner les lundis, mardis, jeudis ou vendredis, selon le choix et/ou niveau de chacun.
 
-  Un accord donne accès au 4 cours couverts et 4 cours extérieurs du club de Tennis d'Echirolles entre 11h30 et 14h30 en semaine, moyennant une cotisation annuelle supplémentaire de 120 €
-
-  **Gymnase de la Ligue FFT à Seyssins**
-
-  Pour les cours hebdomadaires
+    • Lieu : Seyssins – Terrains couverts de la ligue Auvergne Rhône Alpes
 
 contact: |
-  Une question sur **Tennis** ? Écrivez-nous.
+  Une question sur **Tennis** ?
 
-  <p><a class="boutonContenu" href="mailto:contact_at_assoc-gama.fr?subject=Tennis%20-%20demande%20d%27information">Contacter GAMA par e-mail</a></p>
+  <p><a class="boutonContenu" href="mailto:yann.busch_at_hp.com?subject=Tennis%20-%20demande%20d%27information">Écrivez à notre RA (Responsable de l'Activité) par e-mail</a></p>
