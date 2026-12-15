@@ -222,7 +222,7 @@ KEYWORDS = {
     "karate-do": ["karate"], "yoga": ["yoga"], "tai-chi": ["tai chi", "taichi"],
     "hit-et-forme": ["hit et forme", "hit forme", "hit"], "golf": ["golf"], "voile": ["voile"],
     "escalade": ["escalade"], "couture": ["couture"], "apiculture": ["apiculture", "abeille"],
-    "ludotheque": ["ludotheque"], "club-photo-drone": ["photo", "drone"],
+    "ludotheque": ["ludotheque"], "club-photo": ["photo", "drone"],
     "impression-oasis": ["oasis", "impression"], "athletic-club": ["athletic", "course a pied"],
     "harmonisation-energetique": ["harmonisation", "energetique"], "massage": ["massage"],
     "pret-de-materiel-bricolage": ["bricolage", "pret de materiel"],
