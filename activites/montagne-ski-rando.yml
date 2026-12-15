@@ -10,7 +10,7 @@ adhesion_enfants_gratuite: false
 
 helloasso:
   adhesion_url: https://www.helloasso.com/associations/ashpg-interce/adhesions/adhesion-2026-2027-1
-  activite_url: https://www.helloasso.com/associations/ashpg-interce
+  #activite_url: https://www.helloasso.com/associations/ashpg-interce
   evenements:
     - titre: "Raid hivernal"
       url: "https://www.helloasso.com/associations/ashpg-interce/evenements/montagne-raid-hivernal"
@@ -30,6 +30,7 @@ helloasso:
       url: "https://www.helloasso.com/associations/ashpg-interce/evenements/montagne-formation-dva"
     - titre: "Formation nivologie"
       url: "https://www.helloasso.com/associations/ashpg-interce/evenements/montagne-formation-nivologie"
+  masquer_prives: true
   bouton_autre_label: "Je contacte le RA"
   bouton_autre_url: "mailto:michael.trehoust_at_hpe.com"
 
@@ -42,7 +43,7 @@ descriptif: |
 
   -Ski de randonnée Journée - weekend - raid
 
-  -Formation sécurité en ski de randonnée
+  -Formation sécurité nivologie en ski de randonnée
 
   Inscriptions aux différentes sorties dès le 3 décembre 2026 via [HelloAsso]("https://www.helloasso.com/associations/ashpg-interce).
 
@@ -57,13 +58,13 @@ tarifs: |
 
   | **Type de sortie** | **Nombre de participants** | **Tarif** |
   | --- | --- | --- |
-  | **Cool 1000** | **7** | **60 € la journée** |
-  | **Evasion 1200** | **7** | **60 € la journée** |
-  | **Evasion 1400** | **7** | **60 € la journée** |
-  | **Raid Printemps** | **6** | **420 € le séjour** |
-  | **Raid Hivernal** | **6** | **504 € le séjour** |
-  | **Formation DVA** | **16** | **10 € la journée** |
-  | **Formation sécurité** | **6 à 8** | **70 € la journée** |
+  | **Formation DVA** | **16** | **15 € la journée** |
+  | **Formation sécurité nivologie** | **6 à 8** | **76 € la journée** |
+  | **Cool 1000 (2 groupes)** | **7** | **66 € la journée** |
+  | **Evasion 1200 (2 groupes)** | **7** | **66 € la journée** |
+  | **Evasion 1400** | **7** | **66 € la journée** |
+  | **Raid Hivernal** | **6** | **440 € le séjour** |
+  | **Raid Printemps** | **5** | **440 € le séjour** |
 
 infos-pratiques: |
   La préparation de la sortie se fait directement en contact avec le responsable de la sortie par mail ou téléphone, il peut vous proposer une visio conférence pour la préparation de la sortie.
@@ -72,7 +73,7 @@ infos-pratiques: |
 
   **Pour tous renseignements** contacter le responsable de l'activité : [michael.trehoust_at_hpe.com](mailto:michael.trehoust_at_hpe.com)
 
-  **Pour toutes inscriptions** contacter le responsable de la sortie mentionnée dans le programme.
+  **Pour toutes inscriptions** contacter le responsable de la sortie, mentionné dans le programme disponible sur le <a href="http://montagnehp.free.fr/blog/">blog</a>.
 
 contact: |
   Une question sur **Montagne ski rando** ? Écrivez-nous.
