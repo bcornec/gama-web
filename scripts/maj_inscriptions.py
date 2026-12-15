@@ -6,7 +6,9 @@ publiques ou privées) affichées sur les pages d'activité du site GAMA.
   1. python3 scripts/maj_inscriptions.py formulaires [--env /chemin/HelloAsso-GAMA/.env]
        interroge l'API HelloAsso (variables HELLOASSO_CLIENT_ID / HELLOASSO_CLIENT_SECRET, comme
        l'appli Flask), rattache chaque formulaire à son activité d'après son titre, et met à jour
-       helloasso.json (que l'on peut aussi corriger à la main : titre, url, prix, periode).
+       helloasso.json (que l'on peut aussi corriger à la main : titre, url, prix).
+       La période (« periode ») est reprise des dates HelloAsso à chaque lancement ; pour afficher
+       un autre texte, ajouter « periode_manuelle » à l'entrée, qui n'est jamais écrasée.
        Les variables sont lues dans l'environnement ou, à défaut, dans un fichier .env cherché ici :
        --env, variable GAMA_ENV_FILE, dossier scripts/, racine du site, répertoire courant.
        Également reprises du .env si présentes : HELLOASSO_ORGANIZATION_SLUG,
@@ -19,6 +21,13 @@ Titre affiché pour un formulaire : celui défini dans le .yml de l'activité (f
 ou titre, dans helloasso: ou helloasso.activites:) l'emporte sur le titre de la campagne HelloAsso.
 Le rapprochement se fait par l'URL du formulaire ; s'il n'y a qu'un formulaire et un seul titre dans
 le .yml, ils sont associés même sans URL identique. Le bouton reprend « bouton_label » s'il est défini.
+
+Formulaires privés : « formulaires » marque « prive: true » dans helloasso.json les formulaires dont
+l'état HelloAsso est « Private » (accessibles seulement par leur lien). Une activité qui ne veut pas
+les afficher ajoute dans son .yml :
+    helloasso:
+      masquer_prives: true
+Les autres activités continuent d'afficher leurs formulaires privés.
 
 À lancer APRÈS generate_activite.py (qui régénère les pages avec les valeurs des .yml) :
   - le bloc « adhésion » n'est réécrit que si helloasso.json contient une adhésion générale ;
@@ -173,7 +182,7 @@ def _activity_region_corps(ha, slug, had_cms_registration=False):
         return "Adhérer à l'activité sur HelloAsso" if f.get("type") == "adhesion" else "S'inscrire sur HelloAsso"
 
     def infos(f):
-        return " · ".join(x for x in (f.get("prix"), f.get("periode")) if x)
+        return " · ".join(x for x in (f.get("prix"), f.get("periode_manuelle") or f.get("periode")) if x)
 
     if len(forms) == 1:
         f = forms[0]
@@ -283,7 +292,13 @@ def periode(f):
         m = re.match(r"(\d{4})-(\d{2})-(\d{2})", d or "")
         return f"{m.group(3)}/{m.group(2)}/{m.group(1)}" if m else None
     a, b = jj(f.get("startDate")), jj(f.get("endDate"))
-    return f"du {a} au {b}" if a and b else None
+    if a and b:
+        return f"le {a}" if a == b else f"du {a} au {b}"
+    if a:
+        return f"à partir du {a}"
+    if b:
+        return f"jusqu'au {b}"
+    return None
 
 
 def fusionner(ha, formulaires, org, purger=False):
@@ -326,9 +341,18 @@ def fusionner(ha, formulaires, org, purger=False):
             existant = {}
             liste.append(existant)
         existant.update({"titre": titre, "type": type_, "url": url})
+        if f.get("state") == "Private":
+            existant["prive"] = True
+        else:
+            existant.pop("prive", None)
+        # Dates toujours reprises de HelloAsso (pour un texte fixe : clé « periode_manuelle »)
         p = periode(f)
-        if p and not existant.get("periode"):
+        if p:
+            if existant.get("periode") and existant["periode"] != p:
+                print(f"  dates mises à jour : {titre} : {existant['periode']} -> {p}")
             existant["periode"] = p
+        else:
+            existant.pop("periode", None)
     if candidats_adhesion:
         candidats_adhesion.sort(reverse=True)
         _, titre, url = candidats_adhesion[0]
@@ -362,20 +386,20 @@ def titres_yml(racine, slug):
     Retourne ([(titre, url_normalisée_ou_""), ...], bouton_label_ou_None)."""
     chemin = Path(racine) / "activites" / f"{slug}.yml"
     if not chemin.is_file():
-        return [], None
+        return [], None, False
     try:
         import yaml
     except ImportError:
         print("  (PyYAML absent : titres des .yml ignorés)", file=sys.stderr)
-        return [], None
+        return [], None, False
     try:
         data = yaml.safe_load(chemin.read_text(encoding="utf-8")) or {}
     except Exception as e:
         print(f"  {chemin.name} illisible ({e}) : titre HelloAsso conservé", file=sys.stderr)
-        return [], None
+        return [], None, False
     ha_yml = data.get("helloasso") or {}
     if not isinstance(ha_yml, dict):
-        return [], None
+        return [], None, False
 
     def entree(d):
         t = str(d.get("formulaire_titre") or d.get("label") or d.get("titre") or "").strip()
@@ -402,7 +426,8 @@ def titres_yml(racine, slug):
             else:
                 candidats.append(entree({"formulaire_titre": legacy_titre, "url": u or ""}))
     bouton = str(ha_yml.get("bouton_label") or "").strip() or None
-    return [c for c in candidats if c], bouton
+    masquer_prives = ha_yml.get("masquer_prives") is True
+    return [c for c in candidats if c], bouton, masquer_prives
 
 
 def formulaires_page(ha, racine, slug):
@@ -411,7 +436,9 @@ def formulaires_page(ha, racine, slug):
     ignores = {_url_norm(u) for u in (ha.get("ignorer") or [])}
     forms = [dict(f) for f in ((ha.get("activites") or {}).get(slug) or [])
              if _url_norm(f.get("url")) not in ignores]
-    titres, bouton = titres_yml(racine, slug)
+    titres, bouton, masquer_prives = titres_yml(racine, slug)
+    if masquer_prives:
+        forms = [f for f in forms if not f.get("prive")]
     par_url = {u: t for t, u in titres if u}
     for f in forms:
         t = par_url.get(_url_norm(f.get("url")))
