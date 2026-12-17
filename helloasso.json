@@ -38,7 +38,7 @@
         "titre": "Sortie plongée de nouvelle année 2027",
         "type": "evenement",
         "url": "https://www.helloasso.com/associations/ashpg-interce/evenements/plongee-sortie-plongee-de-nouvelle-annee-2027",
-        "periode": "le 09/01/2027",
+        "periode": "le 10/01/2027",
         "prive": true
       },
       {
@@ -86,6 +86,13 @@
         "type": "evenement",
         "url": "https://www.helloasso.com/associations/ashpg-interce/evenements/plongee-sortie-colera-juillet-2027",
         "periode": "du 09/07/2027 au 14/07/2027"
+      },
+      {
+        "titre": "Plongée Sortie Banyuls  24-28 Juin 2027",
+        "type": "evenement",
+        "url": "https://www.helloasso.com/associations/ashpg-interce/evenements/plongee-sortie-banyuls-24-28-juin-2027",
+        "prive": true,
+        "periode": "du 24/06/2027 au 28/06/2027"
       }
     ],
     "ski-de-fond": [
@@ -235,7 +242,7 @@
         "titre": "Club Photo Inscription 2026-2027",
         "type": "adhesion",
         "url": "https://www.helloasso.com/associations/ashpg-interce/adhesions/club-photo-inscription-2026-2027",
-        "periode": "du 01/09/2027 au 31/08/2028",
+        "periode": "du 01/09/2026 au 31/08/2027",
         "prive": true
       }
     ]
