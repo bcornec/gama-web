@@ -81,32 +81,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 <button type="button" id="acc-toggle-all" hidden>Tout déplier</button>
 </div>
 <div class="accordeon">
-<details id="descriptif" open>
-<summary><h2 class="acc-titre">Descriptif</h2></summary>
-<div class="acc-corps">
-{descriptif_html}
-{documents_html}
-</div>
-</details>
-<details id="tarifs">
-<summary><h2 class="acc-titre">Tarifs</h2></summary>
-<div class="acc-corps">
-{tarifs_html}
-</div>
-</details>
-<details id="infos-pratiques">
-<summary><h2 class="acc-titre">Infos pratiques</h2></summary>
-<div class="acc-corps">
-{infos_pratiques_html}
-</div>
-</details>
-<details id="contact">
-<summary><h2 class="acc-titre">Contact</h2></summary>
-<div class="acc-corps">
-{contact_html}
-</div>
-</details>
-</div>
+{acc_descriptif}{acc_tarifs}{acc_infos}{acc_contact}</div>
 
 <section class="activite-inscription" id="inscription">
 <!-- Ancienne inscription via le CMS : /com/page/1584 (remplacée par HelloAsso). -->
@@ -230,6 +205,17 @@ def _simple_markdown_to_html(md_text: str) -> str:
     flush_para()
     close_lists()
     return "\n".join(out)
+
+
+def bloc_accordeon(ident: str, titre: str, corps: str, ouvert: bool = False) -> str:
+    """Accordéon <details> ; chaîne vide (ni titre ni cadre) si le contenu est vide."""
+    corps = (corps or "").strip()
+    if not corps:
+        return ""
+    ouvert_attr = " open" if ouvert else ""
+    return (f'<details id="{ident}"{ouvert_attr}>\n'
+            f'<summary><h2 class="acc-titre">{titre}</h2></summary>\n'
+            f'<div class="acc-corps">\n{corps}\n</div>\n</details>\n')
 
 
 def render_block_html(block_value, default_html: str = "") -> str:
@@ -458,7 +444,14 @@ def generate_shtml_from_yaml(
     else:
         info_enfants_helloasso = ""
 
+    # Accordéons : un bloc sans contenu n'est pas affiché du tout (ni titre ni cadre)
+    acc_descriptif = bloc_accordeon("descriptif", "Descriptif", f"{descriptif_html}\n{documents_html}", ouvert=True)
+    acc_tarifs = bloc_accordeon("tarifs", "Tarifs", tarifs_html)
+    acc_infos = bloc_accordeon("infos-pratiques", "Infos pratiques", infos_pratiques_html)
+    acc_contact = bloc_accordeon("contact", "Contact", contact_html)
+
     rendered = HTML_TEMPLATE.format(
+        acc_descriptif=acc_descriptif, acc_tarifs=acc_tarifs, acc_infos=acc_infos, acc_contact=acc_contact,
         meta_description=meta_description,
         titre_escaped=titre_escaped,
         slug=html.escape(slug),

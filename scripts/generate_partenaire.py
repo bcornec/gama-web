@@ -71,32 +71,7 @@ PARTNER_HTML_TEMPLATE = """<!DOCTYPE html>
 <button type="button" id="acc-toggle-all" hidden>Tout déplier</button>
 </div>
 <div class="accordeon">
-<details id="descriptif" open>
-<summary><h2 class="acc-titre">Descriptif de l'offre</h2></summary>
-<div class="acc-corps">
-{descriptif_bloc_html}
-{documents_html}
-</div>
-</details>
-<details id="avantages">
-<summary><h2 class="acc-titre">Remises &amp; avantages</h2></summary>
-<div class="acc-corps">
-{avantages_html}
-</div>
-</details>
-<details id="modalites">
-<summary><h2 class="acc-titre">Modalités &amp; conditions</h2></summary>
-<div class="acc-corps">
-{modalites_html}
-</div>
-</details>
-<details id="contact">
-<summary><h2 class="acc-titre">Contact &amp; accès</h2></summary>
-<div class="acc-corps">
-{contact_html}
-</div>
-</details>
-</div>
+{acc_descriptif}{acc_avantages}{acc_modalites}{acc_contact}</div>
 
 <section class="activite-inscription" id="offre">
 <h2>Profiter de ce bon plan</h2>
@@ -247,6 +222,17 @@ def _simple_markdown_to_html(md_text: str) -> str:
     flush_para()
     close_lists()
     return "\n".join(out)
+
+
+def bloc_accordeon(ident: str, titre: str, corps: str, ouvert: bool = False) -> str:
+    """Accordéon <details> ; chaîne vide (ni titre ni cadre) si le contenu est vide."""
+    corps = (corps or "").strip()
+    if not corps:
+        return ""
+    ouvert_attr = " open" if ouvert else ""
+    return (f'<details id="{ident}"{ouvert_attr}>\n'
+            f'<summary><h2 class="acc-titre">{titre}</h2></summary>\n'
+            f'<div class="acc-corps">\n{corps}\n</div>\n</details>\n')
 
 
 def render_block_html(block_value, default_html: str = "") -> str:
@@ -468,7 +454,14 @@ def generate_partner_shtml(yaml_path: Path, output_path: Path | None = None, ret
     else:
         action_principale_html = '<a class="lien-ancre" href="#offre">Profiter de l\'offre &darr;</a>'
 
+    # Accordéons : un bloc sans contenu n'est pas affiché du tout (ni titre ni cadre)
+    acc_descriptif = bloc_accordeon("descriptif", "Descriptif de l'offre", f"{descriptif_bloc_html}\n{documents_html}", ouvert=True)
+    acc_avantages = bloc_accordeon("avantages", "Remises &amp; avantages", avantages_html)
+    acc_modalites = bloc_accordeon("modalites", "Modalités &amp; conditions", modalites_html)
+    acc_contact = bloc_accordeon("contact", "Contact &amp; accès", contact_html)
+
     rendered = PARTNER_HTML_TEMPLATE.format(
+        acc_descriptif=acc_descriptif, acc_avantages=acc_avantages, acc_modalites=acc_modalites, acc_contact=acc_contact,
         meta_description=meta_description,
         titre_escaped=titre_escaped,
         slug=html.escape(slug),
