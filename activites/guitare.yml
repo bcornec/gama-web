@@ -1,4 +1,4 @@
-title: Guitare
+titre: Guitare
 accroche: VIVEZ LA GUITARE à PLUSIEURS !
 categorie: culture
 libelle: Guitare
@@ -32,16 +32,6 @@ sections:
 
     Mesures sanitaires : être détenteur d'un pass sanitaire et le port du masque est recommandé.
   contact: |
-    Une question sur **Guitare** ? Écrivez-nous.
+    Une question sur **Guitare** ? [Écrivez-nous](mailto:olivier.fauvet_at_dxc.com?subject=Guitare%20-%20demande%20d%27information).
 
-    [Contacter GAMA par e-mail](mailto:contact_at_assoc-gama.fr?subject=Guitare%20-%20demande%20d%27information)
-inscription:
-  adhesion_helloasso: https://www.helloasso.com/associations/ashpg-interce/adhesions/adhesion-2026-2027-1
-  activite_helloasso:
-    titre: Guitare 2026-2027
-    label: Adhérer à l'activité sur HelloAsso
-    url: https://www.helloasso.com/associations/ashpg-interce/adhesions/guitare-2026-2027
-  autres:
-    - label: Contacter le responsable de l'activité
-      url: mailto:olivier.fauvet_at_dxc.com
 retour: culture.html

@@ -1,4 +1,4 @@
-title: Apiculture
+titre: Apiculture
 accroche: vENEZ DeCOUVRIR LE MONDE MERVEILLEUX DES ABEILLES
 categorie: loisirs-outdoor
 libelle: Apiculture
@@ -41,9 +41,4 @@ sections:
     Une question sur **Apiculture** ? Écrivez-nous.
 
     [Contacter GAMA par e-mail](mailto:contact_at_assoc-gama.fr?subject=Apiculture%20-%20demande%20d%27information)
-inscription:
-  adhesion_helloasso: https://www.helloasso.com/associations/ashpg-interce/adhesions/adhesion-2026-2027-1
-  fallback:
-    label: S'inscrire à l'activité (par e-mail)
-    url: mailto:contact_at_assoc-gama.fr?subject=Inscription%20-%20Apiculture
 retour: loisirs-outdoor.html

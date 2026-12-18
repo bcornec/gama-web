@@ -1,4 +1,4 @@
-title: Athletic Club
+titre: Athletic Club
 accroche: Renforcement et entretien musculaire
 categorie: sports-indoor
 libelle: Athletic Club
@@ -59,12 +59,4 @@ sections:
     Une question sur **Athletic Club** ? Écrivez-nous.
 
     [Contacter GAMA par e-mail](mailto:contact_at_assoc-gama.fr?subject=Athletic%20Club%20-%20demande%20d%27information)
-inscription:
-  adhesion_helloasso: https://www.helloasso.com/associations/ashpg-interce/adhesions/adhesion-2026-2027-1
-  activite_helloasso:
-    label: Les inscriptions se font sur place en présentant sa carte d'adhérent GAMA
-    #url: https://www.helloasso.com/associations/ashpg-interce
-  fallback:
-    label: S'inscrire à l'activité (ou par e-mail)
-    url: mailto:contact_at_assoc-gama.fr?subject=Inscription%20-%20Athletic%20Club
 retour: sports-outdoor.html

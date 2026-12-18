@@ -1,4 +1,4 @@
-title: Foot Loisir
+titre: Foot Loisir
 accroche: le foot en toute détente , dans une ambiance conviviale
 categorie: sports-outdoor
 libelle: Foot Loisir
@@ -27,12 +27,4 @@ sections:
     Une question sur **Foot Loisir** ? Écrivez-nous.
 
     [Contacter GAMA par e-mail](mailto:contact_at_assoc-gama.fr?subject=Foot%20Loisir%20-%20demande%20d%27information)
-inscription:
-  adhesion_helloasso: https://www.helloasso.com/associations/ashpg-interce/adhesions/adhesion-2026-2027-1
-  activite_helloasso:
-    label: Voir les inscriptions sur HelloAsso
-    url: https://www.helloasso.com/associations/ashpg-interce
-  fallback:
-    label: S'inscrire à l'activité (ou par e-mail)
-    url: mailto:contact_at_assoc-gama.fr?subject=Inscription%20-%20Foot%20Loisir
 retour: sports-outdoor.html

@@ -1,4 +1,4 @@
-title: Chant
+titre: Chant
 accroche: vivez le piano et le chant, 2 cours proposés
 categorie: culture
 libelle: Chant
@@ -47,9 +47,4 @@ sections:
     Une question sur **Chant** ? Écrivez-nous.
 
     [Contacter GAMA par e-mail](mailto:contact_at_assoc-gama.fr?subject=Chant%20-%20demande%20d%27information)
-inscription:
-  adhesion_helloasso: https://www.helloasso.com/associations/ashpg-interce/adhesions/adhesion-2026-2027-1
-  fallback:
-    label: S'inscrire à l'activité (par e-mail)
-    url: mailto:contact_at_assoc-gama.fr?subject=Inscription%20-%20Chant
 retour: culture.html
