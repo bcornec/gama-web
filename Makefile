@@ -28,6 +28,7 @@ GEN_MENU        ?= $(SITE_ROOT)/scripts/generate_menu_activites.py
 GEN_PLAN        ?= $(SITE_ROOT)/scripts/generate_plan_du_site.py
 MAJ_INSCRIPTIONS?= $(SITE_ROOT)/scripts/maj_inscriptions.py
 DEPLOY_SITE     ?= $(SITE_ROOT)/scripts/publish_to_OVH
+CHECK_YAML      ?= $(SITE_ROOT)/scripts/verifier_yaml.sh
 
 # Sources
 ACTIVITES_YML   := $(filter-out $(CATEGORIES_YML), $(wildcard $(ACTIVITES_DIR)/*.yml))
@@ -68,11 +69,13 @@ sitemap: $(PLAN_SHTML) $(SITEMAP_XML)
 # 1. Page d'activité <- son .yml
 $(ACTIVITES_DIR)/%.shtml: $(ACTIVITES_DIR)/%.yml $(CATEGORIES_YML) $(GEN_ACTIVITE) $(GEN_MENU)
 	@echo "[GAMA] activité : $< -> $@"
+	@$(CHECK_YAML) $<
 	@$(PYTHON) $(GEN_ACTIVITE) $< -o $@
 
 # 2. Fiche partenaire <- son .yml (le script remet aussi à jour la page des cartes)
 $(PARTENAIRES_DIR)/%.shtml: $(PARTENAIRES_DIR)/%.yml $(GEN_PARTENAIRE)
 	@echo "[GAMA] partenaire : $< -> $@"
+	@$(CHECK_YAML) $<
 	@$(PYTHON) $(GEN_PARTENAIRE) $<
 
 # 3. Page des cartes « Bons plans »
