@@ -1,25 +1,34 @@
-title: Club Photo
+titre: Club Photo
 accroche: SOYEZ LE CREATEUR DE VOS EMOTIONS ET INSPIRATIONS !
 categorie: loisirs-indoor
 libelle: Club Photo
 ordre: 10
-bandeau: /images/Photo_2000x260.jpg
+bandeau: /images/Photo_2046x802.jpg
 sections:
   descriptif: |
-    **L'activité Club Photo Digital est une activité pour progresser dans la pratique de la photo numérique, que ce soit avec un téléphone portable, un réflex numérique, un appareil photo numérique ou un drone équipé d'une caméra.**
+    **L'activité Club Photo Digital est une activité pour progresser dans la pratique de la photo numérique, que ce soit avec un appareil photo ou un téléphone portable, ou même un drone équipé d'une caméra.**
 
     **Quelque soit votre niveau nous vous proposons au sein d'une ambiance conviviale DES COURS ET DES SORTIES THEMATIQUES**
 
-    ### Des cours et des sorties thématiques
+    ### Des formations et des revues photos :
 
-    Les rencontres photos se font les mardis soir dans les locaux de l’association. Les sorties s'effectuent en journée, demi-journée, les week-ends, en ville ou en montagne, avec des thématiques ou avec des défis d’équipe ou individuels. C'est l'occasion de s'exercer dans une bonne ambiance à l'extérieur au grand air !
+    Les formations et revues photos se font les mardis soir dans les locaux de l’association. Ces rencontres permettent de découvrir ou d’approfondir des techniques de la photo telles que la photo de paysage, la street photo, la photo animalière, la macro, la retouche photo, etc…. Nous profitons également de ces rencontres pour faire des revues de nos photos et faire des suggestions d’amélioration.
 
-    Après chaque sortie nous organisons une session **feedback pour améliorer les images**
+    ### Des sorties thématiques
+    
+    Les sorties s'effectuent en journée, demi-journée, les week-ends, en ville ou en montagne, avec des thématiques ou avec des défis d’équipe ou individuels. C'est l'occasion de s'exercer dans une bonne ambiance à l'extérieur au grand air, de partager notre passion et de progresser dans la pratique !
 
-    Informations auprès de **[Pierre-Olivier Garreau](mailto:pierre-olivier.garreau_at_dxc.com)**
+    ### Du prêt de matériel : 
+
+    À notre disposition du matériel photographique stocké dans les locaux de l’association : kit photo studio et réflecteurs, scanner de diapositives et de négatifs, boîtiers Canon et Sony avec leurs objectifs, adaptateurs Lumix, Panasonic, OM-System, trépieds, etc.
+
+
+    Enfin nous organisons régulièrement des Challenges sur le groupe WhatsApp du club Photo autour de thèmes très variés et ludiques !
+
+    Informations supplémentaires auprès de **[Pierre-Olivier Garreau](mailto:pierre-olivier.garreau_at_dxc.com)**
 
   tarifs: |
-    Adhésion à GAMA nécessaire pour s'inscrire à l'activité.
+    Adhésion à GAMA (20€) nécessaire pour s'inscrire à l'activité.
 
     | | |
     | :--- | :--- |
@@ -27,22 +36,17 @@ sections:
     | **Option Pret Matériel (tarif annuel)** | **40 €** |
 
   infos_pratiques: |
-    **Idéalement avoir un appareil photo ou un télephone mobile pour pouvoir pratiquer et s'exercer !**
+    **Avoir un appareil photo (hybride, reflex ou compact) ou un téléphone mobile pour pouvoir pratiquer et s'exercer et idéalement un ordinateur pour le traitement d’image avec un logiciel de retouche. Le club peut prêter du matériel en cas de besoin.**
 
     **Horaires & lieux :**
 
-    Les rencontres se feront les mardis soir de 18h30 à 20h tous les 15 jours environs dans les locaux de l'association GAMA.
+    Les rencontres se feront les mardis soir de 18h30 à 20h tous les 15 jours environ dans les locaux de l'association GAMA ou par Teams.
 
-    Les sorties photos sont mensuelles, et suite à ces sorties des revues d'images/debriefs seront proposés suivi d'expo photo.
+    Les sorties photos sont généralement mensuelles. Suite à ces sorties, des revues d'images/debriefs seront proposées pendant les rencontres du mardi.
 
-    **Les Sorties à théme - Projets - Challenges ** Le programme est annoncé lors des cours
+    **Les Sorties à théme - Projets - Challenges ** Le programme est annoncé lors des cours et par le WhatsApp du club photo.
+
   contact: |
-    Une question sur **Club Photo** ? Écrivez-nous.
+    Une question sur **Club Photo** ? [Écrivez-nous](mailto:pierre-olivier.garreau_at_dxc.com?subject=Club%20Photo%20-%20demande%20d%27information).
 
-    [Contacter GAMA par e-mail](mailto:contact_at_assoc-gama.fr?subject=Club%20Photo%20-%20demande%20d%27information)
-inscription:
-  adhesion_helloasso: https://www.helloasso.com/associations/ashpg-interce/adhesions/adhesion-2026-2027-1
-  autres:
-    - label: Je contacte le responsable de l'activité
-      url: mailto:pierre-olivier.garreau_at_dxc.com
 retour: loisirs-indoor.html
