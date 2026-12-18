@@ -239,8 +239,8 @@ def render_block_html(block_value, default_html: str = "") -> str:
 
 
 def forcer_adresse_contact(html_texte: str, adresse: str) -> str:
-    """Dans le bloc « Contact » du .yml, toute adresse de lien mailto: est remplacée par `email_contact`
-    (le sujet du message est conservé)."""
+    """Remplace l'adresse de tout lien mailto: par `email_contact` (le sujet du message est conservé).
+    N'est appelée que si le .yml définit explicitement `email_contact`."""
     adresse = html.escape(adresse, quote=True)
     return re.sub(r"(mailto:)[^\"'?<>\s]+", lambda m: m.group(1) + adresse, html_texte)
 
@@ -418,8 +418,9 @@ def generate_shtml_from_yaml(
         f'<p><a class="boutonContenu" href="mailto:{html.escape(email_contact)}?subject={subject_contact}">'
         f"Contacter GAMA par e-mail</a></p>"
     )
-    contact_html = forcer_adresse_contact(
-        render_block_html(blocks.get("contact"), default_html=default_contact), email_contact)
+    contact_html = render_block_html(blocks.get("contact"), default_html=default_contact)
+    if data.get("email_contact"):  # imposé seulement si le .yml le demande ; sinon les adresses écrites dans le bloc sont respectées
+        contact_html = forcer_adresse_contact(contact_html, email_contact)
 
     # Section HelloAsso
     helloasso = data.get("helloasso") or {}
